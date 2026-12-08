@@ -1,0 +1,14 @@
+/* Scoped responsive overrides; keep existing Progress.css. */
+.hp, .hp-card, .hp-grid, .hp-feedback-grid, .hp-feedback-item, .hp-feedback-action { min-width: 0; max-width: 100%; }
+.hp-feedback-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.hp-feedback-item { overflow-wrap: anywhere; }
+.hp-title { white-space: normal; overflow-wrap: anywhere; }
+.hp-chart-container, .hp-category-chart { width: 100%; min-width: 0; max-width: 100%; }
+.hp-category-scroll, .hp-table-wrapper { width: 100%; max-width: 100%; min-width: 0; overflow-x: auto; }
+@media (max-width: 768px) {
+  .dashboard-container .dashboard-main { flex: 0 1 auto; width: 100%; min-width: 0; max-width: 100%; }
+  .hp-feedback-grid, .hp-grid { grid-template-columns: minmax(0, 1fr); }
+  .hp-category-chart { height: 340px; }
+  .hp-chart-legend { flex-wrap: wrap; text-align: center; }
+  .hp-card { padding: 14px; }
+}

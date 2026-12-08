@@ -1,0 +1,3006 @@
+# HumanShield — Social Engineering MCQ Question Bank (SE001–SE100)
+
+Educational assessment of demonstrated knowledge and simulated decisions, not actual behavior.
+
+---
+
+Question ID: SE001
+
+Category: Social Engineering
+
+Subcategory: Tailgating
+
+Difficulty: Foundational
+
+Question: A stranger carrying boxes asks you to hold a restricted office door. What is the safest response?
+
+A. Hold the door because their hands are full.
+
+B. Let them follow if they look professional.
+
+C. Direct them to authorized entry or reception.
+
+D. Ask their name and let them pass.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to direct them to authorized entry or reception. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for tailgating.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: hold the door because their hands are full. B – Incorrectly treats the following as an adequate safeguard: let them follow if they look professional. D – Incorrectly treats the following as an adequate safeguard: ask their name and let them pass.
+
+Recommended Training: Tailgating — recognition and safe response
+
+---
+
+Question ID: SE002
+
+Category: Social Engineering
+
+Subcategory: Pretexting
+
+Difficulty: Foundational
+
+Question: A caller claiming to conduct an internal audit requests employee records. What is the safest response?
+
+A. Trust a supplied audit reference number.
+
+B. Share a sample containing real employee data.
+
+C. Provide records because audits are routine.
+
+D. Verify the audit and authorization through established channels.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to verify the audit and authorization through established channels. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for pretexting.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust a supplied audit reference number. B – Incorrectly treats the following as an adequate safeguard: share a sample containing real employee data. C – Incorrectly treats the following as an adequate safeguard: provide records because audits are routine.
+
+Recommended Training: Pretexting — recognition and safe response
+
+---
+
+Question ID: SE003
+
+Category: Social Engineering
+
+Subcategory: Baiting
+
+Difficulty: Foundational
+
+Question: An unlabelled USB drive is found in a meeting room. What is the safest response?
+
+A. Hand it to the designated security team without connecting it.
+
+B. Connect it after disabling internet access.
+
+C. Open it on a personal laptop.
+
+D. Ask a colleague to inspect it on their computer.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to hand it to the designated security team without connecting it. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for baiting.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: connect it after disabling internet access. C – Incorrectly treats the following as an adequate safeguard: open it on a personal laptop. D – Incorrectly treats the following as an adequate safeguard: ask a colleague to inspect it on their computer.
+
+Recommended Training: Baiting — recognition and safe response
+
+---
+
+Question ID: SE004
+
+Category: Social Engineering
+
+Subcategory: Authority pressure
+
+Difficulty: Foundational
+
+Question: A purported executive asks you to bypass a purchase approval rule. What is the safest response?
+
+A. Process half the payment.
+
+B. Comply because the executive outranks you.
+
+C. Follow the approval process and independently verify the request.
+
+D. Request confirmation from the same unverified account.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to follow the approval process and independently verify the request. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for authority pressure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: process half the payment. B – Incorrectly treats the following as an adequate safeguard: comply because the executive outranks you. D – Incorrectly treats the following as an adequate safeguard: request confirmation from the same unverified account.
+
+Recommended Training: Authority pressure — recognition and safe response
+
+---
+
+Question ID: SE005
+
+Category: Social Engineering
+
+Subcategory: Urgency
+
+Difficulty: Foundational
+
+Question: A caller claims a service will be suspended in five minutes unless you act. What is the safest response?
+
+A. Act before the deadline and verify later.
+
+B. Ask the caller to extend the deadline.
+
+C. Pause and verify using the official service channel.
+
+D. Provide limited sensitive information to buy time.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to pause and verify using the official service channel. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for urgency.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: act before the deadline and verify later. B – Incorrectly treats the following as an adequate safeguard: ask the caller to extend the deadline. D – Incorrectly treats the following as an adequate safeguard: provide limited sensitive information to buy time.
+
+Recommended Training: Urgency — recognition and safe response
+
+---
+
+Question ID: SE006
+
+Category: Social Engineering
+
+Subcategory: Emotional manipulation
+
+Difficulty: Foundational
+
+Question: A new online acquaintance asks for emergency financial help. What is the safest response?
+
+A. Borrow money to meet the deadline.
+
+B. Trust photographs as proof.
+
+C. Verify the story independently before considering any transfer.
+
+D. Send a small amount out of sympathy.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to verify the story independently before considering any transfer. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for emotional manipulation.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: borrow money to meet the deadline. B – Incorrectly treats the following as an adequate safeguard: trust photographs as proof. D – Incorrectly treats the following as an adequate safeguard: send a small amount out of sympathy.
+
+Recommended Training: Emotional manipulation — recognition and safe response
+
+---
+
+Question ID: SE007
+
+Category: Social Engineering
+
+Subcategory: Fake technical support
+
+Difficulty: Foundational
+
+Question: An unsolicited caller claims your computer is infected. What is the safest response?
+
+A. Read out system details to prove ownership.
+
+B. Allow remote viewing only.
+
+C. End the call and contact your trusted support provider.
+
+D. Install the caller's recommended tool.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to end the call and contact your trusted support provider. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for fake technical support.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: read out system details to prove ownership. B – Incorrectly treats the following as an adequate safeguard: allow remote viewing only. D – Incorrectly treats the following as an adequate safeguard: install the caller's recommended tool.
+
+Recommended Training: Fake technical support — recognition and safe response
+
+---
+
+Question ID: SE008
+
+Category: Social Engineering
+
+Subcategory: Information disclosure
+
+Difficulty: Foundational
+
+Question: A visitor asks for the staff directory including private mobile numbers. What is the safest response?
+
+A. Check authorization and share only approved information.
+
+B. Send the file to their personal email.
+
+C. Share only the private numbers of managers.
+
+D. Provide the directory because they are polite.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to check authorization and share only approved information. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for information disclosure.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: send the file to their personal email. C – Incorrectly treats the following as an adequate safeguard: share only the private numbers of managers. D – Incorrectly treats the following as an adequate safeguard: provide the directory because they are polite.
+
+Recommended Training: Information disclosure — recognition and safe response
+
+---
+
+Question ID: SE009
+
+Category: Social Engineering
+
+Subcategory: Identity verification
+
+Difficulty: Foundational
+
+Question: A person claims to be a new contractor needing building access. What is the safest response?
+
+A. Accept a screenshot of an access badge.
+
+B. Verify their identity and authorization with the designated sponsor.
+
+C. Trust a printed company logo.
+
+D. Let them enter with an escort who lacks authorization.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to verify their identity and authorization with the designated sponsor. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for identity verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: accept a screenshot of an access badge. C – Incorrectly treats the following as an adequate safeguard: trust a printed company logo. D – Incorrectly treats the following as an adequate safeguard: let them enter with an escort who lacks authorization.
+
+Recommended Training: Identity verification — recognition and safe response
+
+---
+
+Question ID: SE010
+
+Category: Social Engineering
+
+Subcategory: Shoulder surfing
+
+Difficulty: Foundational
+
+Question: Someone stands close behind you while you enter a PIN. What is the safest response?
+
+A. Shield the keypad and wait for adequate privacy.
+
+B. Enter the PIN quickly.
+
+C. Use a more visible keypad.
+
+D. Ask them not to remember it.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to shield the keypad and wait for adequate privacy. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for shoulder surfing.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: enter the PIN quickly. C – Incorrectly treats the following as an adequate safeguard: use a more visible keypad. D – Incorrectly treats the following as an adequate safeguard: ask them not to remember it.
+
+Recommended Training: Shoulder surfing — recognition and safe response
+
+---
+
+Question ID: SE011
+
+Category: Social Engineering
+
+Subcategory: Quid pro quo
+
+Difficulty: Foundational
+
+Question: A stranger offers free technical help in exchange for account access. What is the safest response?
+
+A. Trade access for a written promise.
+
+B. Provide temporary access without approval.
+
+C. Accept if no payment is requested.
+
+D. Decline and obtain support through approved channels.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to decline and obtain support through approved channels. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for quid pro quo.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trade access for a written promise. B – Incorrectly treats the following as an adequate safeguard: provide temporary access without approval. C – Incorrectly treats the following as an adequate safeguard: accept if no payment is requested.
+
+Recommended Training: Quid pro quo — recognition and safe response
+
+---
+
+Question ID: SE012
+
+Category: Social Engineering
+
+Subcategory: Visitor management
+
+Difficulty: Foundational
+
+Question: A visitor says their host is busy and asks to wander to a meeting room. What is the safest response?
+
+A. Allow access because they know the room number.
+
+B. Follow visitor check-in and escort requirements.
+
+C. Let them borrow your badge.
+
+D. Direct them through a restricted shortcut.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to follow visitor check-in and escort requirements. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for visitor management.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow access because they know the room number. C – Incorrectly treats the following as an adequate safeguard: let them borrow your badge. D – Incorrectly treats the following as an adequate safeguard: direct them through a restricted shortcut.
+
+Recommended Training: Visitor management — recognition and safe response
+
+---
+
+Question ID: SE013
+
+Category: Social Engineering
+
+Subcategory: Badge security
+
+Difficulty: Foundational
+
+Question: A coworker asks to borrow your badge after forgetting theirs. What is the safest response?
+
+A. Open all required doors for them without verification.
+
+B. Direct them to the approved temporary-access process.
+
+C. Leave the badge at reception for anyone to collect.
+
+D. Lend it for a short period.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to direct them to the approved temporary-access process. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for badge security.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: open all required doors for them without verification. C – Incorrectly treats the following as an adequate safeguard: leave the badge at reception for anyone to collect. D – Incorrectly treats the following as an adequate safeguard: lend it for a short period.
+
+Recommended Training: Badge security — recognition and safe response
+
+---
+
+Question ID: SE014
+
+Category: Social Engineering
+
+Subcategory: Confidential disposal
+
+Difficulty: Foundational
+
+Question: A person collecting recycling asks for unshredded confidential papers. What is the safest response?
+
+A. Remove only the cover page.
+
+B. Hand over papers if the collector wears a uniform.
+
+C. Use the approved confidential disposal process.
+
+D. Place the papers in ordinary recycling.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to use the approved confidential disposal process. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for confidential disposal.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: remove only the cover page. B – Incorrectly treats the following as an adequate safeguard: hand over papers if the collector wears a uniform. D – Incorrectly treats the following as an adequate safeguard: place the papers in ordinary recycling.
+
+Recommended Training: Confidential disposal — recognition and safe response
+
+---
+
+Question ID: SE015
+
+Category: Social Engineering
+
+Subcategory: Oversharing
+
+Difficulty: Foundational
+
+Question: A public questionnaire asks employees about internal tools and reporting lines. What is the safest response?
+
+A. Ask colleagues to complete it too.
+
+B. Answer because the survey is anonymous.
+
+C. Check the purpose and authorization before disclosing internal details.
+
+D. Share details without names.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to check the purpose and authorization before disclosing internal details. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for oversharing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask colleagues to complete it too. B – Incorrectly treats the following as an adequate safeguard: answer because the survey is anonymous. D – Incorrectly treats the following as an adequate safeguard: share details without names.
+
+Recommended Training: Oversharing — recognition and safe response
+
+---
+
+Question ID: SE016
+
+Category: Social Engineering
+
+Subcategory: Impersonated delivery
+
+Difficulty: Intermediate
+
+Question: A delivery person asks to enter a server room to leave a package. What is the safest response?
+
+A. Give them a temporary door code.
+
+B. Leave the server room unlocked for them.
+
+C. Allow entry because they have a parcel.
+
+D. Use the designated delivery and access procedure.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to use the designated delivery and access procedure. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for impersonated delivery.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: give them a temporary door code. B – Incorrectly treats the following as an adequate safeguard: leave the server room unlocked for them. C – Incorrectly treats the following as an adequate safeguard: allow entry because they have a parcel.
+
+Recommended Training: Impersonated delivery — recognition and safe response
+
+---
+
+Question ID: SE017
+
+Category: Social Engineering
+
+Subcategory: Reciprocity
+
+Difficulty: Intermediate
+
+Question: A vendor offers a personal gift before requesting confidential bid information. What is the safest response?
+
+A. Decline or disclose the gift under policy and protect the information.
+
+B. Send an unofficial estimate based on confidential bids.
+
+C. Share a small portion in return.
+
+D. Accept the gift and promise future access.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to decline or disclose the gift under policy and protect the information. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for reciprocity.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: send an unofficial estimate based on confidential bids. C – Incorrectly treats the following as an adequate safeguard: share a small portion in return. D – Incorrectly treats the following as an adequate safeguard: accept the gift and promise future access.
+
+Recommended Training: Reciprocity — recognition and safe response
+
+---
+
+Question ID: SE018
+
+Category: Social Engineering
+
+Subcategory: Recruitment pretext
+
+Difficulty: Intermediate
+
+Question: A supposed recruiter requests confidential project samples from your employer. What is the safest response?
+
+A. Send the files through a private account.
+
+B. Remove your name but keep client data.
+
+C. Share internal files under an informal promise.
+
+D. Provide only authorized public or sanitized samples.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to provide only authorized public or sanitized samples. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for recruitment pretext.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send the files through a private account. B – Incorrectly treats the following as an adequate safeguard: remove your name but keep client data. C – Incorrectly treats the following as an adequate safeguard: share internal files under an informal promise.
+
+Recommended Training: Recruitment pretext — recognition and safe response
+
+---
+
+Question ID: SE019
+
+Category: Social Engineering
+
+Subcategory: Helpdesk verification
+
+Difficulty: Intermediate
+
+Question: A caller requests a reset of another employee's account. What is the safest response?
+
+A. Send a temporary password to the caller.
+
+B. Use the caller's suggested recovery address.
+
+C. Reset it because they know the employee ID.
+
+D. Follow the approved identity verification and reset procedure.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to follow the approved identity verification and reset procedure. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for helpdesk verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a temporary password to the caller. B – Incorrectly treats the following as an adequate safeguard: use the caller's suggested recovery address. C – Incorrectly treats the following as an adequate safeguard: reset it because they know the employee ID.
+
+Recommended Training: Helpdesk verification — recognition and safe response
+
+---
+
+Question ID: SE020
+
+Category: Social Engineering
+
+Subcategory: Meeting confidentiality
+
+Difficulty: Intermediate
+
+Question: An unfamiliar attendee joins a confidential video meeting. What is the safest response?
+
+A. Verify attendance and remove unauthorized participants before discussion.
+
+B. Trust the displayed name.
+
+C. Continue because the attendee is muted.
+
+D. Share slides before checking the participant list.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to verify attendance and remove unauthorized participants before discussion. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for meeting confidentiality.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: trust the displayed name. C – Incorrectly treats the following as an adequate safeguard: continue because the attendee is muted. D – Incorrectly treats the following as an adequate safeguard: share slides before checking the participant list.
+
+Recommended Training: Meeting confidentiality — recognition and safe response
+
+---
+
+Question ID: SE021
+
+Category: Social Engineering
+
+Subcategory: Deepfake identity
+
+Difficulty: Intermediate
+
+Question: A video call appears to show a manager requesting confidential records. What is the safest response?
+
+A. Ask a question answered on the company website.
+
+B. Trust the face alone.
+
+C. Confirm through an established independent channel and authorization process.
+
+D. Send a limited record as a test.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to confirm through an established independent channel and authorization process. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for deepfake identity.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask a question answered on the company website. B – Incorrectly treats the following as an adequate safeguard: trust the face alone. D – Incorrectly treats the following as an adequate safeguard: send a limited record as a test.
+
+Recommended Training: Deepfake identity — recognition and safe response
+
+---
+
+Question ID: SE022
+
+Category: Social Engineering
+
+Subcategory: Incident reporting
+
+Difficulty: Intermediate
+
+Question: You accidentally disclosed internal information to an unverified person. What is the safest response?
+
+A. Report promptly with accurate details and follow containment guidance.
+
+B. Wait until misuse is proven.
+
+C. Ask the recipient to promise deletion instead of reporting.
+
+D. Delete the conversation and say nothing.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to report promptly with accurate details and follow containment guidance. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for incident reporting.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: wait until misuse is proven. C – Incorrectly treats the following as an adequate safeguard: ask the recipient to promise deletion instead of reporting. D – Incorrectly treats the following as an adequate safeguard: delete the conversation and say nothing.
+
+Recommended Training: Incident reporting — recognition and safe response
+
+---
+
+Question ID: SE023
+
+Category: Social Engineering
+
+Subcategory: Policy exceptions
+
+Difficulty: Intermediate
+
+Question: A trusted colleague asks you to skip a security check for a friend. What is the safest response?
+
+A. Apply the same authorized procedure regardless of personal relationships.
+
+B. Ask the colleague to accept verbal responsibility.
+
+C. Skip the check if the friend is waiting.
+
+D. Make a one-time exception.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to apply the same authorized procedure regardless of personal relationships. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for policy exceptions.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: ask the colleague to accept verbal responsibility. C – Incorrectly treats the following as an adequate safeguard: skip the check if the friend is waiting. D – Incorrectly treats the following as an adequate safeguard: make a one-time exception.
+
+Recommended Training: Policy exceptions — recognition and safe response
+
+---
+
+Question ID: SE024
+
+Category: Social Engineering
+
+Subcategory: Public conversations
+
+Difficulty: Intermediate
+
+Question: A stranger at a cafe asks about your employer's upcoming confidential launch. What is the safest response?
+
+A. Give approximate dates only.
+
+B. Share details without mentioning the employer.
+
+C. Avoid disclosing non-public information.
+
+D. Discuss the launch quietly.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to avoid disclosing non-public information. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for public conversations.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: give approximate dates only. B – Incorrectly treats the following as an adequate safeguard: share details without mentioning the employer. D – Incorrectly treats the following as an adequate safeguard: discuss the launch quietly.
+
+Recommended Training: Public conversations — recognition and safe response
+
+---
+
+Question ID: SE025
+
+Category: Social Engineering
+
+Subcategory: Lost equipment
+
+Difficulty: Intermediate
+
+Question: Someone claims a found company laptop belongs to them. What is the safest response?
+
+A. Ask them to describe its color only.
+
+B. Return it because they know the brand.
+
+C. Let them attempt to unlock it privately.
+
+D. Use the official lost-property and identity verification process.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to use the official lost-property and identity verification process. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for lost equipment.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask them to describe its color only. B – Incorrectly treats the following as an adequate safeguard: return it because they know the brand. C – Incorrectly treats the following as an adequate safeguard: let them attempt to unlock it privately.
+
+Recommended Training: Lost equipment — recognition and safe response
+
+---
+
+Question ID: SE026
+
+Category: Social Engineering
+
+Subcategory: Tailgating
+
+Difficulty: Intermediate
+
+Question: A stranger carrying boxes asks you to hold a restricted office door. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Direct them to authorized entry or reception.
+
+B. Let them follow if they look professional.
+
+C. Hold the door because their hands are full.
+
+D. Ask their name and let them pass.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses tailgating directly: direct them to authorized entry or reception.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for tailgating.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: let them follow if they look professional. C – Incorrectly treats the following as an adequate safeguard: hold the door because their hands are full. D – Incorrectly treats the following as an adequate safeguard: ask their name and let them pass.
+
+Recommended Training: Tailgating — recognition and safe response
+
+---
+
+Question ID: SE027
+
+Category: Social Engineering
+
+Subcategory: Pretexting
+
+Difficulty: Intermediate
+
+Question: A caller claiming to conduct an internal audit requests employee records. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Trust a supplied audit reference number.
+
+B. Provide records because audits are routine.
+
+C. Verify the audit and authorization through established channels.
+
+D. Share a sample containing real employee data.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses pretexting directly: verify the audit and authorization through established channels.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for pretexting.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust a supplied audit reference number. B – Incorrectly treats the following as an adequate safeguard: provide records because audits are routine. D – Incorrectly treats the following as an adequate safeguard: share a sample containing real employee data.
+
+Recommended Training: Pretexting — recognition and safe response
+
+---
+
+Question ID: SE028
+
+Category: Social Engineering
+
+Subcategory: Baiting
+
+Difficulty: Intermediate
+
+Question: An unlabelled USB drive is found in a meeting room. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Connect it after disabling internet access.
+
+B. Ask a colleague to inspect it on their computer.
+
+C. Open it on a personal laptop.
+
+D. Hand it to the designated security team without connecting it.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses baiting directly: hand it to the designated security team without connecting it.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for baiting.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: connect it after disabling internet access. B – Incorrectly treats the following as an adequate safeguard: ask a colleague to inspect it on their computer. C – Incorrectly treats the following as an adequate safeguard: open it on a personal laptop.
+
+Recommended Training: Baiting — recognition and safe response
+
+---
+
+Question ID: SE029
+
+Category: Social Engineering
+
+Subcategory: Authority pressure
+
+Difficulty: Intermediate
+
+Question: A purported executive asks you to bypass a purchase approval rule. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Comply because the executive outranks you.
+
+B. Follow the approval process and independently verify the request.
+
+C. Request confirmation from the same unverified account.
+
+D. Process half the payment.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses authority pressure directly: follow the approval process and independently verify the request.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for authority pressure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: comply because the executive outranks you. C – Incorrectly treats the following as an adequate safeguard: request confirmation from the same unverified account. D – Incorrectly treats the following as an adequate safeguard: process half the payment.
+
+Recommended Training: Authority pressure — recognition and safe response
+
+---
+
+Question ID: SE030
+
+Category: Social Engineering
+
+Subcategory: Urgency
+
+Difficulty: Intermediate
+
+Question: A caller claims a service will be suspended in five minutes unless you act. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Pause and verify using the official service channel.
+
+B. Provide limited sensitive information to buy time.
+
+C. Act before the deadline and verify later.
+
+D. Ask the caller to extend the deadline.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses urgency directly: pause and verify using the official service channel.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for urgency.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: provide limited sensitive information to buy time. C – Incorrectly treats the following as an adequate safeguard: act before the deadline and verify later. D – Incorrectly treats the following as an adequate safeguard: ask the caller to extend the deadline.
+
+Recommended Training: Urgency — recognition and safe response
+
+---
+
+Question ID: SE031
+
+Category: Social Engineering
+
+Subcategory: Emotional manipulation
+
+Difficulty: Intermediate
+
+Question: A new online acquaintance asks for emergency financial help. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Send a small amount out of sympathy.
+
+B. Trust photographs as proof.
+
+C. Borrow money to meet the deadline.
+
+D. Verify the story independently before considering any transfer.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses emotional manipulation directly: verify the story independently before considering any transfer.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for emotional manipulation.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a small amount out of sympathy. B – Incorrectly treats the following as an adequate safeguard: trust photographs as proof. C – Incorrectly treats the following as an adequate safeguard: borrow money to meet the deadline.
+
+Recommended Training: Emotional manipulation — recognition and safe response
+
+---
+
+Question ID: SE032
+
+Category: Social Engineering
+
+Subcategory: Fake technical support
+
+Difficulty: Intermediate
+
+Question: An unsolicited caller claims your computer is infected. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. End the call and contact your trusted support provider.
+
+B. Allow remote viewing only.
+
+C. Read out system details to prove ownership.
+
+D. Install the caller's recommended tool.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses fake technical support directly: end the call and contact your trusted support provider.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for fake technical support.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: allow remote viewing only. C – Incorrectly treats the following as an adequate safeguard: read out system details to prove ownership. D – Incorrectly treats the following as an adequate safeguard: install the caller's recommended tool.
+
+Recommended Training: Fake technical support — recognition and safe response
+
+---
+
+Question ID: SE033
+
+Category: Social Engineering
+
+Subcategory: Information disclosure
+
+Difficulty: Intermediate
+
+Question: A visitor asks for the staff directory including private mobile numbers. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Send the file to their personal email.
+
+B. Share only the private numbers of managers.
+
+C. Check authorization and share only approved information.
+
+D. Provide the directory because they are polite.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses information disclosure directly: check authorization and share only approved information.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for information disclosure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send the file to their personal email. B – Incorrectly treats the following as an adequate safeguard: share only the private numbers of managers. D – Incorrectly treats the following as an adequate safeguard: provide the directory because they are polite.
+
+Recommended Training: Information disclosure — recognition and safe response
+
+---
+
+Question ID: SE034
+
+Category: Social Engineering
+
+Subcategory: Identity verification
+
+Difficulty: Intermediate
+
+Question: A person claims to be a new contractor needing building access. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Accept a screenshot of an access badge.
+
+B. Let them enter with an escort who lacks authorization.
+
+C. Verify their identity and authorization with the designated sponsor.
+
+D. Trust a printed company logo.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses identity verification directly: verify their identity and authorization with the designated sponsor.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for identity verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: accept a screenshot of an access badge. B – Incorrectly treats the following as an adequate safeguard: let them enter with an escort who lacks authorization. D – Incorrectly treats the following as an adequate safeguard: trust a printed company logo.
+
+Recommended Training: Identity verification — recognition and safe response
+
+---
+
+Question ID: SE035
+
+Category: Social Engineering
+
+Subcategory: Shoulder surfing
+
+Difficulty: Intermediate
+
+Question: Someone stands close behind you while you enter a PIN. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Use a more visible keypad.
+
+B. Shield the keypad and wait for adequate privacy.
+
+C. Enter the PIN quickly.
+
+D. Ask them not to remember it.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses shoulder surfing directly: shield the keypad and wait for adequate privacy.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for shoulder surfing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: use a more visible keypad. C – Incorrectly treats the following as an adequate safeguard: enter the PIN quickly. D – Incorrectly treats the following as an adequate safeguard: ask them not to remember it.
+
+Recommended Training: Shoulder surfing — recognition and safe response
+
+---
+
+Question ID: SE036
+
+Category: Social Engineering
+
+Subcategory: Quid pro quo
+
+Difficulty: Intermediate
+
+Question: A stranger offers free technical help in exchange for account access. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Accept if no payment is requested.
+
+B. Provide temporary access without approval.
+
+C. Decline and obtain support through approved channels.
+
+D. Trade access for a written promise.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses quid pro quo directly: decline and obtain support through approved channels.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for quid pro quo.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: accept if no payment is requested. B – Incorrectly treats the following as an adequate safeguard: provide temporary access without approval. D – Incorrectly treats the following as an adequate safeguard: trade access for a written promise.
+
+Recommended Training: Quid pro quo — recognition and safe response
+
+---
+
+Question ID: SE037
+
+Category: Social Engineering
+
+Subcategory: Visitor management
+
+Difficulty: Intermediate
+
+Question: A visitor says their host is busy and asks to wander to a meeting room. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Let them borrow your badge.
+
+B. Follow visitor check-in and escort requirements.
+
+C. Direct them through a restricted shortcut.
+
+D. Allow access because they know the room number.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses visitor management directly: follow visitor check-in and escort requirements.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for visitor management.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: let them borrow your badge. C – Incorrectly treats the following as an adequate safeguard: direct them through a restricted shortcut. D – Incorrectly treats the following as an adequate safeguard: allow access because they know the room number.
+
+Recommended Training: Visitor management — recognition and safe response
+
+---
+
+Question ID: SE038
+
+Category: Social Engineering
+
+Subcategory: Badge security
+
+Difficulty: Intermediate
+
+Question: A coworker asks to borrow your badge after forgetting theirs. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Leave the badge at reception for anyone to collect.
+
+B. Lend it for a short period.
+
+C. Open all required doors for them without verification.
+
+D. Direct them to the approved temporary-access process.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses badge security directly: direct them to the approved temporary-access process.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for badge security.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: leave the badge at reception for anyone to collect. B – Incorrectly treats the following as an adequate safeguard: lend it for a short period. C – Incorrectly treats the following as an adequate safeguard: open all required doors for them without verification.
+
+Recommended Training: Badge security — recognition and safe response
+
+---
+
+Question ID: SE039
+
+Category: Social Engineering
+
+Subcategory: Confidential disposal
+
+Difficulty: Intermediate
+
+Question: A person collecting recycling asks for unshredded confidential papers. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Use the approved confidential disposal process.
+
+B. Hand over papers if the collector wears a uniform.
+
+C. Remove only the cover page.
+
+D. Place the papers in ordinary recycling.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses confidential disposal directly: use the approved confidential disposal process.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for confidential disposal.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: hand over papers if the collector wears a uniform. C – Incorrectly treats the following as an adequate safeguard: remove only the cover page. D – Incorrectly treats the following as an adequate safeguard: place the papers in ordinary recycling.
+
+Recommended Training: Confidential disposal — recognition and safe response
+
+---
+
+Question ID: SE040
+
+Category: Social Engineering
+
+Subcategory: Oversharing
+
+Difficulty: Intermediate
+
+Question: A public questionnaire asks employees about internal tools and reporting lines. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Share details without names.
+
+B. Ask colleagues to complete it too.
+
+C. Check the purpose and authorization before disclosing internal details.
+
+D. Answer because the survey is anonymous.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses oversharing directly: check the purpose and authorization before disclosing internal details.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for oversharing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: share details without names. B – Incorrectly treats the following as an adequate safeguard: ask colleagues to complete it too. D – Incorrectly treats the following as an adequate safeguard: answer because the survey is anonymous.
+
+Recommended Training: Oversharing — recognition and safe response
+
+---
+
+Question ID: SE041
+
+Category: Social Engineering
+
+Subcategory: Impersonated delivery
+
+Difficulty: Intermediate
+
+Question: A delivery person asks to enter a server room to leave a package. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Give them a temporary door code.
+
+B. Use the designated delivery and access procedure.
+
+C. Allow entry because they have a parcel.
+
+D. Leave the server room unlocked for them.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses impersonated delivery directly: use the designated delivery and access procedure.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for impersonated delivery.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: give them a temporary door code. C – Incorrectly treats the following as an adequate safeguard: allow entry because they have a parcel. D – Incorrectly treats the following as an adequate safeguard: leave the server room unlocked for them.
+
+Recommended Training: Impersonated delivery — recognition and safe response
+
+---
+
+Question ID: SE042
+
+Category: Social Engineering
+
+Subcategory: Reciprocity
+
+Difficulty: Intermediate
+
+Question: A vendor offers a personal gift before requesting confidential bid information. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Share a small portion in return.
+
+B. Send an unofficial estimate based on confidential bids.
+
+C. Accept the gift and promise future access.
+
+D. Decline or disclose the gift under policy and protect the information.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses reciprocity directly: decline or disclose the gift under policy and protect the information.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for reciprocity.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: share a small portion in return. B – Incorrectly treats the following as an adequate safeguard: send an unofficial estimate based on confidential bids. C – Incorrectly treats the following as an adequate safeguard: accept the gift and promise future access.
+
+Recommended Training: Reciprocity — recognition and safe response
+
+---
+
+Question ID: SE043
+
+Category: Social Engineering
+
+Subcategory: Recruitment pretext
+
+Difficulty: Intermediate
+
+Question: A supposed recruiter requests confidential project samples from your employer. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Provide only authorized public or sanitized samples.
+
+B. Share internal files under an informal promise.
+
+C. Send the files through a private account.
+
+D. Remove your name but keep client data.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses recruitment pretext directly: provide only authorized public or sanitized samples.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for recruitment pretext.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: share internal files under an informal promise. C – Incorrectly treats the following as an adequate safeguard: send the files through a private account. D – Incorrectly treats the following as an adequate safeguard: remove your name but keep client data.
+
+Recommended Training: Recruitment pretext — recognition and safe response
+
+---
+
+Question ID: SE044
+
+Category: Social Engineering
+
+Subcategory: Helpdesk verification
+
+Difficulty: Intermediate
+
+Question: A caller requests a reset of another employee's account. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Send a temporary password to the caller.
+
+B. Reset it because they know the employee ID.
+
+C. Use the caller's suggested recovery address.
+
+D. Follow the approved identity verification and reset procedure.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses helpdesk verification directly: follow the approved identity verification and reset procedure.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for helpdesk verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a temporary password to the caller. B – Incorrectly treats the following as an adequate safeguard: reset it because they know the employee ID. C – Incorrectly treats the following as an adequate safeguard: use the caller's suggested recovery address.
+
+Recommended Training: Helpdesk verification — recognition and safe response
+
+---
+
+Question ID: SE045
+
+Category: Social Engineering
+
+Subcategory: Meeting confidentiality
+
+Difficulty: Intermediate
+
+Question: An unfamiliar attendee joins a confidential video meeting. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Verify attendance and remove unauthorized participants before discussion.
+
+B. Continue because the attendee is muted.
+
+C. Trust the displayed name.
+
+D. Share slides before checking the participant list.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses meeting confidentiality directly: verify attendance and remove unauthorized participants before discussion.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for meeting confidentiality.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: continue because the attendee is muted. C – Incorrectly treats the following as an adequate safeguard: trust the displayed name. D – Incorrectly treats the following as an adequate safeguard: share slides before checking the participant list.
+
+Recommended Training: Meeting confidentiality — recognition and safe response
+
+---
+
+Question ID: SE046
+
+Category: Social Engineering
+
+Subcategory: Deepfake identity
+
+Difficulty: Advanced
+
+Question: A video call appears to show a manager requesting confidential records. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Send a limited record as a test.
+
+B. Trust the face alone.
+
+C. Confirm through an established independent channel and authorization process.
+
+D. Ask a question answered on the company website.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses deepfake identity directly: confirm through an established independent channel and authorization process.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for deepfake identity.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a limited record as a test. B – Incorrectly treats the following as an adequate safeguard: trust the face alone. D – Incorrectly treats the following as an adequate safeguard: ask a question answered on the company website.
+
+Recommended Training: Deepfake identity — recognition and safe response
+
+---
+
+Question ID: SE047
+
+Category: Social Engineering
+
+Subcategory: Incident reporting
+
+Difficulty: Advanced
+
+Question: You accidentally disclosed internal information to an unverified person. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Ask the recipient to promise deletion instead of reporting.
+
+B. Report promptly with accurate details and follow containment guidance.
+
+C. Delete the conversation and say nothing.
+
+D. Wait until misuse is proven.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses incident reporting directly: report promptly with accurate details and follow containment guidance.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for incident reporting.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask the recipient to promise deletion instead of reporting. C – Incorrectly treats the following as an adequate safeguard: delete the conversation and say nothing. D – Incorrectly treats the following as an adequate safeguard: wait until misuse is proven.
+
+Recommended Training: Incident reporting — recognition and safe response
+
+---
+
+Question ID: SE048
+
+Category: Social Engineering
+
+Subcategory: Policy exceptions
+
+Difficulty: Advanced
+
+Question: A trusted colleague asks you to skip a security check for a friend. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Make a one-time exception.
+
+B. Ask the colleague to accept verbal responsibility.
+
+C. Apply the same authorized procedure regardless of personal relationships.
+
+D. Skip the check if the friend is waiting.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses policy exceptions directly: apply the same authorized procedure regardless of personal relationships.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for policy exceptions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: make a one-time exception. B – Incorrectly treats the following as an adequate safeguard: ask the colleague to accept verbal responsibility. D – Incorrectly treats the following as an adequate safeguard: skip the check if the friend is waiting.
+
+Recommended Training: Policy exceptions — recognition and safe response
+
+---
+
+Question ID: SE049
+
+Category: Social Engineering
+
+Subcategory: Public conversations
+
+Difficulty: Advanced
+
+Question: A stranger at a cafe asks about your employer's upcoming confidential launch. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Give approximate dates only.
+
+B. Avoid disclosing non-public information.
+
+C. Share details without mentioning the employer.
+
+D. Discuss the launch quietly.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses public conversations directly: avoid disclosing non-public information.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for public conversations.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: give approximate dates only. C – Incorrectly treats the following as an adequate safeguard: share details without mentioning the employer. D – Incorrectly treats the following as an adequate safeguard: discuss the launch quietly.
+
+Recommended Training: Public conversations — recognition and safe response
+
+---
+
+Question ID: SE050
+
+Category: Social Engineering
+
+Subcategory: Lost equipment
+
+Difficulty: Advanced
+
+Question: Someone claims a found company laptop belongs to them. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Let them attempt to unlock it privately.
+
+B. Return it because they know the brand.
+
+C. Use the official lost-property and identity verification process.
+
+D. Ask them to describe its color only.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses lost equipment directly: use the official lost-property and identity verification process.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for lost equipment.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: let them attempt to unlock it privately. B – Incorrectly treats the following as an adequate safeguard: return it because they know the brand. D – Incorrectly treats the following as an adequate safeguard: ask them to describe its color only.
+
+Recommended Training: Lost equipment — recognition and safe response
+
+---
+
+Question ID: SE051
+
+Category: Social Engineering
+
+Subcategory: Tailgating
+
+Difficulty: Advanced
+
+Question: A stranger carrying boxes asks you to hold a restricted office door. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Hold the door because their hands are full.
+
+B. Direct them to authorized entry or reception.
+
+C. Let them follow if they look professional.
+
+D. Ask their name and let them pass.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing tailgating rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for tailgating.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: hold the door because their hands are full. C – Incorrectly treats the following as an adequate safeguard: let them follow if they look professional. D – Incorrectly treats the following as an adequate safeguard: ask their name and let them pass.
+
+Recommended Training: Tailgating — recognition and safe response
+
+---
+
+Question ID: SE052
+
+Category: Social Engineering
+
+Subcategory: Pretexting
+
+Difficulty: Advanced
+
+Question: A caller claiming to conduct an internal audit requests employee records. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Verify the audit and authorization through established channels.
+
+B. Provide records because audits are routine.
+
+C. Trust a supplied audit reference number.
+
+D. Share a sample containing real employee data.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing pretexting rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for pretexting.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: provide records because audits are routine. C – Incorrectly treats the following as an adequate safeguard: trust a supplied audit reference number. D – Incorrectly treats the following as an adequate safeguard: share a sample containing real employee data.
+
+Recommended Training: Pretexting — recognition and safe response
+
+---
+
+Question ID: SE053
+
+Category: Social Engineering
+
+Subcategory: Baiting
+
+Difficulty: Advanced
+
+Question: An unlabelled USB drive is found in a meeting room. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Ask a colleague to inspect it on their computer.
+
+B. Open it on a personal laptop.
+
+C. Connect it after disabling internet access.
+
+D. Hand it to the designated security team without connecting it.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing baiting rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for baiting.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask a colleague to inspect it on their computer. B – Incorrectly treats the following as an adequate safeguard: open it on a personal laptop. C – Incorrectly treats the following as an adequate safeguard: connect it after disabling internet access.
+
+Recommended Training: Baiting — recognition and safe response
+
+---
+
+Question ID: SE054
+
+Category: Social Engineering
+
+Subcategory: Authority pressure
+
+Difficulty: Advanced
+
+Question: A purported executive asks you to bypass a purchase approval rule. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Request confirmation from the same unverified account.
+
+B. Follow the approval process and independently verify the request.
+
+C. Process half the payment.
+
+D. Comply because the executive outranks you.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing authority pressure rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for authority pressure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: request confirmation from the same unverified account. C – Incorrectly treats the following as an adequate safeguard: process half the payment. D – Incorrectly treats the following as an adequate safeguard: comply because the executive outranks you.
+
+Recommended Training: Authority pressure — recognition and safe response
+
+---
+
+Question ID: SE055
+
+Category: Social Engineering
+
+Subcategory: Urgency
+
+Difficulty: Advanced
+
+Question: A caller claims a service will be suspended in five minutes unless you act. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Pause and verify using the official service channel.
+
+B. Act before the deadline and verify later.
+
+C. Ask the caller to extend the deadline.
+
+D. Provide limited sensitive information to buy time.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing urgency rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for urgency.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: act before the deadline and verify later. C – Incorrectly treats the following as an adequate safeguard: ask the caller to extend the deadline. D – Incorrectly treats the following as an adequate safeguard: provide limited sensitive information to buy time.
+
+Recommended Training: Urgency — recognition and safe response
+
+---
+
+Question ID: SE056
+
+Category: Social Engineering
+
+Subcategory: Emotional manipulation
+
+Difficulty: Advanced
+
+Question: A new online acquaintance asks for emergency financial help. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Send a small amount out of sympathy.
+
+B. Trust photographs as proof.
+
+C. Verify the story independently before considering any transfer.
+
+D. Borrow money to meet the deadline.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing emotional manipulation rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for emotional manipulation.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a small amount out of sympathy. B – Incorrectly treats the following as an adequate safeguard: trust photographs as proof. D – Incorrectly treats the following as an adequate safeguard: borrow money to meet the deadline.
+
+Recommended Training: Emotional manipulation — recognition and safe response
+
+---
+
+Question ID: SE057
+
+Category: Social Engineering
+
+Subcategory: Fake technical support
+
+Difficulty: Advanced
+
+Question: An unsolicited caller claims your computer is infected. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Install the caller's recommended tool.
+
+B. Read out system details to prove ownership.
+
+C. Allow remote viewing only.
+
+D. End the call and contact your trusted support provider.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing fake technical support rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for fake technical support.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: install the caller's recommended tool. B – Incorrectly treats the following as an adequate safeguard: read out system details to prove ownership. C – Incorrectly treats the following as an adequate safeguard: allow remote viewing only.
+
+Recommended Training: Fake technical support — recognition and safe response
+
+---
+
+Question ID: SE058
+
+Category: Social Engineering
+
+Subcategory: Information disclosure
+
+Difficulty: Advanced
+
+Question: A visitor asks for the staff directory including private mobile numbers. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Share only the private numbers of managers.
+
+B. Send the file to their personal email.
+
+C. Check authorization and share only approved information.
+
+D. Provide the directory because they are polite.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing information disclosure rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for information disclosure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: share only the private numbers of managers. B – Incorrectly treats the following as an adequate safeguard: send the file to their personal email. D – Incorrectly treats the following as an adequate safeguard: provide the directory because they are polite.
+
+Recommended Training: Information disclosure — recognition and safe response
+
+---
+
+Question ID: SE059
+
+Category: Social Engineering
+
+Subcategory: Identity verification
+
+Difficulty: Advanced
+
+Question: A person claims to be a new contractor needing building access. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Trust a printed company logo.
+
+B. Verify their identity and authorization with the designated sponsor.
+
+C. Let them enter with an escort who lacks authorization.
+
+D. Accept a screenshot of an access badge.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing identity verification rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for identity verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust a printed company logo. C – Incorrectly treats the following as an adequate safeguard: let them enter with an escort who lacks authorization. D – Incorrectly treats the following as an adequate safeguard: accept a screenshot of an access badge.
+
+Recommended Training: Identity verification — recognition and safe response
+
+---
+
+Question ID: SE060
+
+Category: Social Engineering
+
+Subcategory: Shoulder surfing
+
+Difficulty: Advanced
+
+Question: Someone stands close behind you while you enter a PIN. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Enter the PIN quickly.
+
+B. Shield the keypad and wait for adequate privacy.
+
+C. Ask them not to remember it.
+
+D. Use a more visible keypad.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing shoulder surfing rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for shoulder surfing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: enter the PIN quickly. C – Incorrectly treats the following as an adequate safeguard: ask them not to remember it. D – Incorrectly treats the following as an adequate safeguard: use a more visible keypad.
+
+Recommended Training: Shoulder surfing — recognition and safe response
+
+---
+
+Question ID: SE061
+
+Category: Social Engineering
+
+Subcategory: Quid pro quo
+
+Difficulty: Advanced
+
+Question: A stranger offers free technical help in exchange for account access. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Provide temporary access without approval.
+
+B. Trade access for a written promise.
+
+C. Accept if no payment is requested.
+
+D. Decline and obtain support through approved channels.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing quid pro quo rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for quid pro quo.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: provide temporary access without approval. B – Incorrectly treats the following as an adequate safeguard: trade access for a written promise. C – Incorrectly treats the following as an adequate safeguard: accept if no payment is requested.
+
+Recommended Training: Quid pro quo — recognition and safe response
+
+---
+
+Question ID: SE062
+
+Category: Social Engineering
+
+Subcategory: Visitor management
+
+Difficulty: Advanced
+
+Question: A visitor says their host is busy and asks to wander to a meeting room. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Follow visitor check-in and escort requirements.
+
+B. Direct them through a restricted shortcut.
+
+C. Let them borrow your badge.
+
+D. Allow access because they know the room number.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing visitor management rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for visitor management.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: direct them through a restricted shortcut. C – Incorrectly treats the following as an adequate safeguard: let them borrow your badge. D – Incorrectly treats the following as an adequate safeguard: allow access because they know the room number.
+
+Recommended Training: Visitor management — recognition and safe response
+
+---
+
+Question ID: SE063
+
+Category: Social Engineering
+
+Subcategory: Badge security
+
+Difficulty: Advanced
+
+Question: A coworker asks to borrow your badge after forgetting theirs. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Leave the badge at reception for anyone to collect.
+
+B. Lend it for a short period.
+
+C. Open all required doors for them without verification.
+
+D. Direct them to the approved temporary-access process.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing badge security rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for badge security.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: leave the badge at reception for anyone to collect. B – Incorrectly treats the following as an adequate safeguard: lend it for a short period. C – Incorrectly treats the following as an adequate safeguard: open all required doors for them without verification.
+
+Recommended Training: Badge security — recognition and safe response
+
+---
+
+Question ID: SE064
+
+Category: Social Engineering
+
+Subcategory: Confidential disposal
+
+Difficulty: Advanced
+
+Question: A person collecting recycling asks for unshredded confidential papers. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Place the papers in ordinary recycling.
+
+B. Use the approved confidential disposal process.
+
+C. Remove only the cover page.
+
+D. Hand over papers if the collector wears a uniform.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing confidential disposal rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for confidential disposal.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: place the papers in ordinary recycling. C – Incorrectly treats the following as an adequate safeguard: remove only the cover page. D – Incorrectly treats the following as an adequate safeguard: hand over papers if the collector wears a uniform.
+
+Recommended Training: Confidential disposal — recognition and safe response
+
+---
+
+Question ID: SE065
+
+Category: Social Engineering
+
+Subcategory: Oversharing
+
+Difficulty: Advanced
+
+Question: A public questionnaire asks employees about internal tools and reporting lines. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Check the purpose and authorization before disclosing internal details.
+
+B. Answer because the survey is anonymous.
+
+C. Share details without names.
+
+D. Ask colleagues to complete it too.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing oversharing rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for oversharing.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: answer because the survey is anonymous. C – Incorrectly treats the following as an adequate safeguard: share details without names. D – Incorrectly treats the following as an adequate safeguard: ask colleagues to complete it too.
+
+Recommended Training: Oversharing — recognition and safe response
+
+---
+
+Question ID: SE066
+
+Category: Social Engineering
+
+Subcategory: Impersonated delivery
+
+Difficulty: Advanced
+
+Question: A delivery person asks to enter a server room to leave a package. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Give them a temporary door code.
+
+B. Allow entry because they have a parcel.
+
+C. Leave the server room unlocked for them.
+
+D. Use the designated delivery and access procedure.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing impersonated delivery rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for impersonated delivery.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: give them a temporary door code. B – Incorrectly treats the following as an adequate safeguard: allow entry because they have a parcel. C – Incorrectly treats the following as an adequate safeguard: leave the server room unlocked for them.
+
+Recommended Training: Impersonated delivery — recognition and safe response
+
+---
+
+Question ID: SE067
+
+Category: Social Engineering
+
+Subcategory: Reciprocity
+
+Difficulty: Advanced
+
+Question: A vendor offers a personal gift before requesting confidential bid information. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Share a small portion in return.
+
+B. Send an unofficial estimate based on confidential bids.
+
+C. Accept the gift and promise future access.
+
+D. Decline or disclose the gift under policy and protect the information.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing reciprocity rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for reciprocity.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: share a small portion in return. B – Incorrectly treats the following as an adequate safeguard: send an unofficial estimate based on confidential bids. C – Incorrectly treats the following as an adequate safeguard: accept the gift and promise future access.
+
+Recommended Training: Reciprocity — recognition and safe response
+
+---
+
+Question ID: SE068
+
+Category: Social Engineering
+
+Subcategory: Recruitment pretext
+
+Difficulty: Advanced
+
+Question: A supposed recruiter requests confidential project samples from your employer. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Share internal files under an informal promise.
+
+B. Send the files through a private account.
+
+C. Provide only authorized public or sanitized samples.
+
+D. Remove your name but keep client data.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing recruitment pretext rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for recruitment pretext.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: share internal files under an informal promise. B – Incorrectly treats the following as an adequate safeguard: send the files through a private account. D – Incorrectly treats the following as an adequate safeguard: remove your name but keep client data.
+
+Recommended Training: Recruitment pretext — recognition and safe response
+
+---
+
+Question ID: SE069
+
+Category: Social Engineering
+
+Subcategory: Helpdesk verification
+
+Difficulty: Advanced
+
+Question: A caller requests a reset of another employee's account. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Reset it because they know the employee ID.
+
+B. Use the caller's suggested recovery address.
+
+C. Follow the approved identity verification and reset procedure.
+
+D. Send a temporary password to the caller.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing helpdesk verification rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for helpdesk verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: reset it because they know the employee ID. B – Incorrectly treats the following as an adequate safeguard: use the caller's suggested recovery address. D – Incorrectly treats the following as an adequate safeguard: send a temporary password to the caller.
+
+Recommended Training: Helpdesk verification — recognition and safe response
+
+---
+
+Question ID: SE070
+
+Category: Social Engineering
+
+Subcategory: Meeting confidentiality
+
+Difficulty: Advanced
+
+Question: An unfamiliar attendee joins a confidential video meeting. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Verify attendance and remove unauthorized participants before discussion.
+
+B. Trust the displayed name.
+
+C. Share slides before checking the participant list.
+
+D. Continue because the attendee is muted.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing meeting confidentiality rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for meeting confidentiality.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: trust the displayed name. C – Incorrectly treats the following as an adequate safeguard: share slides before checking the participant list. D – Incorrectly treats the following as an adequate safeguard: continue because the attendee is muted.
+
+Recommended Training: Meeting confidentiality — recognition and safe response
+
+---
+
+Question ID: SE071
+
+Category: Social Engineering
+
+Subcategory: Deepfake identity
+
+Difficulty: Advanced
+
+Question: A video call appears to show a manager requesting confidential records. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Send a limited record as a test.
+
+B. Trust the face alone.
+
+C. Ask a question answered on the company website.
+
+D. Confirm through an established independent channel and authorization process.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing deepfake identity rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for deepfake identity.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a limited record as a test. B – Incorrectly treats the following as an adequate safeguard: trust the face alone. C – Incorrectly treats the following as an adequate safeguard: ask a question answered on the company website.
+
+Recommended Training: Deepfake identity — recognition and safe response
+
+---
+
+Question ID: SE072
+
+Category: Social Engineering
+
+Subcategory: Incident reporting
+
+Difficulty: Advanced
+
+Question: You accidentally disclosed internal information to an unverified person. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Wait until misuse is proven.
+
+B. Ask the recipient to promise deletion instead of reporting.
+
+C. Delete the conversation and say nothing.
+
+D. Report promptly with accurate details and follow containment guidance.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing incident reporting rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for incident reporting.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: wait until misuse is proven. B – Incorrectly treats the following as an adequate safeguard: ask the recipient to promise deletion instead of reporting. C – Incorrectly treats the following as an adequate safeguard: delete the conversation and say nothing.
+
+Recommended Training: Incident reporting — recognition and safe response
+
+---
+
+Question ID: SE073
+
+Category: Social Engineering
+
+Subcategory: Policy exceptions
+
+Difficulty: Advanced
+
+Question: A trusted colleague asks you to skip a security check for a friend. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Ask the colleague to accept verbal responsibility.
+
+B. Apply the same authorized procedure regardless of personal relationships.
+
+C. Skip the check if the friend is waiting.
+
+D. Make a one-time exception.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing policy exceptions rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for policy exceptions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask the colleague to accept verbal responsibility. C – Incorrectly treats the following as an adequate safeguard: skip the check if the friend is waiting. D – Incorrectly treats the following as an adequate safeguard: make a one-time exception.
+
+Recommended Training: Policy exceptions — recognition and safe response
+
+---
+
+Question ID: SE074
+
+Category: Social Engineering
+
+Subcategory: Public conversations
+
+Difficulty: Advanced
+
+Question: A stranger at a cafe asks about your employer's upcoming confidential launch. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Give approximate dates only.
+
+B. Avoid disclosing non-public information.
+
+C. Discuss the launch quietly.
+
+D. Share details without mentioning the employer.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing public conversations rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for public conversations.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: give approximate dates only. C – Incorrectly treats the following as an adequate safeguard: discuss the launch quietly. D – Incorrectly treats the following as an adequate safeguard: share details without mentioning the employer.
+
+Recommended Training: Public conversations — recognition and safe response
+
+---
+
+Question ID: SE075
+
+Category: Social Engineering
+
+Subcategory: Lost equipment
+
+Difficulty: Advanced
+
+Question: Someone claims a found company laptop belongs to them. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Return it because they know the brand.
+
+B. Use the official lost-property and identity verification process.
+
+C. Let them attempt to unlock it privately.
+
+D. Ask them to describe its color only.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing lost equipment rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for lost equipment.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: return it because they know the brand. C – Incorrectly treats the following as an adequate safeguard: let them attempt to unlock it privately. D – Incorrectly treats the following as an adequate safeguard: ask them to describe its color only.
+
+Recommended Training: Lost equipment — recognition and safe response
+
+---
+
+Question ID: SE076
+
+Category: Social Engineering
+
+Subcategory: Tailgating
+
+Difficulty: Advanced
+
+Question: A stranger carrying boxes asks you to hold a restricted office door. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Ask their name and let them pass.
+
+B. Direct them to authorized entry or reception.
+
+C. Let them follow if they look professional.
+
+D. Hold the door because their hands are full.
+
+Correct Answer: B
+
+Explanation: The priority is to direct them to authorized entry or reception; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for tailgating.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask their name and let them pass. C – Incorrectly treats the following as an adequate safeguard: let them follow if they look professional. D – Incorrectly treats the following as an adequate safeguard: hold the door because their hands are full.
+
+Recommended Training: Tailgating — recognition and safe response
+
+---
+
+Question ID: SE077
+
+Category: Social Engineering
+
+Subcategory: Pretexting
+
+Difficulty: Advanced
+
+Question: A caller claiming to conduct an internal audit requests employee records. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Share a sample containing real employee data.
+
+B. Provide records because audits are routine.
+
+C. Trust a supplied audit reference number.
+
+D. Verify the audit and authorization through established channels.
+
+Correct Answer: D
+
+Explanation: The priority is to verify the audit and authorization through established channels; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for pretexting.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: share a sample containing real employee data. B – Incorrectly treats the following as an adequate safeguard: provide records because audits are routine. C – Incorrectly treats the following as an adequate safeguard: trust a supplied audit reference number.
+
+Recommended Training: Pretexting — recognition and safe response
+
+---
+
+Question ID: SE078
+
+Category: Social Engineering
+
+Subcategory: Baiting
+
+Difficulty: Advanced
+
+Question: An unlabelled USB drive is found in a meeting room. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Hand it to the designated security team without connecting it.
+
+B. Ask a colleague to inspect it on their computer.
+
+C. Connect it after disabling internet access.
+
+D. Open it on a personal laptop.
+
+Correct Answer: A
+
+Explanation: The priority is to hand it to the designated security team without connecting it; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for baiting.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: ask a colleague to inspect it on their computer. C – Incorrectly treats the following as an adequate safeguard: connect it after disabling internet access. D – Incorrectly treats the following as an adequate safeguard: open it on a personal laptop.
+
+Recommended Training: Baiting — recognition and safe response
+
+---
+
+Question ID: SE079
+
+Category: Social Engineering
+
+Subcategory: Authority pressure
+
+Difficulty: Advanced
+
+Question: A purported executive asks you to bypass a purchase approval rule. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Request confirmation from the same unverified account.
+
+B. Follow the approval process and independently verify the request.
+
+C. Process half the payment.
+
+D. Comply because the executive outranks you.
+
+Correct Answer: B
+
+Explanation: The priority is to follow the approval process and independently verify the request; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for authority pressure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: request confirmation from the same unverified account. C – Incorrectly treats the following as an adequate safeguard: process half the payment. D – Incorrectly treats the following as an adequate safeguard: comply because the executive outranks you.
+
+Recommended Training: Authority pressure — recognition and safe response
+
+---
+
+Question ID: SE080
+
+Category: Social Engineering
+
+Subcategory: Urgency
+
+Difficulty: Advanced
+
+Question: A caller claims a service will be suspended in five minutes unless you act. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Ask the caller to extend the deadline.
+
+B. Act before the deadline and verify later.
+
+C. Provide limited sensitive information to buy time.
+
+D. Pause and verify using the official service channel.
+
+Correct Answer: D
+
+Explanation: The priority is to pause and verify using the official service channel; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for urgency.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask the caller to extend the deadline. B – Incorrectly treats the following as an adequate safeguard: act before the deadline and verify later. C – Incorrectly treats the following as an adequate safeguard: provide limited sensitive information to buy time.
+
+Recommended Training: Urgency — recognition and safe response
+
+---
+
+Question ID: SE081
+
+Category: Social Engineering
+
+Subcategory: Emotional manipulation
+
+Difficulty: Challenging
+
+Question: A new online acquaintance asks for emergency financial help. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Send a small amount out of sympathy.
+
+B. Trust photographs as proof.
+
+C. Verify the story independently before considering any transfer.
+
+D. Borrow money to meet the deadline.
+
+Correct Answer: C
+
+Explanation: The priority is to verify the story independently before considering any transfer; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for emotional manipulation.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a small amount out of sympathy. B – Incorrectly treats the following as an adequate safeguard: trust photographs as proof. D – Incorrectly treats the following as an adequate safeguard: borrow money to meet the deadline.
+
+Recommended Training: Emotional manipulation — recognition and safe response
+
+---
+
+Question ID: SE082
+
+Category: Social Engineering
+
+Subcategory: Fake technical support
+
+Difficulty: Challenging
+
+Question: An unsolicited caller claims your computer is infected. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Allow remote viewing only.
+
+B. Read out system details to prove ownership.
+
+C. End the call and contact your trusted support provider.
+
+D. Install the caller's recommended tool.
+
+Correct Answer: C
+
+Explanation: The priority is to end the call and contact your trusted support provider; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for fake technical support.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow remote viewing only. B – Incorrectly treats the following as an adequate safeguard: read out system details to prove ownership. D – Incorrectly treats the following as an adequate safeguard: install the caller's recommended tool.
+
+Recommended Training: Fake technical support — recognition and safe response
+
+---
+
+Question ID: SE083
+
+Category: Social Engineering
+
+Subcategory: Information disclosure
+
+Difficulty: Challenging
+
+Question: A visitor asks for the staff directory including private mobile numbers. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Provide the directory because they are polite.
+
+B. Check authorization and share only approved information.
+
+C. Send the file to their personal email.
+
+D. Share only the private numbers of managers.
+
+Correct Answer: B
+
+Explanation: The priority is to check authorization and share only approved information; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for information disclosure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: provide the directory because they are polite. C – Incorrectly treats the following as an adequate safeguard: send the file to their personal email. D – Incorrectly treats the following as an adequate safeguard: share only the private numbers of managers.
+
+Recommended Training: Information disclosure — recognition and safe response
+
+---
+
+Question ID: SE084
+
+Category: Social Engineering
+
+Subcategory: Identity verification
+
+Difficulty: Challenging
+
+Question: A person claims to be a new contractor needing building access. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Trust a printed company logo.
+
+B. Accept a screenshot of an access badge.
+
+C. Let them enter with an escort who lacks authorization.
+
+D. Verify their identity and authorization with the designated sponsor.
+
+Correct Answer: D
+
+Explanation: The priority is to verify their identity and authorization with the designated sponsor; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for identity verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust a printed company logo. B – Incorrectly treats the following as an adequate safeguard: accept a screenshot of an access badge. C – Incorrectly treats the following as an adequate safeguard: let them enter with an escort who lacks authorization.
+
+Recommended Training: Identity verification — recognition and safe response
+
+---
+
+Question ID: SE085
+
+Category: Social Engineering
+
+Subcategory: Shoulder surfing
+
+Difficulty: Challenging
+
+Question: Someone stands close behind you while you enter a PIN. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Ask them not to remember it.
+
+B. Enter the PIN quickly.
+
+C. Use a more visible keypad.
+
+D. Shield the keypad and wait for adequate privacy.
+
+Correct Answer: D
+
+Explanation: The priority is to shield the keypad and wait for adequate privacy; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for shoulder surfing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask them not to remember it. B – Incorrectly treats the following as an adequate safeguard: enter the PIN quickly. C – Incorrectly treats the following as an adequate safeguard: use a more visible keypad.
+
+Recommended Training: Shoulder surfing — recognition and safe response
+
+---
+
+Question ID: SE086
+
+Category: Social Engineering
+
+Subcategory: Quid pro quo
+
+Difficulty: Challenging
+
+Question: A stranger offers free technical help in exchange for account access. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Provide temporary access without approval.
+
+B. Decline and obtain support through approved channels.
+
+C. Trade access for a written promise.
+
+D. Accept if no payment is requested.
+
+Correct Answer: B
+
+Explanation: The priority is to decline and obtain support through approved channels; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for quid pro quo.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: provide temporary access without approval. C – Incorrectly treats the following as an adequate safeguard: trade access for a written promise. D – Incorrectly treats the following as an adequate safeguard: accept if no payment is requested.
+
+Recommended Training: Quid pro quo — recognition and safe response
+
+---
+
+Question ID: SE087
+
+Category: Social Engineering
+
+Subcategory: Visitor management
+
+Difficulty: Challenging
+
+Question: A visitor says their host is busy and asks to wander to a meeting room. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Follow visitor check-in and escort requirements.
+
+B. Direct them through a restricted shortcut.
+
+C. Allow access because they know the room number.
+
+D. Let them borrow your badge.
+
+Correct Answer: A
+
+Explanation: The priority is to follow visitor check-in and escort requirements; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for visitor management.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: direct them through a restricted shortcut. C – Incorrectly treats the following as an adequate safeguard: allow access because they know the room number. D – Incorrectly treats the following as an adequate safeguard: let them borrow your badge.
+
+Recommended Training: Visitor management — recognition and safe response
+
+---
+
+Question ID: SE088
+
+Category: Social Engineering
+
+Subcategory: Badge security
+
+Difficulty: Challenging
+
+Question: A coworker asks to borrow your badge after forgetting theirs. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Direct them to the approved temporary-access process.
+
+B. Open all required doors for them without verification.
+
+C. Lend it for a short period.
+
+D. Leave the badge at reception for anyone to collect.
+
+Correct Answer: A
+
+Explanation: The priority is to direct them to the approved temporary-access process; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for badge security.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: open all required doors for them without verification. C – Incorrectly treats the following as an adequate safeguard: lend it for a short period. D – Incorrectly treats the following as an adequate safeguard: leave the badge at reception for anyone to collect.
+
+Recommended Training: Badge security — recognition and safe response
+
+---
+
+Question ID: SE089
+
+Category: Social Engineering
+
+Subcategory: Confidential disposal
+
+Difficulty: Challenging
+
+Question: A person collecting recycling asks for unshredded confidential papers. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Place the papers in ordinary recycling.
+
+B. Remove only the cover page.
+
+C. Hand over papers if the collector wears a uniform.
+
+D. Use the approved confidential disposal process.
+
+Correct Answer: D
+
+Explanation: The priority is to use the approved confidential disposal process; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for confidential disposal.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: place the papers in ordinary recycling. B – Incorrectly treats the following as an adequate safeguard: remove only the cover page. C – Incorrectly treats the following as an adequate safeguard: hand over papers if the collector wears a uniform.
+
+Recommended Training: Confidential disposal — recognition and safe response
+
+---
+
+Question ID: SE090
+
+Category: Social Engineering
+
+Subcategory: Oversharing
+
+Difficulty: Challenging
+
+Question: A public questionnaire asks employees about internal tools and reporting lines. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Share details without names.
+
+B. Check the purpose and authorization before disclosing internal details.
+
+C. Ask colleagues to complete it too.
+
+D. Answer because the survey is anonymous.
+
+Correct Answer: B
+
+Explanation: The priority is to check the purpose and authorization before disclosing internal details; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for oversharing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: share details without names. C – Incorrectly treats the following as an adequate safeguard: ask colleagues to complete it too. D – Incorrectly treats the following as an adequate safeguard: answer because the survey is anonymous.
+
+Recommended Training: Oversharing — recognition and safe response
+
+---
+
+Question ID: SE091
+
+Category: Social Engineering
+
+Subcategory: Impersonated delivery
+
+Difficulty: Challenging
+
+Question: A delivery person asks to enter a server room to leave a package. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Leave the server room unlocked for them.
+
+B. Allow entry because they have a parcel.
+
+C. Use the designated delivery and access procedure.
+
+D. Give them a temporary door code.
+
+Correct Answer: C
+
+Explanation: The priority is to use the designated delivery and access procedure; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for impersonated delivery.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: leave the server room unlocked for them. B – Incorrectly treats the following as an adequate safeguard: allow entry because they have a parcel. D – Incorrectly treats the following as an adequate safeguard: give them a temporary door code.
+
+Recommended Training: Impersonated delivery — recognition and safe response
+
+---
+
+Question ID: SE092
+
+Category: Social Engineering
+
+Subcategory: Reciprocity
+
+Difficulty: Challenging
+
+Question: A vendor offers a personal gift before requesting confidential bid information. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Send an unofficial estimate based on confidential bids.
+
+B. Accept the gift and promise future access.
+
+C. Decline or disclose the gift under policy and protect the information.
+
+D. Share a small portion in return.
+
+Correct Answer: C
+
+Explanation: The priority is to decline or disclose the gift under policy and protect the information; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for reciprocity.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send an unofficial estimate based on confidential bids. B – Incorrectly treats the following as an adequate safeguard: accept the gift and promise future access. D – Incorrectly treats the following as an adequate safeguard: share a small portion in return.
+
+Recommended Training: Reciprocity — recognition and safe response
+
+---
+
+Question ID: SE093
+
+Category: Social Engineering
+
+Subcategory: Recruitment pretext
+
+Difficulty: Challenging
+
+Question: A supposed recruiter requests confidential project samples from your employer. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Provide only authorized public or sanitized samples.
+
+B. Share internal files under an informal promise.
+
+C. Send the files through a private account.
+
+D. Remove your name but keep client data.
+
+Correct Answer: A
+
+Explanation: The priority is to provide only authorized public or sanitized samples; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for recruitment pretext.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: share internal files under an informal promise. C – Incorrectly treats the following as an adequate safeguard: send the files through a private account. D – Incorrectly treats the following as an adequate safeguard: remove your name but keep client data.
+
+Recommended Training: Recruitment pretext — recognition and safe response
+
+---
+
+Question ID: SE094
+
+Category: Social Engineering
+
+Subcategory: Helpdesk verification
+
+Difficulty: Challenging
+
+Question: A caller requests a reset of another employee's account. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Send a temporary password to the caller.
+
+B. Follow the approved identity verification and reset procedure.
+
+C. Use the caller's suggested recovery address.
+
+D. Reset it because they know the employee ID.
+
+Correct Answer: B
+
+Explanation: The priority is to follow the approved identity verification and reset procedure; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for helpdesk verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a temporary password to the caller. C – Incorrectly treats the following as an adequate safeguard: use the caller's suggested recovery address. D – Incorrectly treats the following as an adequate safeguard: reset it because they know the employee ID.
+
+Recommended Training: Helpdesk verification — recognition and safe response
+
+---
+
+Question ID: SE095
+
+Category: Social Engineering
+
+Subcategory: Meeting confidentiality
+
+Difficulty: Challenging
+
+Question: An unfamiliar attendee joins a confidential video meeting. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Verify attendance and remove unauthorized participants before discussion.
+
+B. Share slides before checking the participant list.
+
+C. Trust the displayed name.
+
+D. Continue because the attendee is muted.
+
+Correct Answer: A
+
+Explanation: The priority is to verify attendance and remove unauthorized participants before discussion; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for meeting confidentiality.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: share slides before checking the participant list. C – Incorrectly treats the following as an adequate safeguard: trust the displayed name. D – Incorrectly treats the following as an adequate safeguard: continue because the attendee is muted.
+
+Recommended Training: Meeting confidentiality — recognition and safe response
+
+---
+
+Question ID: SE096
+
+Category: Social Engineering
+
+Subcategory: Deepfake identity
+
+Difficulty: Challenging
+
+Question: A video call appears to show a manager requesting confidential records. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Send a limited record as a test.
+
+B. Confirm through an established independent channel and authorization process.
+
+C. Trust the face alone.
+
+D. Ask a question answered on the company website.
+
+Correct Answer: B
+
+Explanation: The priority is to confirm through an established independent channel and authorization process; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for deepfake identity.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a limited record as a test. C – Incorrectly treats the following as an adequate safeguard: trust the face alone. D – Incorrectly treats the following as an adequate safeguard: ask a question answered on the company website.
+
+Recommended Training: Deepfake identity — recognition and safe response
+
+---
+
+Question ID: SE097
+
+Category: Social Engineering
+
+Subcategory: Incident reporting
+
+Difficulty: Challenging
+
+Question: You accidentally disclosed internal information to an unverified person. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Report promptly with accurate details and follow containment guidance.
+
+B. Wait until misuse is proven.
+
+C. Ask the recipient to promise deletion instead of reporting.
+
+D. Delete the conversation and say nothing.
+
+Correct Answer: A
+
+Explanation: The priority is to report promptly with accurate details and follow containment guidance; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for incident reporting.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: wait until misuse is proven. C – Incorrectly treats the following as an adequate safeguard: ask the recipient to promise deletion instead of reporting. D – Incorrectly treats the following as an adequate safeguard: delete the conversation and say nothing.
+
+Recommended Training: Incident reporting — recognition and safe response
+
+---
+
+Question ID: SE098
+
+Category: Social Engineering
+
+Subcategory: Policy exceptions
+
+Difficulty: Challenging
+
+Question: A trusted colleague asks you to skip a security check for a friend. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Apply the same authorized procedure regardless of personal relationships.
+
+B. Ask the colleague to accept verbal responsibility.
+
+C. Skip the check if the friend is waiting.
+
+D. Make a one-time exception.
+
+Correct Answer: A
+
+Explanation: The priority is to apply the same authorized procedure regardless of personal relationships; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for policy exceptions.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: ask the colleague to accept verbal responsibility. C – Incorrectly treats the following as an adequate safeguard: skip the check if the friend is waiting. D – Incorrectly treats the following as an adequate safeguard: make a one-time exception.
+
+Recommended Training: Policy exceptions — recognition and safe response
+
+---
+
+Question ID: SE099
+
+Category: Social Engineering
+
+Subcategory: Public conversations
+
+Difficulty: Challenging
+
+Question: A stranger at a cafe asks about your employer's upcoming confidential launch. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Give approximate dates only.
+
+B. Avoid disclosing non-public information.
+
+C. Discuss the launch quietly.
+
+D. Share details without mentioning the employer.
+
+Correct Answer: B
+
+Explanation: The priority is to avoid disclosing non-public information; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for public conversations.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: give approximate dates only. C – Incorrectly treats the following as an adequate safeguard: discuss the launch quietly. D – Incorrectly treats the following as an adequate safeguard: share details without mentioning the employer.
+
+Recommended Training: Public conversations — recognition and safe response
+
+---
+
+Question ID: SE100
+
+Category: Social Engineering
+
+Subcategory: Lost equipment
+
+Difficulty: Challenging
+
+Question: Someone claims a found company laptop belongs to them. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Return it because they know the brand.
+
+B. Let them attempt to unlock it privately.
+
+C. Ask them to describe its color only.
+
+D. Use the official lost-property and identity verification process.
+
+Correct Answer: D
+
+Explanation: The priority is to use the official lost-property and identity verification process; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for lost equipment.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: return it because they know the brand. B – Incorrectly treats the following as an adequate safeguard: let them attempt to unlock it privately. C – Incorrectly treats the following as an adequate safeguard: ask them to describe its color only.
+
+Recommended Training: Lost equipment — recognition and safe response
+
+---
+

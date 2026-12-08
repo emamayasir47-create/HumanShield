@@ -1,0 +1,34 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vs/
+.vscode/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# Installers and temporary files
+*.exe
+*.zip
+*.log
+*backup*
+App_accidental_assessment.jsx
+HumanShield_Update_Temp/

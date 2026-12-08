@@ -1,0 +1,3006 @@
+# HumanShield — Safe Browsing MCQ Question Bank (SB001–SB100)
+
+Educational assessment of demonstrated knowledge and simulated decisions, not actual behavior.
+
+---
+
+Question ID: SB001
+
+Category: Safe Browsing
+
+Subcategory: HTTPS limits
+
+Difficulty: Foundational
+
+Question: An unfamiliar shop displays a valid HTTPS connection. What is the safest response?
+
+A. Verify the merchant independently before entering payment details.
+
+B. Trust the shop because traffic is encrypted.
+
+C. Use the site because its logo looks familiar.
+
+D. Trust it because the certificate is valid.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to verify the merchant independently before entering payment details. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for https limits.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: trust the shop because traffic is encrypted. C – Incorrectly treats the following as an adequate safeguard: use the site because its logo looks familiar. D – Incorrectly treats the following as an adequate safeguard: trust it because the certificate is valid.
+
+Recommended Training: HTTPS limits — recognition and safe response
+
+---
+
+Question ID: SB002
+
+Category: Safe Browsing
+
+Subcategory: Certificate warnings
+
+Difficulty: Foundational
+
+Question: Your browser warns that a banking site's certificate is invalid. What is the safest response?
+
+A. Stop and verify the site through an official channel.
+
+B. Use private browsing to bypass the warning.
+
+C. Proceed because the address looks familiar.
+
+D. Disable certificate checks temporarily.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to stop and verify the site through an official channel. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for certificate warnings.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: use private browsing to bypass the warning. C – Incorrectly treats the following as an adequate safeguard: proceed because the address looks familiar. D – Incorrectly treats the following as an adequate safeguard: disable certificate checks temporarily.
+
+Recommended Training: Certificate warnings — recognition and safe response
+
+---
+
+Question ID: SB003
+
+Category: Safe Browsing
+
+Subcategory: Software downloads
+
+Difficulty: Foundational
+
+Question: A search result offers a free installer for a popular paid application. What is the safest response?
+
+A. Install it after reading anonymous positive comments.
+
+B. Trust the highest ranked download.
+
+C. Use the installer if its icon matches.
+
+D. Obtain software from the official or authorized distribution source.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to obtain software from the official or authorized distribution source. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for software downloads.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: install it after reading anonymous positive comments. B – Incorrectly treats the following as an adequate safeguard: trust the highest ranked download. C – Incorrectly treats the following as an adequate safeguard: use the installer if its icon matches.
+
+Recommended Training: Software downloads — recognition and safe response
+
+---
+
+Question ID: SB004
+
+Category: Safe Browsing
+
+Subcategory: Browser extensions
+
+Difficulty: Foundational
+
+Question: A simple calculator extension requests access to all website data. What is the safest response?
+
+A. Reject unnecessary permissions and choose a narrowly scoped alternative.
+
+B. Grant access because it has many downloads.
+
+C. Install it and hide the toolbar icon.
+
+D. Grant access because calculators are harmless.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to reject unnecessary permissions and choose a narrowly scoped alternative. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser extensions.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: grant access because it has many downloads. C – Incorrectly treats the following as an adequate safeguard: install it and hide the toolbar icon. D – Incorrectly treats the following as an adequate safeguard: grant access because calculators are harmless.
+
+Recommended Training: Browser extensions — recognition and safe response
+
+---
+
+Question ID: SB005
+
+Category: Safe Browsing
+
+Subcategory: Public Wi-Fi
+
+Difficulty: Foundational
+
+Question: Two similarly named networks appear at an airport. What is the safest response?
+
+A. Choose the strongest signal.
+
+B. Confirm the official network and prefer trusted connectivity for sensitive tasks.
+
+C. Choose the network without a password.
+
+D. Trust the network with the airport logo in its portal.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to confirm the official network and prefer trusted connectivity for sensitive tasks. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for public wi-fi.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: choose the strongest signal. C – Incorrectly treats the following as an adequate safeguard: choose the network without a password. D – Incorrectly treats the following as an adequate safeguard: trust the network with the airport logo in its portal.
+
+Recommended Training: Public Wi-Fi — recognition and safe response
+
+---
+
+Question ID: SB006
+
+Category: Safe Browsing
+
+Subcategory: Malicious advertisements
+
+Difficulty: Foundational
+
+Question: A webpage displays a banner claiming your browser needs an urgent update. What is the safest response?
+
+A. Download the update in private mode.
+
+B. Install the banner's update.
+
+C. Trust the banner because it appears on a popular site.
+
+D. Update through the browser's own settings or official source.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to update through the browser's own settings or official source. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for malicious advertisements.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: download the update in private mode. B – Incorrectly treats the following as an adequate safeguard: install the banner's update. C – Incorrectly treats the following as an adequate safeguard: trust the banner because it appears on a popular site.
+
+Recommended Training: Malicious advertisements — recognition and safe response
+
+---
+
+Question ID: SB007
+
+Category: Safe Browsing
+
+Subcategory: Browser permissions
+
+Difficulty: Foundational
+
+Question: A news site asks for microphone access to read an article. What is the safest response?
+
+A. Allow it because the site is encrypted.
+
+B. Allow it until the article loads.
+
+C. Deny the unrelated permission.
+
+D. Allow it because you can close the tab later.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to deny the unrelated permission. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow it because the site is encrypted. B – Incorrectly treats the following as an adequate safeguard: allow it until the article loads. D – Incorrectly treats the following as an adequate safeguard: allow it because you can close the tab later.
+
+Recommended Training: Browser permissions — recognition and safe response
+
+---
+
+Question ID: SB008
+
+Category: Safe Browsing
+
+Subcategory: Notification abuse
+
+Difficulty: Foundational
+
+Question: A site asks you to enable notifications to prove you are human. What is the safest response?
+
+A. Allow them because notifications cannot contain scams.
+
+B. Decline the request and leave if access depends on it.
+
+C. Allow them and mute the device.
+
+D. Allow notifications to finish verification.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to decline the request and leave if access depends on it. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for notification abuse.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow them because notifications cannot contain scams. C – Incorrectly treats the following as an adequate safeguard: allow them and mute the device. D – Incorrectly treats the following as an adequate safeguard: allow notifications to finish verification.
+
+Recommended Training: Notification abuse — recognition and safe response
+
+---
+
+Question ID: SB009
+
+Category: Safe Browsing
+
+Subcategory: Cookie privacy
+
+Difficulty: Foundational
+
+Question: A site offers optional advertising cookies alongside essential cookies. What is the safest response?
+
+A. Use a different screen size to avoid tracking.
+
+B. Reject browser updates to prevent tracking.
+
+C. Accept all because cookies are always required.
+
+D. Choose only necessary cookies if you want to minimize tracking.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to choose only necessary cookies if you want to minimize tracking. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for cookie privacy.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: use a different screen size to avoid tracking. B – Incorrectly treats the following as an adequate safeguard: reject browser updates to prevent tracking. C – Incorrectly treats the following as an adequate safeguard: accept all because cookies are always required.
+
+Recommended Training: Cookie privacy — recognition and safe response
+
+---
+
+Question ID: SB010
+
+Category: Safe Browsing
+
+Subcategory: Private browsing
+
+Difficulty: Foundational
+
+Question: You need to understand what private browsing protects on a shared device. What is the safest response?
+
+A. Assume it hides activity from the network operator.
+
+B. Assume it blocks malicious downloads.
+
+C. Use it to reduce local history while recognizing network and site visibility.
+
+D. Assume it makes entered credentials anonymous.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to use it to reduce local history while recognizing network and site visibility. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for private browsing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: assume it hides activity from the network operator. B – Incorrectly treats the following as an adequate safeguard: assume it blocks malicious downloads. D – Incorrectly treats the following as an adequate safeguard: assume it makes entered credentials anonymous.
+
+Recommended Training: Private browsing — recognition and safe response
+
+---
+
+Question ID: SB011
+
+Category: Safe Browsing
+
+Subcategory: Browser updates
+
+Difficulty: Foundational
+
+Question: Your browser announces an available security update in its settings. What is the safest response?
+
+A. Install the official update promptly.
+
+B. Use private mode instead of updating.
+
+C. Disable updates to preserve familiar features.
+
+D. Wait until websites stop working.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to install the official update promptly. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser updates.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: use private mode instead of updating. C – Incorrectly treats the following as an adequate safeguard: disable updates to preserve familiar features. D – Incorrectly treats the following as an adequate safeguard: wait until websites stop working.
+
+Recommended Training: Browser updates — recognition and safe response
+
+---
+
+Question ID: SB012
+
+Category: Safe Browsing
+
+Subcategory: Online transactions
+
+Difficulty: Foundational
+
+Question: A seller asks you to leave a marketplace and pay through an unfamiliar page. What is the safest response?
+
+A. Trust a screenshot of the seller's rating.
+
+B. Use the marketplace's approved payment and protection process.
+
+C. Use a small initial payment to verify the seller.
+
+D. Pay outside the platform for a discount.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to use the marketplace's approved payment and protection process. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for online transactions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust a screenshot of the seller's rating. C – Incorrectly treats the following as an adequate safeguard: use a small initial payment to verify the seller. D – Incorrectly treats the following as an adequate safeguard: pay outside the platform for a discount.
+
+Recommended Training: Online transactions — recognition and safe response
+
+---
+
+Question ID: SB013
+
+Category: Safe Browsing
+
+Subcategory: Download verification
+
+Difficulty: Foundational
+
+Question: An official vendor publishes a checksum for an installer. What is the safest response?
+
+A. Compare only the filename.
+
+B. Trust the file size alone.
+
+C. Compare the downloaded file against the trusted published checksum.
+
+D. Use a checksum supplied by an unrelated download mirror.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to compare the downloaded file against the trusted published checksum. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for download verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: compare only the filename. B – Incorrectly treats the following as an adequate safeguard: trust the file size alone. D – Incorrectly treats the following as an adequate safeguard: use a checksum supplied by an unrelated download mirror.
+
+Recommended Training: Download verification — recognition and safe response
+
+---
+
+Question ID: SB014
+
+Category: Safe Browsing
+
+Subcategory: Site redirects
+
+Difficulty: Foundational
+
+Question: A familiar website unexpectedly redirects to an unrelated login domain. What is the safest response?
+
+A. Enter a secondary password to test the page.
+
+B. Stop and verify the destination through the official service.
+
+C. Trust the redirect because it was automatic.
+
+D. Continue because the first site was familiar.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to stop and verify the destination through the official service. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for site redirects.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: enter a secondary password to test the page. C – Incorrectly treats the following as an adequate safeguard: trust the redirect because it was automatic. D – Incorrectly treats the following as an adequate safeguard: continue because the first site was familiar.
+
+Recommended Training: Site redirects — recognition and safe response
+
+---
+
+Question ID: SB015
+
+Category: Safe Browsing
+
+Subcategory: Browser profiles
+
+Difficulty: Foundational
+
+Question: A shared computer offers to synchronize your browser profile. What is the safest response?
+
+A. Sync only passwords for convenience.
+
+B. Sync and close the window afterward.
+
+C. Trust the device because it is in a library.
+
+D. Avoid syncing personal credentials and data to the shared device.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to avoid syncing personal credentials and data to the shared device. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser profiles.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: sync only passwords for convenience. B – Incorrectly treats the following as an adequate safeguard: sync and close the window afterward. C – Incorrectly treats the following as an adequate safeguard: trust the device because it is in a library.
+
+Recommended Training: Browser profiles — recognition and safe response
+
+---
+
+Question ID: SB016
+
+Category: Safe Browsing
+
+Subcategory: Location permissions
+
+Difficulty: Intermediate
+
+Question: A simple online dictionary requests precise location access. What is the safest response?
+
+A. Allow because the site is popular.
+
+B. Allow because location is not a password.
+
+C. Deny location access unless a justified feature requires it.
+
+D. Allow and clear history afterward.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to deny location access unless a justified feature requires it. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for location permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow because the site is popular. B – Incorrectly treats the following as an adequate safeguard: allow because location is not a password. D – Incorrectly treats the following as an adequate safeguard: allow and clear history afterward.
+
+Recommended Training: Location permissions — recognition and safe response
+
+---
+
+Question ID: SB017
+
+Category: Safe Browsing
+
+Subcategory: Camera permissions
+
+Difficulty: Intermediate
+
+Question: A shopping site unexpectedly requests camera access before checkout. What is the safest response?
+
+A. Allow access because payment is pending.
+
+B. Allow access while covering the lens.
+
+C. Allow access because the browser asked for consent.
+
+D. Deny the unrelated request and verify the checkout process.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to deny the unrelated request and verify the checkout process. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for camera permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow access because payment is pending. B – Incorrectly treats the following as an adequate safeguard: allow access while covering the lens. C – Incorrectly treats the following as an adequate safeguard: allow access because the browser asked for consent.
+
+Recommended Training: Camera permissions — recognition and safe response
+
+---
+
+Question ID: SB018
+
+Category: Safe Browsing
+
+Subcategory: Pop-up scams
+
+Difficulty: Intermediate
+
+Question: A webpage claims your device is infected and demands a support call. What is the safest response?
+
+A. Call the displayed number.
+
+B. Pay to remove the warning.
+
+C. Close the page and use trusted security tools or support.
+
+D. Download the offered scanner.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to close the page and use trusted security tools or support. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for pop-up scams.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: call the displayed number. B – Incorrectly treats the following as an adequate safeguard: pay to remove the warning. D – Incorrectly treats the following as an adequate safeguard: download the offered scanner.
+
+Recommended Training: Pop-up scams — recognition and safe response
+
+---
+
+Question ID: SB019
+
+Category: Safe Browsing
+
+Subcategory: Browser data
+
+Difficulty: Intermediate
+
+Question: You are selling a device containing saved browser credentials. What is the safest response?
+
+A. Sign out, remove personal data and securely reset the device.
+
+B. Clear the last hour of history.
+
+C. Delete bookmarks only.
+
+D. Remove the browser shortcut.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to sign out, remove personal data and securely reset the device. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser data.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: clear the last hour of history. C – Incorrectly treats the following as an adequate safeguard: delete bookmarks only. D – Incorrectly treats the following as an adequate safeguard: remove the browser shortcut.
+
+Recommended Training: Browser data — recognition and safe response
+
+---
+
+Question ID: SB020
+
+Category: Safe Browsing
+
+Subcategory: Untrusted documents
+
+Difficulty: Intermediate
+
+Question: A website offers an unexpected document that asks to enable active content. What is the safest response?
+
+A. Enable it after renaming the file.
+
+B. Avoid enabling content and verify the document source.
+
+C. Enable it because the document is read-only.
+
+D. Open it using a different browser profile.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to avoid enabling content and verify the document source. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for untrusted documents.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: enable it after renaming the file. C – Incorrectly treats the following as an adequate safeguard: enable it because the document is read-only. D – Incorrectly treats the following as an adequate safeguard: open it using a different browser profile.
+
+Recommended Training: Untrusted documents — recognition and safe response
+
+---
+
+Question ID: SB021
+
+Category: Safe Browsing
+
+Subcategory: Search result trust
+
+Difficulty: Intermediate
+
+Question: A sponsored result imitates a familiar government service. What is the safest response?
+
+A. Trust the result with the most polished description.
+
+B. Trust the sponsored label as official approval.
+
+C. Trust the first result automatically.
+
+D. Use the verified official government address.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to use the verified official government address. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for search result trust.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the result with the most polished description. B – Incorrectly treats the following as an adequate safeguard: trust the sponsored label as official approval. C – Incorrectly treats the following as an adequate safeguard: trust the first result automatically.
+
+Recommended Training: Search result trust — recognition and safe response
+
+---
+
+Question ID: SB022
+
+Category: Safe Browsing
+
+Subcategory: Tracking links
+
+Difficulty: Intermediate
+
+Question: A link contains unnecessary personal identifiers in its query string. What is the safest response?
+
+A. Share it because query strings are always anonymous.
+
+B. Post it privately without checking its contents.
+
+C. Avoid sharing the full link and use a clean official address when appropriate.
+
+D. Shorten it and assume identifiers disappear.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to avoid sharing the full link and use a clean official address when appropriate. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for tracking links.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: share it because query strings are always anonymous. B – Incorrectly treats the following as an adequate safeguard: post it privately without checking its contents. D – Incorrectly treats the following as an adequate safeguard: shorten it and assume identifiers disappear.
+
+Recommended Training: Tracking links — recognition and safe response
+
+---
+
+Question ID: SB023
+
+Category: Safe Browsing
+
+Subcategory: Autofill privacy
+
+Difficulty: Intermediate
+
+Question: A shared browser offers to save your payment card. What is the safest response?
+
+A. Save it and rely on closing the tab.
+
+B. Save it because the card number is masked.
+
+C. Save it under a different profile name.
+
+D. Decline saving sensitive payment data on the shared browser.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to decline saving sensitive payment data on the shared browser. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for autofill privacy.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: save it and rely on closing the tab. B – Incorrectly treats the following as an adequate safeguard: save it because the card number is masked. C – Incorrectly treats the following as an adequate safeguard: save it under a different profile name.
+
+Recommended Training: Autofill privacy — recognition and safe response
+
+---
+
+Question ID: SB024
+
+Category: Safe Browsing
+
+Subcategory: Network security
+
+Difficulty: Intermediate
+
+Question: A public hotspot asks you to install a certificate to access the internet. What is the safest response?
+
+A. Install it and use HTTPS afterward.
+
+B. Avoid installing an unverified certificate and use trusted connectivity.
+
+C. Install it only for the duration of the visit.
+
+D. Install it because the hotspot is free.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to avoid installing an unverified certificate and use trusted connectivity. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for network security.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: install it and use HTTPS afterward. C – Incorrectly treats the following as an adequate safeguard: install it only for the duration of the visit. D – Incorrectly treats the following as an adequate safeguard: install it because the hotspot is free.
+
+Recommended Training: Network security — recognition and safe response
+
+---
+
+Question ID: SB025
+
+Category: Safe Browsing
+
+Subcategory: Extension maintenance
+
+Difficulty: Intermediate
+
+Question: An installed extension changes ownership and requests broader permissions. What is the safest response?
+
+A. Keep it because it has an established name.
+
+B. Review the change and remove or disable it if the access is unjustified.
+
+C. Approve because it was previously trusted.
+
+D. Approve and clear browsing history.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to review the change and remove or disable it if the access is unjustified. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for extension maintenance.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: keep it because it has an established name. C – Incorrectly treats the following as an adequate safeguard: approve because it was previously trusted. D – Incorrectly treats the following as an adequate safeguard: approve and clear browsing history.
+
+Recommended Training: Extension maintenance — recognition and safe response
+
+---
+
+Question ID: SB026
+
+Category: Safe Browsing
+
+Subcategory: HTTPS limits
+
+Difficulty: Intermediate
+
+Question: An unfamiliar shop displays a valid HTTPS connection. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Verify the merchant independently before entering payment details.
+
+B. Trust it because the certificate is valid.
+
+C. Trust the shop because traffic is encrypted.
+
+D. Use the site because its logo looks familiar.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses https limits directly: verify the merchant independently before entering payment details.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for https limits.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: trust it because the certificate is valid. C – Incorrectly treats the following as an adequate safeguard: trust the shop because traffic is encrypted. D – Incorrectly treats the following as an adequate safeguard: use the site because its logo looks familiar.
+
+Recommended Training: HTTPS limits — recognition and safe response
+
+---
+
+Question ID: SB027
+
+Category: Safe Browsing
+
+Subcategory: Certificate warnings
+
+Difficulty: Intermediate
+
+Question: Your browser warns that a banking site's certificate is invalid. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Proceed because the address looks familiar.
+
+B. Disable certificate checks temporarily.
+
+C. Stop and verify the site through an official channel.
+
+D. Use private browsing to bypass the warning.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses certificate warnings directly: stop and verify the site through an official channel.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for certificate warnings.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: proceed because the address looks familiar. B – Incorrectly treats the following as an adequate safeguard: disable certificate checks temporarily. D – Incorrectly treats the following as an adequate safeguard: use private browsing to bypass the warning.
+
+Recommended Training: Certificate warnings — recognition and safe response
+
+---
+
+Question ID: SB028
+
+Category: Safe Browsing
+
+Subcategory: Software downloads
+
+Difficulty: Intermediate
+
+Question: A search result offers a free installer for a popular paid application. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Install it after reading anonymous positive comments.
+
+B. Obtain software from the official or authorized distribution source.
+
+C. Trust the highest ranked download.
+
+D. Use the installer if its icon matches.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses software downloads directly: obtain software from the official or authorized distribution source.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for software downloads.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: install it after reading anonymous positive comments. C – Incorrectly treats the following as an adequate safeguard: trust the highest ranked download. D – Incorrectly treats the following as an adequate safeguard: use the installer if its icon matches.
+
+Recommended Training: Software downloads — recognition and safe response
+
+---
+
+Question ID: SB029
+
+Category: Safe Browsing
+
+Subcategory: Browser extensions
+
+Difficulty: Intermediate
+
+Question: A simple calculator extension requests access to all website data. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Reject unnecessary permissions and choose a narrowly scoped alternative.
+
+B. Grant access because it has many downloads.
+
+C. Grant access because calculators are harmless.
+
+D. Install it and hide the toolbar icon.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses browser extensions directly: reject unnecessary permissions and choose a narrowly scoped alternative.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser extensions.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: grant access because it has many downloads. C – Incorrectly treats the following as an adequate safeguard: grant access because calculators are harmless. D – Incorrectly treats the following as an adequate safeguard: install it and hide the toolbar icon.
+
+Recommended Training: Browser extensions — recognition and safe response
+
+---
+
+Question ID: SB030
+
+Category: Safe Browsing
+
+Subcategory: Public Wi-Fi
+
+Difficulty: Intermediate
+
+Question: Two similarly named networks appear at an airport. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Confirm the official network and prefer trusted connectivity for sensitive tasks.
+
+B. Choose the strongest signal.
+
+C. Trust the network with the airport logo in its portal.
+
+D. Choose the network without a password.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses public wi-fi directly: confirm the official network and prefer trusted connectivity for sensitive tasks.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for public wi-fi.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: choose the strongest signal. C – Incorrectly treats the following as an adequate safeguard: trust the network with the airport logo in its portal. D – Incorrectly treats the following as an adequate safeguard: choose the network without a password.
+
+Recommended Training: Public Wi-Fi — recognition and safe response
+
+---
+
+Question ID: SB031
+
+Category: Safe Browsing
+
+Subcategory: Malicious advertisements
+
+Difficulty: Intermediate
+
+Question: A webpage displays a banner claiming your browser needs an urgent update. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Update through the browser's own settings or official source.
+
+B. Download the update in private mode.
+
+C. Trust the banner because it appears on a popular site.
+
+D. Install the banner's update.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses malicious advertisements directly: update through the browser's own settings or official source.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for malicious advertisements.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: download the update in private mode. C – Incorrectly treats the following as an adequate safeguard: trust the banner because it appears on a popular site. D – Incorrectly treats the following as an adequate safeguard: install the banner's update.
+
+Recommended Training: Malicious advertisements — recognition and safe response
+
+---
+
+Question ID: SB032
+
+Category: Safe Browsing
+
+Subcategory: Browser permissions
+
+Difficulty: Intermediate
+
+Question: A news site asks for microphone access to read an article. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Allow it until the article loads.
+
+B. Allow it because the site is encrypted.
+
+C. Deny the unrelated permission.
+
+D. Allow it because you can close the tab later.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses browser permissions directly: deny the unrelated permission.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow it until the article loads. B – Incorrectly treats the following as an adequate safeguard: allow it because the site is encrypted. D – Incorrectly treats the following as an adequate safeguard: allow it because you can close the tab later.
+
+Recommended Training: Browser permissions — recognition and safe response
+
+---
+
+Question ID: SB033
+
+Category: Safe Browsing
+
+Subcategory: Notification abuse
+
+Difficulty: Intermediate
+
+Question: A site asks you to enable notifications to prove you are human. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Decline the request and leave if access depends on it.
+
+B. Allow them because notifications cannot contain scams.
+
+C. Allow them and mute the device.
+
+D. Allow notifications to finish verification.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses notification abuse directly: decline the request and leave if access depends on it.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for notification abuse.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: allow them because notifications cannot contain scams. C – Incorrectly treats the following as an adequate safeguard: allow them and mute the device. D – Incorrectly treats the following as an adequate safeguard: allow notifications to finish verification.
+
+Recommended Training: Notification abuse — recognition and safe response
+
+---
+
+Question ID: SB034
+
+Category: Safe Browsing
+
+Subcategory: Cookie privacy
+
+Difficulty: Intermediate
+
+Question: A site offers optional advertising cookies alongside essential cookies. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Reject browser updates to prevent tracking.
+
+B. Choose only necessary cookies if you want to minimize tracking.
+
+C. Use a different screen size to avoid tracking.
+
+D. Accept all because cookies are always required.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses cookie privacy directly: choose only necessary cookies if you want to minimize tracking.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for cookie privacy.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: reject browser updates to prevent tracking. C – Incorrectly treats the following as an adequate safeguard: use a different screen size to avoid tracking. D – Incorrectly treats the following as an adequate safeguard: accept all because cookies are always required.
+
+Recommended Training: Cookie privacy — recognition and safe response
+
+---
+
+Question ID: SB035
+
+Category: Safe Browsing
+
+Subcategory: Private browsing
+
+Difficulty: Intermediate
+
+Question: You need to understand what private browsing protects on a shared device. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Assume it blocks malicious downloads.
+
+B. Assume it hides activity from the network operator.
+
+C. Use it to reduce local history while recognizing network and site visibility.
+
+D. Assume it makes entered credentials anonymous.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses private browsing directly: use it to reduce local history while recognizing network and site visibility.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for private browsing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: assume it blocks malicious downloads. B – Incorrectly treats the following as an adequate safeguard: assume it hides activity from the network operator. D – Incorrectly treats the following as an adequate safeguard: assume it makes entered credentials anonymous.
+
+Recommended Training: Private browsing — recognition and safe response
+
+---
+
+Question ID: SB036
+
+Category: Safe Browsing
+
+Subcategory: Browser updates
+
+Difficulty: Intermediate
+
+Question: Your browser announces an available security update in its settings. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Use private mode instead of updating.
+
+B. Install the official update promptly.
+
+C. Disable updates to preserve familiar features.
+
+D. Wait until websites stop working.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses browser updates directly: install the official update promptly.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser updates.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: use private mode instead of updating. C – Incorrectly treats the following as an adequate safeguard: disable updates to preserve familiar features. D – Incorrectly treats the following as an adequate safeguard: wait until websites stop working.
+
+Recommended Training: Browser updates — recognition and safe response
+
+---
+
+Question ID: SB037
+
+Category: Safe Browsing
+
+Subcategory: Online transactions
+
+Difficulty: Intermediate
+
+Question: A seller asks you to leave a marketplace and pay through an unfamiliar page. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Pay outside the platform for a discount.
+
+B. Use the marketplace's approved payment and protection process.
+
+C. Use a small initial payment to verify the seller.
+
+D. Trust a screenshot of the seller's rating.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses online transactions directly: use the marketplace's approved payment and protection process.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for online transactions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: pay outside the platform for a discount. C – Incorrectly treats the following as an adequate safeguard: use a small initial payment to verify the seller. D – Incorrectly treats the following as an adequate safeguard: trust a screenshot of the seller's rating.
+
+Recommended Training: Online transactions — recognition and safe response
+
+---
+
+Question ID: SB038
+
+Category: Safe Browsing
+
+Subcategory: Download verification
+
+Difficulty: Intermediate
+
+Question: An official vendor publishes a checksum for an installer. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Use a checksum supplied by an unrelated download mirror.
+
+B. Compare only the filename.
+
+C. Trust the file size alone.
+
+D. Compare the downloaded file against the trusted published checksum.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses download verification directly: compare the downloaded file against the trusted published checksum.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for download verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: use a checksum supplied by an unrelated download mirror. B – Incorrectly treats the following as an adequate safeguard: compare only the filename. C – Incorrectly treats the following as an adequate safeguard: trust the file size alone.
+
+Recommended Training: Download verification — recognition and safe response
+
+---
+
+Question ID: SB039
+
+Category: Safe Browsing
+
+Subcategory: Site redirects
+
+Difficulty: Intermediate
+
+Question: A familiar website unexpectedly redirects to an unrelated login domain. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Enter a secondary password to test the page.
+
+B. Continue because the first site was familiar.
+
+C. Stop and verify the destination through the official service.
+
+D. Trust the redirect because it was automatic.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses site redirects directly: stop and verify the destination through the official service.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for site redirects.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: enter a secondary password to test the page. B – Incorrectly treats the following as an adequate safeguard: continue because the first site was familiar. D – Incorrectly treats the following as an adequate safeguard: trust the redirect because it was automatic.
+
+Recommended Training: Site redirects — recognition and safe response
+
+---
+
+Question ID: SB040
+
+Category: Safe Browsing
+
+Subcategory: Browser profiles
+
+Difficulty: Intermediate
+
+Question: A shared computer offers to synchronize your browser profile. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Sync and close the window afterward.
+
+B. Avoid syncing personal credentials and data to the shared device.
+
+C. Sync only passwords for convenience.
+
+D. Trust the device because it is in a library.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses browser profiles directly: avoid syncing personal credentials and data to the shared device.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser profiles.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: sync and close the window afterward. C – Incorrectly treats the following as an adequate safeguard: sync only passwords for convenience. D – Incorrectly treats the following as an adequate safeguard: trust the device because it is in a library.
+
+Recommended Training: Browser profiles — recognition and safe response
+
+---
+
+Question ID: SB041
+
+Category: Safe Browsing
+
+Subcategory: Location permissions
+
+Difficulty: Intermediate
+
+Question: A simple online dictionary requests precise location access. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Allow because location is not a password.
+
+B. Allow and clear history afterward.
+
+C. Deny location access unless a justified feature requires it.
+
+D. Allow because the site is popular.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses location permissions directly: deny location access unless a justified feature requires it.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for location permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow because location is not a password. B – Incorrectly treats the following as an adequate safeguard: allow and clear history afterward. D – Incorrectly treats the following as an adequate safeguard: allow because the site is popular.
+
+Recommended Training: Location permissions — recognition and safe response
+
+---
+
+Question ID: SB042
+
+Category: Safe Browsing
+
+Subcategory: Camera permissions
+
+Difficulty: Intermediate
+
+Question: A shopping site unexpectedly requests camera access before checkout. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Allow access while covering the lens.
+
+B. Allow access because the browser asked for consent.
+
+C. Deny the unrelated request and verify the checkout process.
+
+D. Allow access because payment is pending.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses camera permissions directly: deny the unrelated request and verify the checkout process.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for camera permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow access while covering the lens. B – Incorrectly treats the following as an adequate safeguard: allow access because the browser asked for consent. D – Incorrectly treats the following as an adequate safeguard: allow access because payment is pending.
+
+Recommended Training: Camera permissions — recognition and safe response
+
+---
+
+Question ID: SB043
+
+Category: Safe Browsing
+
+Subcategory: Pop-up scams
+
+Difficulty: Intermediate
+
+Question: A webpage claims your device is infected and demands a support call. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Pay to remove the warning.
+
+B. Download the offered scanner.
+
+C. Call the displayed number.
+
+D. Close the page and use trusted security tools or support.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses pop-up scams directly: close the page and use trusted security tools or support.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for pop-up scams.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: pay to remove the warning. B – Incorrectly treats the following as an adequate safeguard: download the offered scanner. C – Incorrectly treats the following as an adequate safeguard: call the displayed number.
+
+Recommended Training: Pop-up scams — recognition and safe response
+
+---
+
+Question ID: SB044
+
+Category: Safe Browsing
+
+Subcategory: Browser data
+
+Difficulty: Intermediate
+
+Question: You are selling a device containing saved browser credentials. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Remove the browser shortcut.
+
+B. Clear the last hour of history.
+
+C. Sign out, remove personal data and securely reset the device.
+
+D. Delete bookmarks only.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses browser data directly: sign out, remove personal data and securely reset the device.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser data.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: remove the browser shortcut. B – Incorrectly treats the following as an adequate safeguard: clear the last hour of history. D – Incorrectly treats the following as an adequate safeguard: delete bookmarks only.
+
+Recommended Training: Browser data — recognition and safe response
+
+---
+
+Question ID: SB045
+
+Category: Safe Browsing
+
+Subcategory: Untrusted documents
+
+Difficulty: Intermediate
+
+Question: A website offers an unexpected document that asks to enable active content. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Open it using a different browser profile.
+
+B. Enable it after renaming the file.
+
+C. Enable it because the document is read-only.
+
+D. Avoid enabling content and verify the document source.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses untrusted documents directly: avoid enabling content and verify the document source.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for untrusted documents.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: open it using a different browser profile. B – Incorrectly treats the following as an adequate safeguard: enable it after renaming the file. C – Incorrectly treats the following as an adequate safeguard: enable it because the document is read-only.
+
+Recommended Training: Untrusted documents — recognition and safe response
+
+---
+
+Question ID: SB046
+
+Category: Safe Browsing
+
+Subcategory: Search result trust
+
+Difficulty: Advanced
+
+Question: A sponsored result imitates a familiar government service. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Use the verified official government address.
+
+B. Trust the sponsored label as official approval.
+
+C. Trust the result with the most polished description.
+
+D. Trust the first result automatically.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses search result trust directly: use the verified official government address.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for search result trust.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: trust the sponsored label as official approval. C – Incorrectly treats the following as an adequate safeguard: trust the result with the most polished description. D – Incorrectly treats the following as an adequate safeguard: trust the first result automatically.
+
+Recommended Training: Search result trust — recognition and safe response
+
+---
+
+Question ID: SB047
+
+Category: Safe Browsing
+
+Subcategory: Tracking links
+
+Difficulty: Advanced
+
+Question: A link contains unnecessary personal identifiers in its query string. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Avoid sharing the full link and use a clean official address when appropriate.
+
+B. Share it because query strings are always anonymous.
+
+C. Shorten it and assume identifiers disappear.
+
+D. Post it privately without checking its contents.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses tracking links directly: avoid sharing the full link and use a clean official address when appropriate.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for tracking links.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: share it because query strings are always anonymous. C – Incorrectly treats the following as an adequate safeguard: shorten it and assume identifiers disappear. D – Incorrectly treats the following as an adequate safeguard: post it privately without checking its contents.
+
+Recommended Training: Tracking links — recognition and safe response
+
+---
+
+Question ID: SB048
+
+Category: Safe Browsing
+
+Subcategory: Autofill privacy
+
+Difficulty: Advanced
+
+Question: A shared browser offers to save your payment card. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Save it because the card number is masked.
+
+B. Decline saving sensitive payment data on the shared browser.
+
+C. Save it and rely on closing the tab.
+
+D. Save it under a different profile name.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses autofill privacy directly: decline saving sensitive payment data on the shared browser.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for autofill privacy.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: save it because the card number is masked. C – Incorrectly treats the following as an adequate safeguard: save it and rely on closing the tab. D – Incorrectly treats the following as an adequate safeguard: save it under a different profile name.
+
+Recommended Training: Autofill privacy — recognition and safe response
+
+---
+
+Question ID: SB049
+
+Category: Safe Browsing
+
+Subcategory: Network security
+
+Difficulty: Advanced
+
+Question: A public hotspot asks you to install a certificate to access the internet. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Avoid installing an unverified certificate and use trusted connectivity.
+
+B. Install it only for the duration of the visit.
+
+C. Install it because the hotspot is free.
+
+D. Install it and use HTTPS afterward.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses network security directly: avoid installing an unverified certificate and use trusted connectivity.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for network security.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: install it only for the duration of the visit. C – Incorrectly treats the following as an adequate safeguard: install it because the hotspot is free. D – Incorrectly treats the following as an adequate safeguard: install it and use HTTPS afterward.
+
+Recommended Training: Network security — recognition and safe response
+
+---
+
+Question ID: SB050
+
+Category: Safe Browsing
+
+Subcategory: Extension maintenance
+
+Difficulty: Advanced
+
+Question: An installed extension changes ownership and requests broader permissions. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Review the change and remove or disable it if the access is unjustified.
+
+B. Keep it because it has an established name.
+
+C. Approve because it was previously trusted.
+
+D. Approve and clear browsing history.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses extension maintenance directly: review the change and remove or disable it if the access is unjustified.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for extension maintenance.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: keep it because it has an established name. C – Incorrectly treats the following as an adequate safeguard: approve because it was previously trusted. D – Incorrectly treats the following as an adequate safeguard: approve and clear browsing history.
+
+Recommended Training: Extension maintenance — recognition and safe response
+
+---
+
+Question ID: SB051
+
+Category: Safe Browsing
+
+Subcategory: HTTPS limits
+
+Difficulty: Advanced
+
+Question: An unfamiliar shop displays a valid HTTPS connection. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Verify the merchant independently before entering payment details.
+
+B. Trust the shop because traffic is encrypted.
+
+C. Trust it because the certificate is valid.
+
+D. Use the site because its logo looks familiar.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing https limits rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for https limits.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: trust the shop because traffic is encrypted. C – Incorrectly treats the following as an adequate safeguard: trust it because the certificate is valid. D – Incorrectly treats the following as an adequate safeguard: use the site because its logo looks familiar.
+
+Recommended Training: HTTPS limits — recognition and safe response
+
+---
+
+Question ID: SB052
+
+Category: Safe Browsing
+
+Subcategory: Certificate warnings
+
+Difficulty: Advanced
+
+Question: Your browser warns that a banking site's certificate is invalid. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Disable certificate checks temporarily.
+
+B. Proceed because the address looks familiar.
+
+C. Use private browsing to bypass the warning.
+
+D. Stop and verify the site through an official channel.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing certificate warnings rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for certificate warnings.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: disable certificate checks temporarily. B – Incorrectly treats the following as an adequate safeguard: proceed because the address looks familiar. C – Incorrectly treats the following as an adequate safeguard: use private browsing to bypass the warning.
+
+Recommended Training: Certificate warnings — recognition and safe response
+
+---
+
+Question ID: SB053
+
+Category: Safe Browsing
+
+Subcategory: Software downloads
+
+Difficulty: Advanced
+
+Question: A search result offers a free installer for a popular paid application. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Obtain software from the official or authorized distribution source.
+
+B. Use the installer if its icon matches.
+
+C. Install it after reading anonymous positive comments.
+
+D. Trust the highest ranked download.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing software downloads rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for software downloads.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: use the installer if its icon matches. C – Incorrectly treats the following as an adequate safeguard: install it after reading anonymous positive comments. D – Incorrectly treats the following as an adequate safeguard: trust the highest ranked download.
+
+Recommended Training: Software downloads — recognition and safe response
+
+---
+
+Question ID: SB054
+
+Category: Safe Browsing
+
+Subcategory: Browser extensions
+
+Difficulty: Advanced
+
+Question: A simple calculator extension requests access to all website data. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Reject unnecessary permissions and choose a narrowly scoped alternative.
+
+B. Grant access because it has many downloads.
+
+C. Grant access because calculators are harmless.
+
+D. Install it and hide the toolbar icon.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing browser extensions rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser extensions.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: grant access because it has many downloads. C – Incorrectly treats the following as an adequate safeguard: grant access because calculators are harmless. D – Incorrectly treats the following as an adequate safeguard: install it and hide the toolbar icon.
+
+Recommended Training: Browser extensions — recognition and safe response
+
+---
+
+Question ID: SB055
+
+Category: Safe Browsing
+
+Subcategory: Public Wi-Fi
+
+Difficulty: Advanced
+
+Question: Two similarly named networks appear at an airport. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Choose the network without a password.
+
+B. Trust the network with the airport logo in its portal.
+
+C. Confirm the official network and prefer trusted connectivity for sensitive tasks.
+
+D. Choose the strongest signal.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing public wi-fi rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for public wi-fi.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: choose the network without a password. B – Incorrectly treats the following as an adequate safeguard: trust the network with the airport logo in its portal. D – Incorrectly treats the following as an adequate safeguard: choose the strongest signal.
+
+Recommended Training: Public Wi-Fi — recognition and safe response
+
+---
+
+Question ID: SB056
+
+Category: Safe Browsing
+
+Subcategory: Malicious advertisements
+
+Difficulty: Advanced
+
+Question: A webpage displays a banner claiming your browser needs an urgent update. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Install the banner's update.
+
+B. Download the update in private mode.
+
+C. Trust the banner because it appears on a popular site.
+
+D. Update through the browser's own settings or official source.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing malicious advertisements rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for malicious advertisements.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: install the banner's update. B – Incorrectly treats the following as an adequate safeguard: download the update in private mode. C – Incorrectly treats the following as an adequate safeguard: trust the banner because it appears on a popular site.
+
+Recommended Training: Malicious advertisements — recognition and safe response
+
+---
+
+Question ID: SB057
+
+Category: Safe Browsing
+
+Subcategory: Browser permissions
+
+Difficulty: Advanced
+
+Question: A news site asks for microphone access to read an article. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Allow it because the site is encrypted.
+
+B. Deny the unrelated permission.
+
+C. Allow it because you can close the tab later.
+
+D. Allow it until the article loads.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing browser permissions rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow it because the site is encrypted. C – Incorrectly treats the following as an adequate safeguard: allow it because you can close the tab later. D – Incorrectly treats the following as an adequate safeguard: allow it until the article loads.
+
+Recommended Training: Browser permissions — recognition and safe response
+
+---
+
+Question ID: SB058
+
+Category: Safe Browsing
+
+Subcategory: Notification abuse
+
+Difficulty: Advanced
+
+Question: A site asks you to enable notifications to prove you are human. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Allow notifications to finish verification.
+
+B. Decline the request and leave if access depends on it.
+
+C. Allow them because notifications cannot contain scams.
+
+D. Allow them and mute the device.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing notification abuse rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for notification abuse.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow notifications to finish verification. C – Incorrectly treats the following as an adequate safeguard: allow them because notifications cannot contain scams. D – Incorrectly treats the following as an adequate safeguard: allow them and mute the device.
+
+Recommended Training: Notification abuse — recognition and safe response
+
+---
+
+Question ID: SB059
+
+Category: Safe Browsing
+
+Subcategory: Cookie privacy
+
+Difficulty: Advanced
+
+Question: A site offers optional advertising cookies alongside essential cookies. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Choose only necessary cookies if you want to minimize tracking.
+
+B. Use a different screen size to avoid tracking.
+
+C. Reject browser updates to prevent tracking.
+
+D. Accept all because cookies are always required.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing cookie privacy rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for cookie privacy.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: use a different screen size to avoid tracking. C – Incorrectly treats the following as an adequate safeguard: reject browser updates to prevent tracking. D – Incorrectly treats the following as an adequate safeguard: accept all because cookies are always required.
+
+Recommended Training: Cookie privacy — recognition and safe response
+
+---
+
+Question ID: SB060
+
+Category: Safe Browsing
+
+Subcategory: Private browsing
+
+Difficulty: Advanced
+
+Question: You need to understand what private browsing protects on a shared device. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Use it to reduce local history while recognizing network and site visibility.
+
+B. Assume it makes entered credentials anonymous.
+
+C. Assume it blocks malicious downloads.
+
+D. Assume it hides activity from the network operator.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing private browsing rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for private browsing.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: assume it makes entered credentials anonymous. C – Incorrectly treats the following as an adequate safeguard: assume it blocks malicious downloads. D – Incorrectly treats the following as an adequate safeguard: assume it hides activity from the network operator.
+
+Recommended Training: Private browsing — recognition and safe response
+
+---
+
+Question ID: SB061
+
+Category: Safe Browsing
+
+Subcategory: Browser updates
+
+Difficulty: Advanced
+
+Question: Your browser announces an available security update in its settings. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Install the official update promptly.
+
+B. Disable updates to preserve familiar features.
+
+C. Use private mode instead of updating.
+
+D. Wait until websites stop working.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing browser updates rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser updates.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: disable updates to preserve familiar features. C – Incorrectly treats the following as an adequate safeguard: use private mode instead of updating. D – Incorrectly treats the following as an adequate safeguard: wait until websites stop working.
+
+Recommended Training: Browser updates — recognition and safe response
+
+---
+
+Question ID: SB062
+
+Category: Safe Browsing
+
+Subcategory: Online transactions
+
+Difficulty: Advanced
+
+Question: A seller asks you to leave a marketplace and pay through an unfamiliar page. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Pay outside the platform for a discount.
+
+B. Trust a screenshot of the seller's rating.
+
+C. Use a small initial payment to verify the seller.
+
+D. Use the marketplace's approved payment and protection process.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing online transactions rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for online transactions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: pay outside the platform for a discount. B – Incorrectly treats the following as an adequate safeguard: trust a screenshot of the seller's rating. C – Incorrectly treats the following as an adequate safeguard: use a small initial payment to verify the seller.
+
+Recommended Training: Online transactions — recognition and safe response
+
+---
+
+Question ID: SB063
+
+Category: Safe Browsing
+
+Subcategory: Download verification
+
+Difficulty: Advanced
+
+Question: An official vendor publishes a checksum for an installer. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Compare only the filename.
+
+B. Trust the file size alone.
+
+C. Use a checksum supplied by an unrelated download mirror.
+
+D. Compare the downloaded file against the trusted published checksum.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing download verification rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for download verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: compare only the filename. B – Incorrectly treats the following as an adequate safeguard: trust the file size alone. C – Incorrectly treats the following as an adequate safeguard: use a checksum supplied by an unrelated download mirror.
+
+Recommended Training: Download verification — recognition and safe response
+
+---
+
+Question ID: SB064
+
+Category: Safe Browsing
+
+Subcategory: Site redirects
+
+Difficulty: Advanced
+
+Question: A familiar website unexpectedly redirects to an unrelated login domain. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Enter a secondary password to test the page.
+
+B. Continue because the first site was familiar.
+
+C. Trust the redirect because it was automatic.
+
+D. Stop and verify the destination through the official service.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing site redirects rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for site redirects.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: enter a secondary password to test the page. B – Incorrectly treats the following as an adequate safeguard: continue because the first site was familiar. C – Incorrectly treats the following as an adequate safeguard: trust the redirect because it was automatic.
+
+Recommended Training: Site redirects — recognition and safe response
+
+---
+
+Question ID: SB065
+
+Category: Safe Browsing
+
+Subcategory: Browser profiles
+
+Difficulty: Advanced
+
+Question: A shared computer offers to synchronize your browser profile. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Sync and close the window afterward.
+
+B. Avoid syncing personal credentials and data to the shared device.
+
+C. Sync only passwords for convenience.
+
+D. Trust the device because it is in a library.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing browser profiles rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser profiles.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: sync and close the window afterward. C – Incorrectly treats the following as an adequate safeguard: sync only passwords for convenience. D – Incorrectly treats the following as an adequate safeguard: trust the device because it is in a library.
+
+Recommended Training: Browser profiles — recognition and safe response
+
+---
+
+Question ID: SB066
+
+Category: Safe Browsing
+
+Subcategory: Location permissions
+
+Difficulty: Advanced
+
+Question: A simple online dictionary requests precise location access. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Allow and clear history afterward.
+
+B. Deny location access unless a justified feature requires it.
+
+C. Allow because location is not a password.
+
+D. Allow because the site is popular.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing location permissions rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for location permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow and clear history afterward. C – Incorrectly treats the following as an adequate safeguard: allow because location is not a password. D – Incorrectly treats the following as an adequate safeguard: allow because the site is popular.
+
+Recommended Training: Location permissions — recognition and safe response
+
+---
+
+Question ID: SB067
+
+Category: Safe Browsing
+
+Subcategory: Camera permissions
+
+Difficulty: Advanced
+
+Question: A shopping site unexpectedly requests camera access before checkout. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Allow access because the browser asked for consent.
+
+B. Deny the unrelated request and verify the checkout process.
+
+C. Allow access while covering the lens.
+
+D. Allow access because payment is pending.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing camera permissions rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for camera permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow access because the browser asked for consent. C – Incorrectly treats the following as an adequate safeguard: allow access while covering the lens. D – Incorrectly treats the following as an adequate safeguard: allow access because payment is pending.
+
+Recommended Training: Camera permissions — recognition and safe response
+
+---
+
+Question ID: SB068
+
+Category: Safe Browsing
+
+Subcategory: Pop-up scams
+
+Difficulty: Advanced
+
+Question: A webpage claims your device is infected and demands a support call. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Download the offered scanner.
+
+B. Pay to remove the warning.
+
+C. Close the page and use trusted security tools or support.
+
+D. Call the displayed number.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing pop-up scams rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for pop-up scams.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: download the offered scanner. B – Incorrectly treats the following as an adequate safeguard: pay to remove the warning. D – Incorrectly treats the following as an adequate safeguard: call the displayed number.
+
+Recommended Training: Pop-up scams — recognition and safe response
+
+---
+
+Question ID: SB069
+
+Category: Safe Browsing
+
+Subcategory: Browser data
+
+Difficulty: Advanced
+
+Question: You are selling a device containing saved browser credentials. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Clear the last hour of history.
+
+B. Delete bookmarks only.
+
+C. Remove the browser shortcut.
+
+D. Sign out, remove personal data and securely reset the device.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing browser data rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser data.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: clear the last hour of history. B – Incorrectly treats the following as an adequate safeguard: delete bookmarks only. C – Incorrectly treats the following as an adequate safeguard: remove the browser shortcut.
+
+Recommended Training: Browser data — recognition and safe response
+
+---
+
+Question ID: SB070
+
+Category: Safe Browsing
+
+Subcategory: Untrusted documents
+
+Difficulty: Advanced
+
+Question: A website offers an unexpected document that asks to enable active content. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Avoid enabling content and verify the document source.
+
+B. Open it using a different browser profile.
+
+C. Enable it after renaming the file.
+
+D. Enable it because the document is read-only.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing untrusted documents rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for untrusted documents.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: open it using a different browser profile. C – Incorrectly treats the following as an adequate safeguard: enable it after renaming the file. D – Incorrectly treats the following as an adequate safeguard: enable it because the document is read-only.
+
+Recommended Training: Untrusted documents — recognition and safe response
+
+---
+
+Question ID: SB071
+
+Category: Safe Browsing
+
+Subcategory: Search result trust
+
+Difficulty: Advanced
+
+Question: A sponsored result imitates a familiar government service. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Trust the first result automatically.
+
+B. Trust the result with the most polished description.
+
+C. Use the verified official government address.
+
+D. Trust the sponsored label as official approval.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing search result trust rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for search result trust.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the first result automatically. B – Incorrectly treats the following as an adequate safeguard: trust the result with the most polished description. D – Incorrectly treats the following as an adequate safeguard: trust the sponsored label as official approval.
+
+Recommended Training: Search result trust — recognition and safe response
+
+---
+
+Question ID: SB072
+
+Category: Safe Browsing
+
+Subcategory: Tracking links
+
+Difficulty: Advanced
+
+Question: A link contains unnecessary personal identifiers in its query string. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Post it privately without checking its contents.
+
+B. Share it because query strings are always anonymous.
+
+C. Avoid sharing the full link and use a clean official address when appropriate.
+
+D. Shorten it and assume identifiers disappear.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing tracking links rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for tracking links.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: post it privately without checking its contents. B – Incorrectly treats the following as an adequate safeguard: share it because query strings are always anonymous. D – Incorrectly treats the following as an adequate safeguard: shorten it and assume identifiers disappear.
+
+Recommended Training: Tracking links — recognition and safe response
+
+---
+
+Question ID: SB073
+
+Category: Safe Browsing
+
+Subcategory: Autofill privacy
+
+Difficulty: Advanced
+
+Question: A shared browser offers to save your payment card. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Decline saving sensitive payment data on the shared browser.
+
+B. Save it and rely on closing the tab.
+
+C. Save it under a different profile name.
+
+D. Save it because the card number is masked.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing autofill privacy rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for autofill privacy.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: save it and rely on closing the tab. C – Incorrectly treats the following as an adequate safeguard: save it under a different profile name. D – Incorrectly treats the following as an adequate safeguard: save it because the card number is masked.
+
+Recommended Training: Autofill privacy — recognition and safe response
+
+---
+
+Question ID: SB074
+
+Category: Safe Browsing
+
+Subcategory: Network security
+
+Difficulty: Advanced
+
+Question: A public hotspot asks you to install a certificate to access the internet. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Install it and use HTTPS afterward.
+
+B. Install it only for the duration of the visit.
+
+C. Install it because the hotspot is free.
+
+D. Avoid installing an unverified certificate and use trusted connectivity.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing network security rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for network security.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: install it and use HTTPS afterward. B – Incorrectly treats the following as an adequate safeguard: install it only for the duration of the visit. C – Incorrectly treats the following as an adequate safeguard: install it because the hotspot is free.
+
+Recommended Training: Network security — recognition and safe response
+
+---
+
+Question ID: SB075
+
+Category: Safe Browsing
+
+Subcategory: Extension maintenance
+
+Difficulty: Advanced
+
+Question: An installed extension changes ownership and requests broader permissions. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Approve and clear browsing history.
+
+B. Keep it because it has an established name.
+
+C. Review the change and remove or disable it if the access is unjustified.
+
+D. Approve because it was previously trusted.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing extension maintenance rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for extension maintenance.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: approve and clear browsing history. B – Incorrectly treats the following as an adequate safeguard: keep it because it has an established name. D – Incorrectly treats the following as an adequate safeguard: approve because it was previously trusted.
+
+Recommended Training: Extension maintenance — recognition and safe response
+
+---
+
+Question ID: SB076
+
+Category: Safe Browsing
+
+Subcategory: HTTPS limits
+
+Difficulty: Advanced
+
+Question: An unfamiliar shop displays a valid HTTPS connection. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Trust the shop because traffic is encrypted.
+
+B. Trust it because the certificate is valid.
+
+C. Use the site because its logo looks familiar.
+
+D. Verify the merchant independently before entering payment details.
+
+Correct Answer: D
+
+Explanation: The priority is to verify the merchant independently before entering payment details; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for https limits.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the shop because traffic is encrypted. B – Incorrectly treats the following as an adequate safeguard: trust it because the certificate is valid. C – Incorrectly treats the following as an adequate safeguard: use the site because its logo looks familiar.
+
+Recommended Training: HTTPS limits — recognition and safe response
+
+---
+
+Question ID: SB077
+
+Category: Safe Browsing
+
+Subcategory: Certificate warnings
+
+Difficulty: Advanced
+
+Question: Your browser warns that a banking site's certificate is invalid. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Stop and verify the site through an official channel.
+
+B. Use private browsing to bypass the warning.
+
+C. Disable certificate checks temporarily.
+
+D. Proceed because the address looks familiar.
+
+Correct Answer: A
+
+Explanation: The priority is to stop and verify the site through an official channel; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for certificate warnings.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: use private browsing to bypass the warning. C – Incorrectly treats the following as an adequate safeguard: disable certificate checks temporarily. D – Incorrectly treats the following as an adequate safeguard: proceed because the address looks familiar.
+
+Recommended Training: Certificate warnings — recognition and safe response
+
+---
+
+Question ID: SB078
+
+Category: Safe Browsing
+
+Subcategory: Software downloads
+
+Difficulty: Advanced
+
+Question: A search result offers a free installer for a popular paid application. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Install it after reading anonymous positive comments.
+
+B. Obtain software from the official or authorized distribution source.
+
+C. Use the installer if its icon matches.
+
+D. Trust the highest ranked download.
+
+Correct Answer: B
+
+Explanation: The priority is to obtain software from the official or authorized distribution source; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for software downloads.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: install it after reading anonymous positive comments. C – Incorrectly treats the following as an adequate safeguard: use the installer if its icon matches. D – Incorrectly treats the following as an adequate safeguard: trust the highest ranked download.
+
+Recommended Training: Software downloads — recognition and safe response
+
+---
+
+Question ID: SB079
+
+Category: Safe Browsing
+
+Subcategory: Browser extensions
+
+Difficulty: Advanced
+
+Question: A simple calculator extension requests access to all website data. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Grant access because it has many downloads.
+
+B. Install it and hide the toolbar icon.
+
+C. Grant access because calculators are harmless.
+
+D. Reject unnecessary permissions and choose a narrowly scoped alternative.
+
+Correct Answer: D
+
+Explanation: The priority is to reject unnecessary permissions and choose a narrowly scoped alternative; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser extensions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: grant access because it has many downloads. B – Incorrectly treats the following as an adequate safeguard: install it and hide the toolbar icon. C – Incorrectly treats the following as an adequate safeguard: grant access because calculators are harmless.
+
+Recommended Training: Browser extensions — recognition and safe response
+
+---
+
+Question ID: SB080
+
+Category: Safe Browsing
+
+Subcategory: Public Wi-Fi
+
+Difficulty: Advanced
+
+Question: Two similarly named networks appear at an airport. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Choose the strongest signal.
+
+B. Choose the network without a password.
+
+C. Confirm the official network and prefer trusted connectivity for sensitive tasks.
+
+D. Trust the network with the airport logo in its portal.
+
+Correct Answer: C
+
+Explanation: The priority is to confirm the official network and prefer trusted connectivity for sensitive tasks; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for public wi-fi.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: choose the strongest signal. B – Incorrectly treats the following as an adequate safeguard: choose the network without a password. D – Incorrectly treats the following as an adequate safeguard: trust the network with the airport logo in its portal.
+
+Recommended Training: Public Wi-Fi — recognition and safe response
+
+---
+
+Question ID: SB081
+
+Category: Safe Browsing
+
+Subcategory: Malicious advertisements
+
+Difficulty: Challenging
+
+Question: A webpage displays a banner claiming your browser needs an urgent update. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Download the update in private mode.
+
+B. Update through the browser's own settings or official source.
+
+C. Trust the banner because it appears on a popular site.
+
+D. Install the banner's update.
+
+Correct Answer: B
+
+Explanation: The priority is to update through the browser's own settings or official source; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for malicious advertisements.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: download the update in private mode. C – Incorrectly treats the following as an adequate safeguard: trust the banner because it appears on a popular site. D – Incorrectly treats the following as an adequate safeguard: install the banner's update.
+
+Recommended Training: Malicious advertisements — recognition and safe response
+
+---
+
+Question ID: SB082
+
+Category: Safe Browsing
+
+Subcategory: Browser permissions
+
+Difficulty: Challenging
+
+Question: A news site asks for microphone access to read an article. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Allow it until the article loads.
+
+B. Allow it because the site is encrypted.
+
+C. Allow it because you can close the tab later.
+
+D. Deny the unrelated permission.
+
+Correct Answer: D
+
+Explanation: The priority is to deny the unrelated permission; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow it until the article loads. B – Incorrectly treats the following as an adequate safeguard: allow it because the site is encrypted. C – Incorrectly treats the following as an adequate safeguard: allow it because you can close the tab later.
+
+Recommended Training: Browser permissions — recognition and safe response
+
+---
+
+Question ID: SB083
+
+Category: Safe Browsing
+
+Subcategory: Notification abuse
+
+Difficulty: Challenging
+
+Question: A site asks you to enable notifications to prove you are human. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Allow them and mute the device.
+
+B. Allow notifications to finish verification.
+
+C. Decline the request and leave if access depends on it.
+
+D. Allow them because notifications cannot contain scams.
+
+Correct Answer: C
+
+Explanation: The priority is to decline the request and leave if access depends on it; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for notification abuse.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow them and mute the device. B – Incorrectly treats the following as an adequate safeguard: allow notifications to finish verification. D – Incorrectly treats the following as an adequate safeguard: allow them because notifications cannot contain scams.
+
+Recommended Training: Notification abuse — recognition and safe response
+
+---
+
+Question ID: SB084
+
+Category: Safe Browsing
+
+Subcategory: Cookie privacy
+
+Difficulty: Challenging
+
+Question: A site offers optional advertising cookies alongside essential cookies. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Choose only necessary cookies if you want to minimize tracking.
+
+B. Reject browser updates to prevent tracking.
+
+C. Accept all because cookies are always required.
+
+D. Use a different screen size to avoid tracking.
+
+Correct Answer: A
+
+Explanation: The priority is to choose only necessary cookies if you want to minimize tracking; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for cookie privacy.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: reject browser updates to prevent tracking. C – Incorrectly treats the following as an adequate safeguard: accept all because cookies are always required. D – Incorrectly treats the following as an adequate safeguard: use a different screen size to avoid tracking.
+
+Recommended Training: Cookie privacy — recognition and safe response
+
+---
+
+Question ID: SB085
+
+Category: Safe Browsing
+
+Subcategory: Private browsing
+
+Difficulty: Challenging
+
+Question: You need to understand what private browsing protects on a shared device. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Assume it blocks malicious downloads.
+
+B. Use it to reduce local history while recognizing network and site visibility.
+
+C. Assume it hides activity from the network operator.
+
+D. Assume it makes entered credentials anonymous.
+
+Correct Answer: B
+
+Explanation: The priority is to use it to reduce local history while recognizing network and site visibility; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for private browsing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: assume it blocks malicious downloads. C – Incorrectly treats the following as an adequate safeguard: assume it hides activity from the network operator. D – Incorrectly treats the following as an adequate safeguard: assume it makes entered credentials anonymous.
+
+Recommended Training: Private browsing — recognition and safe response
+
+---
+
+Question ID: SB086
+
+Category: Safe Browsing
+
+Subcategory: Browser updates
+
+Difficulty: Challenging
+
+Question: Your browser announces an available security update in its settings. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Use private mode instead of updating.
+
+B. Install the official update promptly.
+
+C. Wait until websites stop working.
+
+D. Disable updates to preserve familiar features.
+
+Correct Answer: B
+
+Explanation: The priority is to install the official update promptly; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser updates.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: use private mode instead of updating. C – Incorrectly treats the following as an adequate safeguard: wait until websites stop working. D – Incorrectly treats the following as an adequate safeguard: disable updates to preserve familiar features.
+
+Recommended Training: Browser updates — recognition and safe response
+
+---
+
+Question ID: SB087
+
+Category: Safe Browsing
+
+Subcategory: Online transactions
+
+Difficulty: Challenging
+
+Question: A seller asks you to leave a marketplace and pay through an unfamiliar page. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Pay outside the platform for a discount.
+
+B. Trust a screenshot of the seller's rating.
+
+C. Use a small initial payment to verify the seller.
+
+D. Use the marketplace's approved payment and protection process.
+
+Correct Answer: D
+
+Explanation: The priority is to use the marketplace's approved payment and protection process; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for online transactions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: pay outside the platform for a discount. B – Incorrectly treats the following as an adequate safeguard: trust a screenshot of the seller's rating. C – Incorrectly treats the following as an adequate safeguard: use a small initial payment to verify the seller.
+
+Recommended Training: Online transactions — recognition and safe response
+
+---
+
+Question ID: SB088
+
+Category: Safe Browsing
+
+Subcategory: Download verification
+
+Difficulty: Challenging
+
+Question: An official vendor publishes a checksum for an installer. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Trust the file size alone.
+
+B. Compare the downloaded file against the trusted published checksum.
+
+C. Use a checksum supplied by an unrelated download mirror.
+
+D. Compare only the filename.
+
+Correct Answer: B
+
+Explanation: The priority is to compare the downloaded file against the trusted published checksum; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for download verification.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the file size alone. C – Incorrectly treats the following as an adequate safeguard: use a checksum supplied by an unrelated download mirror. D – Incorrectly treats the following as an adequate safeguard: compare only the filename.
+
+Recommended Training: Download verification — recognition and safe response
+
+---
+
+Question ID: SB089
+
+Category: Safe Browsing
+
+Subcategory: Site redirects
+
+Difficulty: Challenging
+
+Question: A familiar website unexpectedly redirects to an unrelated login domain. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Enter a secondary password to test the page.
+
+B. Continue because the first site was familiar.
+
+C. Trust the redirect because it was automatic.
+
+D. Stop and verify the destination through the official service.
+
+Correct Answer: D
+
+Explanation: The priority is to stop and verify the destination through the official service; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for site redirects.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: enter a secondary password to test the page. B – Incorrectly treats the following as an adequate safeguard: continue because the first site was familiar. C – Incorrectly treats the following as an adequate safeguard: trust the redirect because it was automatic.
+
+Recommended Training: Site redirects — recognition and safe response
+
+---
+
+Question ID: SB090
+
+Category: Safe Browsing
+
+Subcategory: Browser profiles
+
+Difficulty: Challenging
+
+Question: A shared computer offers to synchronize your browser profile. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Sync and close the window afterward.
+
+B. Avoid syncing personal credentials and data to the shared device.
+
+C. Sync only passwords for convenience.
+
+D. Trust the device because it is in a library.
+
+Correct Answer: B
+
+Explanation: The priority is to avoid syncing personal credentials and data to the shared device; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser profiles.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: sync and close the window afterward. C – Incorrectly treats the following as an adequate safeguard: sync only passwords for convenience. D – Incorrectly treats the following as an adequate safeguard: trust the device because it is in a library.
+
+Recommended Training: Browser profiles — recognition and safe response
+
+---
+
+Question ID: SB091
+
+Category: Safe Browsing
+
+Subcategory: Location permissions
+
+Difficulty: Challenging
+
+Question: A simple online dictionary requests precise location access. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Allow because the site is popular.
+
+B. Allow and clear history afterward.
+
+C. Deny location access unless a justified feature requires it.
+
+D. Allow because location is not a password.
+
+Correct Answer: C
+
+Explanation: The priority is to deny location access unless a justified feature requires it; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for location permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow because the site is popular. B – Incorrectly treats the following as an adequate safeguard: allow and clear history afterward. D – Incorrectly treats the following as an adequate safeguard: allow because location is not a password.
+
+Recommended Training: Location permissions — recognition and safe response
+
+---
+
+Question ID: SB092
+
+Category: Safe Browsing
+
+Subcategory: Camera permissions
+
+Difficulty: Challenging
+
+Question: A shopping site unexpectedly requests camera access before checkout. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Allow access because the browser asked for consent.
+
+B. Allow access while covering the lens.
+
+C. Allow access because payment is pending.
+
+D. Deny the unrelated request and verify the checkout process.
+
+Correct Answer: D
+
+Explanation: The priority is to deny the unrelated request and verify the checkout process; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for camera permissions.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow access because the browser asked for consent. B – Incorrectly treats the following as an adequate safeguard: allow access while covering the lens. C – Incorrectly treats the following as an adequate safeguard: allow access because payment is pending.
+
+Recommended Training: Camera permissions — recognition and safe response
+
+---
+
+Question ID: SB093
+
+Category: Safe Browsing
+
+Subcategory: Pop-up scams
+
+Difficulty: Challenging
+
+Question: A webpage claims your device is infected and demands a support call. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Pay to remove the warning.
+
+B. Close the page and use trusted security tools or support.
+
+C. Download the offered scanner.
+
+D. Call the displayed number.
+
+Correct Answer: B
+
+Explanation: The priority is to close the page and use trusted security tools or support; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for pop-up scams.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: pay to remove the warning. C – Incorrectly treats the following as an adequate safeguard: download the offered scanner. D – Incorrectly treats the following as an adequate safeguard: call the displayed number.
+
+Recommended Training: Pop-up scams — recognition and safe response
+
+---
+
+Question ID: SB094
+
+Category: Safe Browsing
+
+Subcategory: Browser data
+
+Difficulty: Challenging
+
+Question: You are selling a device containing saved browser credentials. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Remove the browser shortcut.
+
+B. Delete bookmarks only.
+
+C. Sign out, remove personal data and securely reset the device.
+
+D. Clear the last hour of history.
+
+Correct Answer: C
+
+Explanation: The priority is to sign out, remove personal data and securely reset the device; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for browser data.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: remove the browser shortcut. B – Incorrectly treats the following as an adequate safeguard: delete bookmarks only. D – Incorrectly treats the following as an adequate safeguard: clear the last hour of history.
+
+Recommended Training: Browser data — recognition and safe response
+
+---
+
+Question ID: SB095
+
+Category: Safe Browsing
+
+Subcategory: Untrusted documents
+
+Difficulty: Challenging
+
+Question: A website offers an unexpected document that asks to enable active content. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Avoid enabling content and verify the document source.
+
+B. Enable it after renaming the file.
+
+C. Open it using a different browser profile.
+
+D. Enable it because the document is read-only.
+
+Correct Answer: A
+
+Explanation: The priority is to avoid enabling content and verify the document source; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for untrusted documents.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: enable it after renaming the file. C – Incorrectly treats the following as an adequate safeguard: open it using a different browser profile. D – Incorrectly treats the following as an adequate safeguard: enable it because the document is read-only.
+
+Recommended Training: Untrusted documents — recognition and safe response
+
+---
+
+Question ID: SB096
+
+Category: Safe Browsing
+
+Subcategory: Search result trust
+
+Difficulty: Challenging
+
+Question: A sponsored result imitates a familiar government service. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Trust the sponsored label as official approval.
+
+B. Trust the first result automatically.
+
+C. Trust the result with the most polished description.
+
+D. Use the verified official government address.
+
+Correct Answer: D
+
+Explanation: The priority is to use the verified official government address; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for search result trust.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the sponsored label as official approval. B – Incorrectly treats the following as an adequate safeguard: trust the first result automatically. C – Incorrectly treats the following as an adequate safeguard: trust the result with the most polished description.
+
+Recommended Training: Search result trust — recognition and safe response
+
+---
+
+Question ID: SB097
+
+Category: Safe Browsing
+
+Subcategory: Tracking links
+
+Difficulty: Challenging
+
+Question: A link contains unnecessary personal identifiers in its query string. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Shorten it and assume identifiers disappear.
+
+B. Post it privately without checking its contents.
+
+C. Avoid sharing the full link and use a clean official address when appropriate.
+
+D. Share it because query strings are always anonymous.
+
+Correct Answer: C
+
+Explanation: The priority is to avoid sharing the full link and use a clean official address when appropriate; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for tracking links.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: shorten it and assume identifiers disappear. B – Incorrectly treats the following as an adequate safeguard: post it privately without checking its contents. D – Incorrectly treats the following as an adequate safeguard: share it because query strings are always anonymous.
+
+Recommended Training: Tracking links — recognition and safe response
+
+---
+
+Question ID: SB098
+
+Category: Safe Browsing
+
+Subcategory: Autofill privacy
+
+Difficulty: Challenging
+
+Question: A shared browser offers to save your payment card. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Save it and rely on closing the tab.
+
+B. Save it under a different profile name.
+
+C. Decline saving sensitive payment data on the shared browser.
+
+D. Save it because the card number is masked.
+
+Correct Answer: C
+
+Explanation: The priority is to decline saving sensitive payment data on the shared browser; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for autofill privacy.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: save it and rely on closing the tab. B – Incorrectly treats the following as an adequate safeguard: save it under a different profile name. D – Incorrectly treats the following as an adequate safeguard: save it because the card number is masked.
+
+Recommended Training: Autofill privacy — recognition and safe response
+
+---
+
+Question ID: SB099
+
+Category: Safe Browsing
+
+Subcategory: Network security
+
+Difficulty: Challenging
+
+Question: A public hotspot asks you to install a certificate to access the internet. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Install it only for the duration of the visit.
+
+B. Install it because the hotspot is free.
+
+C. Install it and use HTTPS afterward.
+
+D. Avoid installing an unverified certificate and use trusted connectivity.
+
+Correct Answer: D
+
+Explanation: The priority is to avoid installing an unverified certificate and use trusted connectivity; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for network security.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: install it only for the duration of the visit. B – Incorrectly treats the following as an adequate safeguard: install it because the hotspot is free. C – Incorrectly treats the following as an adequate safeguard: install it and use HTTPS afterward.
+
+Recommended Training: Network security — recognition and safe response
+
+---
+
+Question ID: SB100
+
+Category: Safe Browsing
+
+Subcategory: Extension maintenance
+
+Difficulty: Challenging
+
+Question: An installed extension changes ownership and requests broader permissions. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Approve and clear browsing history.
+
+B. Keep it because it has an established name.
+
+C. Review the change and remove or disable it if the access is unjustified.
+
+D. Approve because it was previously trusted.
+
+Correct Answer: C
+
+Explanation: The priority is to review the change and remove or disable it if the access is unjustified; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for extension maintenance.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: approve and clear browsing history. B – Incorrectly treats the following as an adequate safeguard: keep it because it has an established name. D – Incorrectly treats the following as an adequate safeguard: approve because it was previously trusted.
+
+Recommended Training: Extension maintenance — recognition and safe response
+
+---
+

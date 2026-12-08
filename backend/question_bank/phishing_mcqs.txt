@@ -1,0 +1,3008 @@
+# HumanShield — Phishing MCQ Question Bank (PH001–PH100)
+
+Scope: educational assessment of demonstrated phishing-awareness knowledge and simulated decision-making. It does not measure actual user behaviour or detect technical vulnerabilities.
+
+Structure: PH001–PH015 Foundational | PH016–PH045 Intermediate | PH046–PH080 Advanced (scenario-based) | PH081–PH100 Challenging (critical thinking and decision-making)
+
+---
+
+Question ID: PH001
+
+Category: Phishing
+
+Subcategory: Email Phishing (Account Warnings)
+
+Difficulty: Foundational
+
+Question: You receive an email from "IT Helpdesk" saying your university mailbox is almost full and that you must click a link within 24 hours to avoid losing access. What is the safest response?
+
+A. Click the link and sign in quickly so the mailbox is not suspended.
+
+B. Reply to the email and ask the sender to confirm that the request is genuine.
+
+C. Do not use the link; check your mailbox storage through the official university portal or contact IT using its published details.
+
+D. Forward the email to classmates so they can also avoid losing access.
+
+Correct Answer: C
+
+Explanation: Unsolicited warnings that combine a deadline with a link are a classic phishing pattern. Checking through an independently known, official route avoids trusting anything inside the message.
+
+Knowledge Gap: Does not verify unexpected account warnings through an independent, trusted channel.
+
+Distractor Analysis: A – Believes urgency justifies immediate action and trusts the supplied link. B – Believes the sender can vouch for their own message; an attacker will simply confirm it. D – Believes sharing the message helps others, but it spreads a potentially malicious message.
+
+Recommended Training: Recognising urgency-based email phishing and verifying requests independently
+
+---
+
+Question ID: PH002
+
+Category: Phishing
+
+Subcategory: URL Manipulation (Look-alike Domains)
+
+Difficulty: Foundational
+
+Question: PayNest's official website domain is paynest.com. Which of the following addresses is most likely to lead to the genuine PayNest sign-in page?
+
+A. https://www.paynest.com/signin
+
+B. https://www.paynest-secure.com/signin
+
+C. https://www.paynnest.com/signin
+
+D. https://www.paynest.co/signin
+
+Correct Answer: A
+
+Explanation: Only option A has paynest.com as the registered domain. B adds extra words, C adds a repeated letter, and D uses a different top-level domain; each is a different domain that anyone could register.
+
+Knowledge Gap: Cannot distinguish an exact official domain from look-alike variations.
+
+Distractor Analysis: B – Believes adding words like "secure" makes a domain official. C – Overlooks a single extra character (typosquatting). D – Believes a different extension (.co vs .com) still belongs to the same organisation.
+
+Recommended Training: Reading and verifying domain names
+
+---
+
+Question ID: PH003
+
+Category: Phishing
+
+Subcategory: Smishing (Delivery Scams)
+
+Difficulty: Foundational
+
+Question: An SMS from an unknown number says a parcel is on hold and you must pay a small redelivery fee using the link provided. What is the best action?
+
+A. Pay the fee, since it is only a small amount.
+
+B. Reply "STOP" so the sender stops contacting you.
+
+C. Open the link on a laptop instead of your phone, because laptops are safer.
+
+D. Ignore the link and check the delivery through the courier's official app or website using a tracking number you already hold.
+
+Correct Answer: D
+
+Explanation: Small fees are used to lower suspicion and capture card details. Tracking the parcel through the courier's own channel confirms whether any fee is genuinely due.
+
+Knowledge Gap: Believes a low-value request is low-risk and trusts unsolicited SMS links.
+
+Distractor Analysis: A – Equates a small amount with low risk, ignoring card-data theft. B – Believes replying is harmless; it can confirm the number is active. C – Believes the device, not the link's origin, determines safety.
+
+Recommended Training: Smishing recognition and safe SMS handling
+
+---
+
+Question ID: PH004
+
+Category: Phishing
+
+Subcategory: Malicious Attachments
+
+Difficulty: Foundational
+
+Question: An unknown sender emails "Invoice_2291.docm" and says you must click "Enable Content" to view it. What is the safest action?
+
+A. Enable content, because Protected View will keep you safe while previewing.
+
+B. Do not open the file; report the email to IT or the security contact.
+
+C. Scan the file with antivirus and open it if nothing is detected.
+
+D. Open it on your personal phone instead of your computer.
+
+Correct Answer: B
+
+Explanation: Unsolicited macro-enabled documents that ask you to enable content are a common malware delivery method. Antivirus does not detect everything, so the safest choice is not to open it and to report it.
+
+Knowledge Gap: Overestimates antivirus and built-in protections when handling unexpected attachments.
+
+Distractor Analysis: A – Misunderstands that enabling content disables the protection. C – Believes a clean scan guarantees safety. D – Believes switching device removes the risk rather than moving it.
+
+Recommended Training: Safe handling of email attachments
+
+---
+
+Question ID: PH005
+
+Category: Phishing
+
+Subcategory: Vishing (Bank Impersonation)
+
+Difficulty: Foundational
+
+Question: A caller says they are from your bank's fraud team and asks you to read out the code just sent to your phone so they can "cancel a suspicious transaction". What should you do?
+
+A. Read out the code, since the caller already knows your name.
+
+B. Hang up and call the bank using the number on your card or official website.
+
+C. Ask for the caller's employee ID and continue if they provide one.
+
+D. Read out only half of the code to limit the risk.
+
+Correct Answer: B
+
+Explanation: One-time codes must never be shared with anyone. Ending the call and contacting the bank through an official number lets you confirm whether any issue exists.
+
+Knowledge Gap: Does not understand that OTPs must never be disclosed and that callers can be impersonators.
+
+Distractor Analysis: A – Treats knowing personal details as proof of identity. C – Believes an ID number is verifiable; attackers can invent one. D – Believes partial disclosure is safe, but partial codes can still help an attacker.
+
+Recommended Training: Vishing awareness and OTP protection
+
+---
+
+Question ID: PH006
+
+Category: Phishing
+
+Subcategory: QR-Code Phishing
+
+Difficulty: Foundational
+
+Question: A poster in your campus corridor offers "free exam resources" through a QR code that leads to a page asking for your university login. What is the safest response?
+
+A. Scan it; a poster on campus must have been approved.
+
+B. Scan it using a private browsing window.
+
+C. Do not scan it; access resources through the official university portal and report the poster.
+
+D. Scan it and enter your login only if the page looks professional.
+
+Correct Answer: C
+
+Explanation: Anyone can place QR stickers or posters, and a QR code hides its destination. Reaching resources through the official portal avoids entering credentials on an unverified page.
+
+Knowledge Gap: Assumes physical location implies trustworthiness of QR codes.
+
+Distractor Analysis: A – Equates on-campus placement with approval. B – Believes private browsing protects entered credentials. D – Relies on visual appearance, which is easy to copy.
+
+Recommended Training: Safe QR-code use
+
+---
+
+Question ID: PH007
+
+Category: Phishing
+
+Subcategory: Fake Login Pages
+
+Difficulty: Foundational
+
+Question: A page that looks identical to your email provider's login appears after you click a link in a message. Which factor should you rely on most to decide whether it is legitimate?
+
+A. Whether the domain in the address bar matches the provider's official domain.
+
+B. Whether a padlock icon is shown in the browser.
+
+C. Whether the logo and design match the real login page.
+
+D. Whether the page asks only for your username and password.
+
+Correct Answer: A
+
+Explanation: Attackers can copy designs and obtain certificates for their own domains, so only the actual domain reveals who operates the page.
+
+Knowledge Gap: Judges login pages by appearance or padlock rather than by the domain.
+
+Distractor Analysis: B – Believes the padlock proves legitimacy, though it only indicates encryption. C – Trusts visual similarity, which is trivial to copy. D – Believes the type of requested data signals authenticity.
+
+Recommended Training: Identifying fake login pages
+
+---
+
+Question ID: PH008
+
+Category: Phishing
+
+Subcategory: Spear Phishing
+
+Difficulty: Foundational
+
+Question: You receive an email that mentions the conference you attended last week and your supervisor's name, asking you to open a "shared agenda". Why is this more dangerous than a generic mass phishing email?
+
+A. It always contains more advanced malware.
+
+B. It is always sent to a much larger number of people.
+
+C. It always comes from a genuinely compromised account.
+
+D. It uses personal details to appear credible and lower your suspicion.
+
+Correct Answer: D
+
+Explanation: Spear phishing relies on research about the target. Accurate personal context makes the message seem authentic, so people are less likely to scrutinise it.
+
+Knowledge Gap: Does not understand that personalisation is used to build false trust.
+
+Distractor Analysis: A – Assumes technical sophistication, not social credibility, is the difference. B – Confuses spear phishing with mass campaigns. C – Assumes personalised messages must come from real accounts.
+
+Recommended Training: Spear phishing and information oversharing
+
+---
+
+Question ID: PH009
+
+Category: Phishing
+
+Subcategory: Phishing Reporting
+
+Difficulty: Foundational
+
+Question: You spot a phishing email and did not click anything. Why is it still important to report it?
+
+A. Reporting is only required when someone has lost money.
+
+B. Deleting it is enough because the threat disappears with it.
+
+C. Reporting lets the security team block the sender or links and warn others who received it.
+
+D. Reporting only matters if the email contained an attachment.
+
+Correct Answer: C
+
+Explanation: Other recipients may not recognise the message. Reports let defenders block the sender, remove copies, and alert staff or students.
+
+Knowledge Gap: Does not see reporting as a protective action for others.
+
+Distractor Analysis: A – Believes reporting only follows damage. B – Believes personal deletion protects everyone. D – Believes only attachments are dangerous.
+
+Recommended Training: Phishing reporting procedures
+
+---
+
+Question ID: PH010
+
+Category: Phishing
+
+Subcategory: Email Impersonation
+
+Difficulty: Foundational
+
+Question: An email shows the display name of your company's CEO but the sender address is an external free-mail account, and it asks you to buy gift cards urgently. What is the strongest warning sign?
+
+A. The email is short.
+
+B. The display name matches an executive, but the actual address is external and unrelated to the company.
+
+C. The email was sent outside office hours.
+
+D. The email contains no attachment.
+
+Correct Answer: B
+
+Explanation: Display names are easily faked. A mismatch between claimed identity and real sender address, combined with an unusual payment request, strongly indicates impersonation.
+
+Knowledge Gap: Trusts display names without inspecting the actual sender address.
+
+Distractor Analysis: A – Treats message length as a reliable indicator. C – Treats timing as the main sign, though it is weaker evidence. D – Believes only attachments signal danger.
+
+Recommended Training: Detecting impersonation in email
+
+---
+
+Question ID: PH011
+
+Category: Phishing
+
+Subcategory: Credential Theft Response
+
+Difficulty: Foundational
+
+Question: After clicking an email link, you typed your password into a page you now suspect is fake. What should you do first?
+
+A. Change the password immediately through the real website or app, and also on any other account that uses it.
+
+B. Wait a few days to see whether anything unusual happens.
+
+C. Clear your browser history so the page cannot be seen again.
+
+D. Restart your computer.
+
+Correct Answer: A
+
+Explanation: The password must be assumed compromised. Changing it quickly, and anywhere it is reused, limits what an attacker can do.
+
+Knowledge Gap: Does not know to treat entered credentials as compromised immediately.
+
+Distractor Analysis: B – Believes problems will be visible before acting. C – Believes removing evidence removes the risk. D – Believes restarting clears any compromise.
+
+Recommended Training: Responding to credential compromise
+
+---
+
+Question ID: PH012
+
+Category: Phishing
+
+Subcategory: Email Phishing (Indicators)
+
+Difficulty: Foundational
+
+Question: Which of the following is the strongest indicator that an email is a phishing attempt?
+
+A. It contains a company logo.
+
+B. It addresses you by your name.
+
+C. It comes from a "no-reply" address.
+
+D. It creates urgency and asks you to supply credentials through a link.
+
+Correct Answer: D
+
+Explanation: Pressure combined with a request for credentials through a link is the defining pattern of credential phishing. Logos, names, and no-reply addresses are common in legitimate mail too.
+
+Knowledge Gap: Cannot separate behavioural phishing indicators from neutral features.
+
+Distractor Analysis: A – Believes branding indicates fraud or legitimacy. B – Treats personalisation as a signal on its own. C – Believes automated senders are inherently suspicious.
+
+Recommended Training: Phishing red flags
+
+---
+
+Question ID: PH013
+
+Category: Phishing
+
+Subcategory: URL Manipulation (Hidden Links)
+
+Difficulty: Foundational
+
+Question: While reviewing an email, you hover over a button labelled "View Invoice" and your mail app shows a destination unrelated to the sender's company. What does this most likely mean?
+
+A. It is a formatting quirk of the mail app.
+
+B. The visible text may disguise the real destination, so you should not click.
+
+C. The link is safe because the button names a well-known brand.
+
+D. The message has passed spam filtering.
+
+Correct Answer: B
+
+Explanation: Link text and the real destination can differ. A mismatch is a standard sign of a deceptive link.
+
+Knowledge Gap: Does not check where links actually lead before clicking.
+
+Distractor Analysis: A – Dismisses an inconsistency as a software glitch. C – Trusts brand names in link text. D – Believes passing a filter implies safety.
+
+Recommended Training: Inspecting links safely
+
+---
+
+Question ID: PH014
+
+Category: Phishing
+
+Subcategory: Whaling
+
+Difficulty: Foundational
+
+Question: A finance director receives a tailored email appearing to come from the CEO, urgently requesting a confidential wire transfer for an acquisition. What type of attack is this?
+
+A. Bulk phishing
+
+B. Smishing
+
+C. Whaling
+
+D. Baiting
+
+Correct Answer: C
+
+Explanation: Whaling targets senior executives or people with financial authority, using high-value requests and authority pressure.
+
+Knowledge Gap: Cannot identify attacks aimed at high-authority individuals.
+
+Distractor Analysis: A – Confuses a tailored attack with untargeted mass mailing. B – Mistakes the delivery channel (SMS) for the attack type. D – Confuses with baiting, which offers something tempting to lure victims.
+
+Recommended Training: Executive-targeted phishing (whaling)
+
+---
+
+Question ID: PH015
+
+Category: Phishing
+
+Subcategory: Smishing (Banking)
+
+Difficulty: Foundational
+
+Question: A text appearing to be from your bank says your account is locked and provides a link to unlock it. What is the safest way to check your account?
+
+A. Open the bank's official app or type its address yourself.
+
+B. Open the link on another device.
+
+C. Reply to the text asking if it is real.
+
+D. Call the phone number given in the text.
+
+Correct Answer: A
+
+Explanation: Using a channel you control keeps you away from attacker-supplied links and numbers.
+
+Knowledge Gap: Does not separate attacker-supplied contact routes from trusted ones.
+
+Distractor Analysis: B – Believes a different device changes the link's risk. C – Treats the sender as a trustworthy verifier. D – Trusts a number inside the suspicious message.
+
+Recommended Training: Smishing recognition and verification
+
+---
+
+Question ID: PH016
+
+Category: Phishing
+
+Subcategory: Email Impersonation (Reply-To Mismatch)
+
+Difficulty: Intermediate
+
+Question: An email appears to come from hr@yourcompany.com asking you to update payroll details, but its Reply-To address is hr.payroll@gmail-secure.com. What does this mismatch suggest, and what should you do?
+
+A. It is normal for HR systems, so proceed with the update.
+
+B. The internal-looking From address proves the message is verified.
+
+C. Reply to the Reply-To address and ask whether the update is needed.
+
+D. Replies would go to an external address, so treat it as suspicious and confirm through a known HR contact.
+
+Correct Answer: D
+
+Explanation: A different reply address redirects your response to a party you do not know. Verifying through an established HR channel is the safe step.
+
+Knowledge Gap: Does not examine reply addresses and sender consistency.
+
+Distractor Analysis: A – Assumes unusual configurations are routine. B – Believes a familiar From line guarantees authenticity. C – Contacts the possible attacker to verify the request.
+
+Recommended Training: Analysing email sender details
+
+---
+
+Question ID: PH017
+
+Category: Phishing
+
+Subcategory: Spear Phishing (Social Media Reconnaissance)
+
+Difficulty: Intermediate
+
+Question: After a student posts publicly about starting an internship, they receive a message from a "recruiter" quoting the company name and team. Which action best reduces the risk of such targeted attacks?
+
+A. Accept all recruiter connection requests to appear professional.
+
+B. Limit publicly visible personal and employment details, and verify recruiters through official company channels.
+
+C. Use a longer password for the social media account.
+
+D. Use only a nickname in email correspondence.
+
+Correct Answer: B
+
+Explanation: Attackers collect public details to write convincing messages. Reducing exposure and verifying contacts independently addresses the cause.
+
+Knowledge Gap: Does not connect oversharing with targeted phishing.
+
+Distractor Analysis: A – Believes accepting contacts improves safety or reputation. C – Addresses password strength rather than information exposure. D – Believes a nickname hides the information attackers already found.
+
+Recommended Training: Digital footprint and spear phishing
+
+---
+
+Question ID: PH018
+
+Category: Phishing
+
+Subcategory: Vishing (Authority Scam)
+
+Difficulty: Intermediate
+
+Question: A voicemail claims to be from a tax authority, threatens arrest, and demands immediate payment by gift cards. What is the best response?
+
+A. Do not call the number left; contact the agency using details from its official website.
+
+B. Call back the number left to ask for details.
+
+C. Pay part of the amount to avoid arrest.
+
+D. Ask the caller to send a written notice by SMS.
+
+Correct Answer: A
+
+Explanation: Government bodies do not demand gift-card payments or threaten immediate arrest by voicemail. Verification should use official contact details you find yourself.
+
+Knowledge Gap: Does not recognise authority-and-fear tactics or unusual payment demands.
+
+Distractor Analysis: B – Calls an attacker-controlled number. C – Believes partial payment appeases the threat. D – Accepts another unverified message as proof.
+
+Recommended Training: Vishing and authority impersonation
+
+---
+
+Question ID: PH019
+
+Category: Phishing
+
+Subcategory: Smishing (Workplace Credentials)
+
+Difficulty: Intermediate
+
+Question: A text claiming to be from company IT says your VPN token expires today and links to "vpn-renew-secure.com". What is the best response?
+
+A. Use the link, since only staff know the VPN exists.
+
+B. Use the link but enter a temporary password.
+
+C. Do not use the link; verify through the official IT portal or helpdesk contact.
+
+D. Forward the text to coworkers so they can renew too.
+
+Correct Answer: C
+
+Explanation: Attackers research the tools organisations use. Renewals should be confirmed through official IT channels.
+
+Knowledge Gap: Assumes that knowledge of internal tools proves a sender's legitimacy.
+
+Distractor Analysis: A – Believes insider knowledge authenticates a sender. B – Believes a temporary password makes credential entry safe. D – Spreads an unverified message.
+
+Recommended Training: Workplace smishing and IT impersonation
+
+---
+
+Question ID: PH020
+
+Category: Phishing
+
+Subcategory: QR-Code Phishing (Physical Tampering)
+
+Difficulty: Intermediate
+
+Question: A car-park machine has a QR sticker that looks pasted over the original, leading to a payment page requesting card details. What should you do?
+
+A. Scan it and continue if the page address starts with https.
+
+B. Avoid scanning it; pay with the machine or the operator's official app, and report the tampering.
+
+C. Scan it but use a prepaid card.
+
+D. Scan it and check that the page design looks professional.
+
+Correct Answer: B
+
+Explanation: Overlaid stickers are a known fraud tactic. HTTPS and design do not prove ownership, so using the official route is safest.
+
+Knowledge Gap: Does not recognise physically tampered QR codes.
+
+Distractor Analysis: A – Believes HTTPS proves the site is legitimate. C – Believes limiting the card limit removes the harm. D – Relies on the page's appearance.
+
+Recommended Training: Safe QR-code use in public places
+
+---
+
+Question ID: PH021
+
+Category: Phishing
+
+Subcategory: URL Manipulation (Subdomain Tricks)
+
+Difficulty: Intermediate
+
+Question: A message links to https://login.university.edu.secure-portal.com/signin. Who most likely controls this site?
+
+A. The university, because the address starts with login.university.edu.
+
+B. The university, because the link uses https.
+
+C. The university, because the address contains "edu".
+
+D. The owner of secure-portal.com, because the registered domain is the part just before the first single slash.
+
+Correct Answer: D
+
+Explanation: The true owner is identified from the right-hand end of the host name, here secure-portal.com. Everything to the left is just subdomains that anyone can choose.
+
+Knowledge Gap: Reads URLs from left to right instead of identifying the registered domain.
+
+Distractor Analysis: A – Trusts the beginning of the address. B – Believes HTTPS proves ownership. C – Believes the word "edu" proves origin.
+
+Recommended Training: Reading URL structure
+
+---
+
+Question ID: PH022
+
+Category: Phishing
+
+Subcategory: Malicious Attachments (HTML Credential Harvesters)
+
+Difficulty: Intermediate
+
+Question: An unexpected email attachment, "Statement.html", opens a page asking you to sign in to view the statement. What is the correct interpretation?
+
+A. Do not enter credentials; HTML attachments can display fake login forms locally, so report it.
+
+B. Enter credentials, because a file on your computer is not a website.
+
+C. Enter credentials if the logo looks right.
+
+D. Enter credentials if antivirus did not flag the file.
+
+Correct Answer: A
+
+Explanation: HTML attachments can contain forms that send what you type to an attacker. Lack of an antivirus alert does not prove safety.
+
+Knowledge Gap: Does not know attachments can act as credential-harvesting pages.
+
+Distractor Analysis: B – Believes local files cannot send data to attackers. C – Trusts visual branding. D – Treats absence of an alert as a safety guarantee.
+
+Recommended Training: Attachment-based credential theft
+
+---
+
+Question ID: PH023
+
+Category: Phishing
+
+Subcategory: Impersonation (Vendor Bank Change)
+
+Difficulty: Intermediate
+
+Question: Accounts payable receives an email from a known supplier's address announcing new bank details for future payments. What is the best action?
+
+A. Update the details, since the email address matches.
+
+B. Reply to the email asking the supplier to confirm, then update.
+
+C. Verify by calling the supplier on a previously known number and follow the payment-change procedure.
+
+D. Update the details but send a small test payment first.
+
+Correct Answer: C
+
+Explanation: Mailboxes can be compromised or spoofed. Confirmation through an independent, known channel is the control against payment diversion.
+
+Knowledge Gap: Trusts email alone for sensitive financial changes.
+
+Distractor Analysis: A – Believes a matching address proves authenticity. B – Verifies through the same potentially compromised channel. D – Believes a test payment confirms legitimacy.
+
+Recommended Training: Business email compromise (BEC) prevention
+
+---
+
+Question ID: PH024
+
+Category: Phishing
+
+Subcategory: Credential Theft (MFA Relay)
+
+Difficulty: Intermediate
+
+Question: A colleague says, "We use MFA, so phishing pages can't hurt us." What is the best response?
+
+A. Correct; MFA fully blocks phishing, so URL checks are unnecessary.
+
+B. MFA only matters against brute-force attacks, not phishing.
+
+C. MFA codes are safe because they expire in 30 seconds.
+
+D. Real-time phishing sites can capture and replay one-time codes, so you must still verify the site's domain.
+
+Correct Answer: D
+
+Explanation: MFA greatly reduces risk, but some phishing sites relay codes to the real service immediately. Domain verification remains necessary.
+
+Knowledge Gap: Overestimates MFA as a complete defence against phishing.
+
+Distractor Analysis: A – Treats MFA as absolute protection. B – Underestimates MFA's value against stolen passwords. C – Believes short code validity prevents misuse, which relay attacks defeat.
+
+Recommended Training: MFA limitations and phishing
+
+---
+
+Question ID: PH025
+
+Category: Phishing
+
+Subcategory: Phishing Reporting (After Clicking)
+
+Difficulty: Intermediate
+
+Question: You realise you clicked a phishing link five minutes ago but entered nothing. What should you do?
+
+A. Do nothing, since nothing was entered.
+
+B. Report it promptly, including the time and the link, so the security team can assess and respond.
+
+C. Report it only if antivirus raises an alert.
+
+D. Wait to see whether anything unusual happens before reporting.
+
+Correct Answer: B
+
+Explanation: Clicking alone may trigger downloads or exploit attempts. Prompt reporting lets defenders check your device and block the link.
+
+Knowledge Gap: Believes harm occurs only when data is typed.
+
+Distractor Analysis: A – Believes no entry means no risk. C – Treats antivirus alerts as the trigger for reporting. D – Delays action until harm is visible.
+
+Recommended Training: Incident reporting after phishing exposure
+
+---
+
+Question ID: PH026
+
+Category: Phishing
+
+Subcategory: Whaling (Legal Pretext)
+
+Difficulty: Intermediate
+
+Question: A company director receives an email claiming to be a court notice, with a link to a "case file" and a 48-hour response deadline. What is the best action?
+
+A. Click the link, because legal deadlines must be met.
+
+B. Forward the email to a personal address and open it at home.
+
+C. Verify with the company's legal department through a trusted channel before opening anything.
+
+D. Ask an assistant to open the link first so the director is not exposed.
+
+Correct Answer: C
+
+Explanation: Executives are targeted with legal and regulatory pretexts. Verification through the legal team prevents exposure without passing risk to someone else.
+
+Knowledge Gap: Does not verify authority-based notices before acting.
+
+Distractor Analysis: A – Lets a deadline override verification. B – Believes a personal device is safer. D – Transfers the risk to another person instead of verifying.
+
+Recommended Training: Executive phishing and pretexts
+
+---
+
+Question ID: PH027
+
+Category: Phishing
+
+Subcategory: QR-Code Phishing (Email-Embedded QR)
+
+Difficulty: Intermediate
+
+Question: Which statement best explains why attackers embed QR codes inside phishing emails?
+
+A. The link is hidden in an image, which can avoid link scanning and moves the victim to a phone where the address is less visible.
+
+B. Scanning a QR code automatically installs malware on every phone.
+
+C. QR codes cannot be inspected by any tool.
+
+D. Scanning a QR code bypasses HTTPS protections.
+
+Correct Answer: A
+
+Explanation: QR codes conceal the destination in an image and often shift the victim to a personal device with fewer protections.
+
+Knowledge Gap: Does not understand why QR phishing evades controls.
+
+Distractor Analysis: B – Believes scanning alone installs malware. C – Believes QR content is impossible to inspect. D – Misunderstands HTTPS as something a QR code can bypass.
+
+Recommended Training: QR-code phishing (quishing)
+
+---
+
+Question ID: PH028
+
+Category: Phishing
+
+Subcategory: Compromised Contact Accounts
+
+Difficulty: Intermediate
+
+Question: A friend's account sends, "Check this photo of you!" with a link. The wording is unlike how they usually write. What is the safest decision?
+
+A. Click it, since it came from a known contact.
+
+B. Click it if the link starts with https.
+
+C. Click it if your antivirus is installed.
+
+D. Do not click; contact your friend through another channel to confirm.
+
+Correct Answer: D
+
+Explanation: Compromised accounts send phishing links to contacts. Confirming through a separate route is the reliable check.
+
+Knowledge Gap: Equates a known sender with a safe message.
+
+Distractor Analysis: A – Trusts the sender's identity automatically. B – Believes HTTPS makes content safe. C – Relies on antivirus to prevent all harm.
+
+Recommended Training: Compromised account phishing
+
+---
+
+Question ID: PH029
+
+Category: Phishing
+
+Subcategory: Fake Login Pages (Social Media Policy Scare)
+
+Difficulty: Intermediate
+
+Question: After tapping an advertisement, a page says your social media account violates policy and asks you to log in to appeal. What is the best action?
+
+A. Log in to appeal quickly before the account is removed.
+
+B. Leave the page and check notifications by opening the official app or site directly.
+
+C. Log in only if the page shows HTTPS.
+
+D. Enter a wrong password first; if it is rejected, the site is genuine.
+
+Correct Answer: B
+
+Explanation: Real policy notices appear inside the official platform. Direct access avoids the fake page.
+
+Knowledge Gap: Does not verify account warnings by going to the real service.
+
+Distractor Analysis: A – Acts under fear of loss. C – Believes HTTPS proves legitimacy. D – Believes fake pages accept any password and real ones reject, which is unreliable.
+
+Recommended Training: Fake login and account-threat scams
+
+---
+
+Question ID: PH030
+
+Category: Phishing
+
+Subcategory: Vishing (Caller ID Spoofing)
+
+Difficulty: Intermediate
+
+Question: A caller's number matches your bank's official number. Why is that not enough to trust the call?
+
+A. Caller ID can be spoofed, so a displayed number is not proof of identity.
+
+B. Banks never phone customers.
+
+C. Caller ID works only on mobile phones.
+
+D. Phone networks always verify caller ID before connecting calls.
+
+Correct Answer: A
+
+Explanation: Attackers can fake the number shown. Verification should use a number you dial yourself.
+
+Knowledge Gap: Treats caller ID as authentication.
+
+Distractor Analysis: B – Believes banks never call, an overgeneralisation. C – Misunderstands where caller ID applies. D – Believes networks guarantee displayed numbers.
+
+Recommended Training: Vishing and caller ID spoofing
+
+---
+
+Question ID: PH031
+
+Category: Phishing
+
+Subcategory: Malicious Attachments (Password-Protected Archives)
+
+Difficulty: Intermediate
+
+Question: An email from a "supplier" includes a password-protected ZIP file with the password written in the email body. What should you conclude?
+
+A. Password protection means the file is secure and authentic.
+
+B. It is safe to open if the contents have a PDF extension.
+
+C. Password-protected archives can hide malware from scanners, so treat it as suspicious and verify with the supplier.
+
+D. It is safe to open if the sender's address looks familiar.
+
+Correct Answer: C
+
+Explanation: Attackers use encrypted archives to prevent email scanning. Providing the password alongside defeats the security purpose.
+
+Knowledge Gap: Believes a password indicates legitimacy.
+
+Distractor Analysis: A – Equates protection with trust. B – Believes extensions inside cannot be disguised. D – Trusts familiar-looking sender addresses.
+
+Recommended Training: Malicious attachment techniques
+
+---
+
+Question ID: PH032
+
+Category: Phishing
+
+Subcategory: Email Thread Hijacking
+
+Difficulty: Intermediate
+
+Question: A new message appears inside an existing email conversation with a colleague and includes an unexpected link. What is the best interpretation?
+
+A. It is safe, since it continues a legitimate conversation.
+
+B. It is safe if it mentions details from earlier messages.
+
+C. It is safe if the sender's display name is correct.
+
+D. A compromised account may have inserted it, so verify before clicking.
+
+Correct Answer: D
+
+Explanation: Attackers can reply within real threads using stolen access, which makes malicious messages more convincing.
+
+Knowledge Gap: Believes message context proves safety.
+
+Distractor Analysis: A – Trusts conversation continuity. B – Believes quoted details prove authenticity. C – Relies on display names.
+
+Recommended Training: Thread hijacking and compromised accounts
+
+---
+
+Question ID: PH033
+
+Category: Phishing
+
+Subcategory: Smishing (Family Impersonation)
+
+Difficulty: Intermediate
+
+Question: A text says, "Hi Mum, I lost my phone, this is my new number. Can you send money?" What should you do?
+
+A. Send a small amount first to see if it is genuine.
+
+B. Contact your child on the number you already have, or another trusted route, before sending any money.
+
+C. Reply "Who is this?" and send money if the name given is correct.
+
+D. Send the money but ask for a receipt.
+
+Correct Answer: B
+
+Explanation: Impersonation scams exploit family trust. Confirming through known contact details is the dependable check.
+
+Knowledge Gap: Does not verify identity when emotional requests arrive from new numbers.
+
+Distractor Analysis: A – Believes small amounts limit risk. C – Lets the attacker supply the "proof". D – Believes a receipt indicates legitimacy.
+
+Recommended Training: Impersonation via SMS
+
+---
+
+Question ID: PH034
+
+Category: Phishing
+
+Subcategory: Spear Phishing (Academic Context)
+
+Difficulty: Intermediate
+
+Question: A lecturer receives an email from a "student" referencing the exact course and thesis topic, with an attached "draft". What is the best action?
+
+A. Personal details do not prove authenticity; verify through the official university system and avoid opening the attachment first.
+
+B. Open it, since only the real student would know those details.
+
+C. Open it in the email preview pane only.
+
+D. Reply asking the student to resend it as a link.
+
+Correct Answer: A
+
+Explanation: Course and thesis details may be public. Verification through official channels is safer than relying on content.
+
+Knowledge Gap: Treats insider-looking details as proof of identity.
+
+Distractor Analysis: B – Believes only the real person would know details. C – Believes previewing is risk-free. D – Replaces one risk with another.
+
+Recommended Training: Spear phishing in education
+
+---
+
+Question ID: PH035
+
+Category: Phishing
+
+Subcategory: URL Manipulation (Shortened Links)
+
+Difficulty: Intermediate
+
+Question: A text includes a shortened link from an unfamiliar sender. What is the safest way to handle it?
+
+A. Open it, since link shorteners are reputable services.
+
+B. Open it if it ends in .com.
+
+C. Open it unless the link contains numbers.
+
+D. Avoid it, or preview the destination and obtain the address from a trusted source first.
+
+Correct Answer: D
+
+Explanation: Shorteners hide the final destination. Previewing or independently obtaining the address avoids blind clicking.
+
+Knowledge Gap: Does not recognise that short links conceal destinations.
+
+Distractor Analysis: A – Confuses the shortener's reputation with the destination's safety. B – Believes top-level domains indicate safety. C – Believes numbers are the signal.
+
+Recommended Training: Safe link handling
+
+---
+
+Question ID: PH036
+
+Category: Phishing
+
+Subcategory: Fake Login Pages (Password Manager Signal)
+
+Difficulty: Intermediate
+
+Question: Your password manager does not autofill on a page that looks exactly like your bank's login. What should you do?
+
+A. Type the password manually, since the manager is probably glitching.
+
+B. Disable the extension and reload the page.
+
+C. Treat the page as suspicious, because the domain may differ, and navigate to the bank manually.
+
+D. Copy the password from the manager and paste it into the page.
+
+Correct Answer: C
+
+Explanation: Managers match saved entries to exact domains. A missing autofill can reveal a look-alike site.
+
+Knowledge Gap: Ignores a useful domain-mismatch signal.
+
+Distractor Analysis: A – Assumes a tool fault instead of a warning. B – Removes a protective check. D – Manually supplies the credential the tool refused to provide.
+
+Recommended Training: Using password managers to detect phishing
+
+---
+
+Question ID: PH037
+
+Category: Phishing
+
+Subcategory: Phishing Reporting (Proper Channel)
+
+Difficulty: Intermediate
+
+Question: What is the best way to report a suspicious email in a workplace?
+
+A. Reply to the sender with a warning.
+
+B. Use the organisation's phishing-report option so the original message and its details are preserved.
+
+C. Delete it and tell colleagues verbally.
+
+D. Post a screenshot on social media tagging the company.
+
+Correct Answer: B
+
+Explanation: Official reporting channels preserve the evidence, such as headers, that analysts need.
+
+Knowledge Gap: Does not know the proper reporting method.
+
+Distractor Analysis: A – Engages the attacker. C – Loses evidence and relies on informal sharing. D – Exposes information publicly.
+
+Recommended Training: Phishing reporting procedures
+
+---
+
+Question ID: PH038
+
+Category: Phishing
+
+Subcategory: Smishing (OTP Return Scam)
+
+Difficulty: Intermediate
+
+Question: You get an unrequested verification code, then a text saying, "Sorry, I sent that code to you by mistake, please send it back." What should you do?
+
+A. Send it back to be polite.
+
+B. Send it back after checking the sender's name.
+
+C. Share it only if the sender gives the last four digits of your number.
+
+D. Do not share it; someone is likely trying to access an account, so consider securing your accounts.
+
+Correct Answer: D
+
+Explanation: The code was likely triggered by an attacker using your number. Sharing it can enable account takeover.
+
+Knowledge Gap: Does not understand OTP misuse tactics.
+
+Distractor Analysis: A – Prioritises politeness over security. B – Believes a name proves legitimacy. C – Believes partial known details authenticate the sender.
+
+Recommended Training: OTP security and smishing
+
+---
+
+Question ID: PH039
+
+Category: Phishing
+
+Subcategory: Email Phishing (Scholarship Lure)
+
+Difficulty: Intermediate
+
+Question: An email from "Student Affairs" announces a scholarship and asks you to log in and upload your ID card and bank details via a link. What is the best action?
+
+A. Check the announcement on the official university website before sharing anything.
+
+B. Upload your ID but not your bank details.
+
+C. Upload everything quickly because scholarships have limited places.
+
+D. Reply with questions about the scholarship.
+
+Correct Answer: A
+
+Explanation: Attractive offers combined with data requests are typical of phishing. Confirming through official sources avoids sharing sensitive data.
+
+Knowledge Gap: Does not verify tempting offers.
+
+Distractor Analysis: B – Believes sharing partial sensitive data is safe. C – Acts under scarcity pressure. D – Engages with an unverified sender.
+
+Recommended Training: Reward-based phishing
+
+---
+
+Question ID: PH040
+
+Category: Phishing
+
+Subcategory: Impersonation (Recruiter Scam)
+
+Difficulty: Intermediate
+
+Question: A "recruiter" on a professional network offers a job and asks you to download a skills assessment from an external link. What is the best action?
+
+A. Download it, since recruiters often use assessments.
+
+B. Verify the recruiter and role through the company's official careers page before downloading anything.
+
+C. Download it only on your personal computer.
+
+D. Download it and scan it afterwards.
+
+Correct Answer: B
+
+Explanation: Fake job offers deliver malware or collect personal data. Verifying the person and role first prevents that.
+
+Knowledge Gap: Trusts professional platform profiles by default.
+
+Distractor Analysis: A – Believes common practice equals legitimacy. C – Believes personal devices make malware harmless. D – Believes scanning after download is sufficient.
+
+Recommended Training: Impersonation on social platforms
+
+---
+
+Question ID: PH041
+
+Category: Phishing
+
+Subcategory: Search-Engine Ad Phishing
+
+Difficulty: Intermediate
+
+Question: You search for your bank and the top sponsored result has a slightly different address. What should you do?
+
+A. Use it, since the top result is always legitimate.
+
+B. Use it, since banks verify sponsored ads.
+
+C. Use your bookmark or official app, and check the actual domain.
+
+D. Use it if the page shows a padlock.
+
+Correct Answer: C
+
+Explanation: Attackers can buy ads that imitate real brands. Bookmarks and apps bypass search results.
+
+Knowledge Gap: Trusts search results and ads.
+
+Distractor Analysis: A – Believes ranking implies trust. B – Believes ads are vetted by the brand. D – Believes the padlock proves ownership.
+
+Recommended Training: Malicious advertising and search-based phishing
+
+---
+
+Question ID: PH042
+
+Category: Phishing
+
+Subcategory: Callback Phishing
+
+Difficulty: Intermediate
+
+Question: An email states a $349 subscription charge will be taken today and gives a phone number to dispute it; it contains no links. What is the best response?
+
+A. Do not call the number; check your account or statements directly, because callback phishing avoids links to bypass filters.
+
+B. Call the number to dispute the charge.
+
+C. Reply asking for an invoice.
+
+D. Call the number but give no personal details.
+
+Correct Answer: A
+
+Explanation: Callback phishing pushes victims to a phone call where the attacker can manipulate them or request remote access.
+
+Knowledge Gap: Believes a message without links is safe.
+
+Distractor Analysis: B – Contacts the attacker. C – Engages the sender. D – Believes withholding details removes the risk.
+
+Recommended Training: Callback phishing awareness
+
+---
+
+Question ID: PH043
+
+Category: Phishing
+
+Subcategory: Malicious Attachments (Double Extensions)
+
+Difficulty: Intermediate
+
+Question: An attachment is named "Report.pdf.exe". What does this indicate?
+
+A. It is a PDF with extra information.
+
+B. It is a PDF with a version tag.
+
+C. It is safe if the icon looks like a PDF.
+
+D. It is an executable disguised as a PDF, so do not open it.
+
+Correct Answer: D
+
+Explanation: The real file type is the final extension. Attackers use double extensions to disguise programs.
+
+Knowledge Gap: Does not read file extensions correctly.
+
+Distractor Analysis: A – Reads only the first extension. B – Assumes suffixes are harmless metadata. C – Trusts icons.
+
+Recommended Training: File type awareness
+
+---
+
+Question ID: PH044
+
+Category: Phishing
+
+Subcategory: Phishing Reporting (Culture)
+
+Difficulty: Intermediate
+
+Question: A colleague says reporting too many suspicious emails annoys IT. What is the best view?
+
+A. Report only when you are 100% sure.
+
+B. Report suspicious messages anyway; false alarms are better than missed attacks.
+
+C. Report only emails containing attachments.
+
+D. Report only emails from senders you know.
+
+Correct Answer: B
+
+Explanation: Security teams prefer early reports. Users usually cannot be certain, and reports reveal campaigns.
+
+Knowledge Gap: Fears false reports more than missed threats.
+
+Distractor Analysis: A – Believes certainty is required. C – Believes only attachments matter. D – Misunderstands that unknown senders also deserve reporting.
+
+Recommended Training: Building a reporting culture
+
+---
+
+Question ID: PH045
+
+Category: Phishing
+
+Subcategory: URL Manipulation (Homograph Attacks)
+
+Difficulty: Intermediate
+
+Question: A link looks like "apple.com", but one letter is actually from another alphabet. What is the correct understanding?
+
+A. A visual check is always enough.
+
+B. HTTPS prevents this attack.
+
+C. Characters from other alphabets can imitate Latin letters, so use bookmarks or type sensitive addresses yourself.
+
+D. This only affects non-English speakers.
+
+Correct Answer: C
+
+Explanation: Homograph domains use visually identical characters. Avoid clicking and use trusted entry points.
+
+Knowledge Gap: Unaware of homograph attacks.
+
+Distractor Analysis: A – Overestimates visual inspection. B – Believes HTTPS validates the exact name. D – Believes the risk depends on language.
+
+Recommended Training: Advanced URL deception
+
+---
+
+Question ID: PH046
+
+Category: Phishing
+
+Subcategory: Email Impersonation (Look-alike Vendor Domain)
+
+Difficulty: Advanced
+
+Question: A finance officer receives an email from payments@acrne-supplies.com with new bank details. The supplier's real domain is acme-supplies.com, and invoice formatting matches previous ones. What is the best analysis and action?
+
+A. It is likely genuine because the formatting and invoice numbers match.
+
+B. The domain uses "rn" in place of "m"; hold payment, report it, and verify with the supplier through contact details on record.
+
+C. Pay it, and flag it for review next month.
+
+D. Reply to the sender and request confirmation of the new details.
+
+Correct Answer: B
+
+Explanation: "rn" looks like "m". The domain is not the supplier's. Verification should use previously known contacts.
+
+Knowledge Gap: Misses subtle look-alike domains and trusts invoice formatting.
+
+Distractor Analysis: A – Believes copied formatting proves authenticity. C – Postpones control checks until after payment. D – Verifies through the suspect channel.
+
+Recommended Training: Business email compromise and look-alike domains
+
+---
+
+Question ID: PH047
+
+Category: Phishing
+
+Subcategory: Credential Theft (OAuth Consent Phishing)
+
+Difficulty: Advanced
+
+Question: A link opens a real sign-in page and then asks you to approve an app, "Doc Viewer Pro", requesting permission to read and send your mail and access your files. No password is requested. What is the best action?
+
+A. Approve it, since no password is requested.
+
+B. Approve it, because the sender is a known contact.
+
+C. Approve it temporarily, then revoke access afterwards.
+
+D. Deny it and report it, because permission grants give persistent access without needing your password.
+
+Correct Answer: D
+
+Explanation: Consent phishing grants an attacker access through authorised permissions, which can persist even after password changes.
+
+Knowledge Gap: Believes phishing always requires passwords.
+
+Distractor Analysis: A – Believes password-free requests are safe. B – Trusts a contact whose account may be compromised. C – Believes temporary access is harmless.
+
+Recommended Training: OAuth and app-permission phishing
+
+---
+
+Question ID: PH048
+
+Category: Phishing
+
+Subcategory: Spear Phishing (AI-Written Messages)
+
+Difficulty: Advanced
+
+Question: Training once taught you to look for spelling mistakes. You receive a perfectly written message from a "supplier" asking for an urgent bank-detail change. A colleague says, "No errors, so it's safe." What is the best view?
+
+A. Flawless language is not evidence of legitimacy; assess the request, sender, and channel instead.
+
+B. Correct, because proper grammar proves the author is a native-speaking colleague.
+
+C. Grammar matters only for SMS, not email.
+
+D. Only the logo and signature need checking.
+
+Correct Answer: A
+
+Explanation: Modern tools produce fluent text. Decisions should depend on context, verification, and the nature of the request.
+
+Knowledge Gap: Relies on outdated indicators such as spelling errors.
+
+Distractor Analysis: B – Believes good grammar proves identity. C – Believes errors are relevant only to one channel. D – Believes branding is the main check.
+
+Recommended Training: Modern phishing indicators
+
+---
+
+Question ID: PH049
+
+Category: Phishing
+
+Subcategory: Vishing (Voice Cloning)
+
+Difficulty: Advanced
+
+Question: A finance officer receives a voice message that sounds exactly like the CFO, asking for an urgent transfer to a new supplier. What is the best action?
+
+A. Approve it, since the voice is recognised.
+
+B. Approve it if the number matches the CFO's mobile.
+
+C. Verify through a second, pre-agreed channel and follow the payment approval process.
+
+D. Ask the caller questions about details visible on the company website.
+
+Correct Answer: C
+
+Explanation: Voices can be cloned and numbers spoofed. A separate verification channel and approval process provides reliable control.
+
+Knowledge Gap: Trusts voice recognition as authentication.
+
+Distractor Analysis: A – Believes a familiar voice proves identity. B – Believes the number proves identity. D – Uses public information as a verification test.
+
+Recommended Training: Deepfake and voice impersonation
+
+---
+
+Question ID: PH050
+
+Category: Phishing
+
+Subcategory: QR-Code Phishing (Event Wi-Fi)
+
+Difficulty: Advanced
+
+Question: At a conference, a poster offers a QR code to join "Conference Wi-Fi", leading to a portal that asks for your university username and password. What is the best action?
+
+A. Scan it and log in, since Wi-Fi requires login.
+
+B. Scan it and enter made-up credentials.
+
+C. Scan it only on your personal phone.
+
+D. Ask event staff for the official network details and never enter institutional credentials on a portal reached through an unverified QR code.
+
+Correct Answer: D
+
+Explanation: Fake Wi-Fi portals harvest credentials. Official details from organisers confirm the network.
+
+Knowledge Gap: Trusts public QR codes and credential prompts.
+
+Distractor Analysis: A – Assumes login prompts are normal. B – Still connects to an unverified network. C – Believes device choice changes the trust issue.
+
+Recommended Training: QR-code and public Wi-Fi phishing
+
+---
+
+Question ID: PH051
+
+Category: Phishing
+
+Subcategory: OAuth consent
+
+Difficulty: Advanced
+
+Question: An unfamiliar document app requests access to your mailbox. What is the safest response?
+
+A. Grant access until the document opens.
+
+B. Change your password after granting access.
+
+C. Reject the grant and verify the app with IT.
+
+D. Approve because the login is genuine.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to reject the grant and verify the app with IT. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for oauth consent.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: grant access until the document opens. B – Incorrectly treats the following as an adequate safeguard: change your password after granting access. D – Incorrectly treats the following as an adequate safeguard: approve because the login is genuine.
+
+Recommended Training: OAuth consent — recognition and safe response
+
+---
+
+Question ID: PH052
+
+Category: Phishing
+
+Subcategory: MFA fatigue
+
+Difficulty: Advanced
+
+Question: Repeated unexpected approval prompts arrive during work. What is the safest response?
+
+A. Wait until the next scheduled password change.
+
+B. Approve one to stop notifications.
+
+C. Silence notifications without reporting.
+
+D. Deny the prompts and report the unexpected sign-in attempts.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to deny the prompts and report the unexpected sign-in attempts. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for mfa fatigue.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: wait until the next scheduled password change. B – Incorrectly treats the following as an adequate safeguard: approve one to stop notifications. C – Incorrectly treats the following as an adequate safeguard: silence notifications without reporting.
+
+Recommended Training: MFA fatigue — recognition and safe response
+
+---
+
+Question ID: PH053
+
+Category: Phishing
+
+Subcategory: Session theft
+
+Difficulty: Advanced
+
+Question: You entered credentials and a code on a suspected fake portal. What is the safest response?
+
+A. Contact security and revoke active sessions as well as changing credentials.
+
+B. Clear local browser cookies only.
+
+C. Wait for a new login alert.
+
+D. Change the password only and assume sessions ended.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to contact security and revoke active sessions as well as changing credentials. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for session theft.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: clear local browser cookies only. C – Incorrectly treats the following as an adequate safeguard: wait for a new login alert. D – Incorrectly treats the following as an adequate safeguard: change the password only and assume sessions ended.
+
+Recommended Training: Session theft — recognition and safe response
+
+---
+
+Question ID: PH054
+
+Category: Phishing
+
+Subcategory: Calendar invitations
+
+Difficulty: Advanced
+
+Question: An unsolicited calendar event includes a link to a mandatory benefits form. What is the safest response?
+
+A. Verify the event through the official benefits portal.
+
+B. Ask the unknown organizer to confirm.
+
+C. Accept the event before checking the link.
+
+D. Trust the calendar provider's invitation status.
+
+Correct Answer: A
+
+Explanation: The appropriate response is to verify the event through the official benefits portal. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for calendar invitations.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: ask the unknown organizer to confirm. C – Incorrectly treats the following as an adequate safeguard: accept the event before checking the link. D – Incorrectly treats the following as an adequate safeguard: trust the calendar provider's invitation status.
+
+Recommended Training: Calendar invitations — recognition and safe response
+
+---
+
+Question ID: PH055
+
+Category: Phishing
+
+Subcategory: Cloud sharing
+
+Difficulty: Advanced
+
+Question: A genuine cloud storage service hosts an unexpected document asking for a second login. What is the safest response?
+
+A. Trust every document hosted on the service.
+
+B. Verify the share with the owner independently and avoid the embedded login.
+
+C. Download a copy and follow its login instructions.
+
+D. Enter credentials because the outer domain is genuine.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to verify the share with the owner independently and avoid the embedded login. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for cloud sharing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust every document hosted on the service. C – Incorrectly treats the following as an adequate safeguard: download a copy and follow its login instructions. D – Incorrectly treats the following as an adequate safeguard: enter credentials because the outer domain is genuine.
+
+Recommended Training: Cloud sharing — recognition and safe response
+
+---
+
+Question ID: PH056
+
+Category: Phishing
+
+Subcategory: Payment diversion
+
+Difficulty: Advanced
+
+Question: A supplier requests a last-minute change to an approved payment destination. What is the safest response?
+
+A. Send a small test transfer.
+
+B. Pause payment and independently verify the change using established controls.
+
+C. Rely on the existing email thread.
+
+D. Accept a signed PDF as sufficient proof.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to pause payment and independently verify the change using established controls. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for payment diversion.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a small test transfer. C – Incorrectly treats the following as an adequate safeguard: rely on the existing email thread. D – Incorrectly treats the following as an adequate safeguard: accept a signed PDF as sufficient proof.
+
+Recommended Training: Payment diversion — recognition and safe response
+
+---
+
+Question ID: PH057
+
+Category: Phishing
+
+Subcategory: Fake support portal
+
+Difficulty: Advanced
+
+Question: A message directs you to a helpdesk page requesting a remote support session. What is the safest response?
+
+A. Use a personal device for the session.
+
+B. Initiate support through the known official helpdesk.
+
+C. Trust the ticket number in the message.
+
+D. Allow view-only access before verifying.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to initiate support through the known official helpdesk. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for fake support portal.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: use a personal device for the session. C – Incorrectly treats the following as an adequate safeguard: trust the ticket number in the message. D – Incorrectly treats the following as an adequate safeguard: allow view-only access before verifying.
+
+Recommended Training: Fake support portal — recognition and safe response
+
+---
+
+Question ID: PH058
+
+Category: Phishing
+
+Subcategory: Account recovery lure
+
+Difficulty: Advanced
+
+Question: An unexpected message asks you to cancel a password reset using its link. What is the safest response?
+
+A. Ignore all account activity because you did not request it.
+
+B. Open the account security settings directly and review recovery activity.
+
+C. Click cancel because it is not a login link.
+
+D. Reply to request cancellation.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to open the account security settings directly and review recovery activity. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for account recovery lure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ignore all account activity because you did not request it. C – Incorrectly treats the following as an adequate safeguard: click cancel because it is not a login link. D – Incorrectly treats the following as an adequate safeguard: reply to request cancellation.
+
+Recommended Training: Account recovery lure — recognition and safe response
+
+---
+
+Question ID: PH059
+
+Category: Phishing
+
+Subcategory: Attachment impersonation
+
+Difficulty: Advanced
+
+Question: A purported auditor sends an unexpected file requiring a new viewer. What is the safest response?
+
+A. Install the viewer because the audit is mandatory.
+
+B. Verify the request and use only approved software.
+
+C. Open the file on a spare work account.
+
+D. Trust the file after checking its icon.
+
+Correct Answer: B
+
+Explanation: The appropriate response is to verify the request and use only approved software. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for attachment impersonation.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: install the viewer because the audit is mandatory. C – Incorrectly treats the following as an adequate safeguard: open the file on a spare work account. D – Incorrectly treats the following as an adequate safeguard: trust the file after checking its icon.
+
+Recommended Training: Attachment impersonation — recognition and safe response
+
+---
+
+Question ID: PH060
+
+Category: Phishing
+
+Subcategory: Reporting evidence
+
+Difficulty: Advanced
+
+Question: A suspicious message disappears after you report it but a colleague received it too. What is the safest response?
+
+A. Assume the first report removed every copy.
+
+B. Ask the colleague to forward it to the whole team.
+
+C. Post the original link in a group chat.
+
+D. Tell security about the additional recipient through the reporting channel.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to tell security about the additional recipient through the reporting channel. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for reporting evidence.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: assume the first report removed every copy. B – Incorrectly treats the following as an adequate safeguard: ask the colleague to forward it to the whole team. C – Incorrectly treats the following as an adequate safeguard: post the original link in a group chat.
+
+Recommended Training: Reporting evidence — recognition and safe response
+
+---
+
+Question ID: PH061
+
+Category: Phishing
+
+Subcategory: Mobile link preview
+
+Difficulty: Advanced
+
+Question: A mobile message hides the destination behind a branded button. What is the safest response?
+
+A. Trust the button because it uses a familiar logo.
+
+B. Trust a short preview that omits the domain.
+
+C. Use the official app independently instead of relying on the button.
+
+D. Open it in private mode.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to use the official app independently instead of relying on the button. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for mobile link preview.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the button because it uses a familiar logo. B – Incorrectly treats the following as an adequate safeguard: trust a short preview that omits the domain. D – Incorrectly treats the following as an adequate safeguard: open it in private mode.
+
+Recommended Training: Mobile link preview — recognition and safe response
+
+---
+
+Question ID: PH062
+
+Category: Phishing
+
+Subcategory: Passkey phishing
+
+Difficulty: Advanced
+
+Question: A site claiming to be your employer asks you to replace your passkey with an emailed code. What is the safest response?
+
+A. Disable the passkey before contacting support.
+
+B. Follow the fallback because passkeys are inconvenient.
+
+C. Verify the authentication change through the official identity portal.
+
+D. Share the code if the page uses encryption.
+
+Correct Answer: C
+
+Explanation: The appropriate response is to verify the authentication change through the official identity portal. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for passkey phishing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: disable the passkey before contacting support. B – Incorrectly treats the following as an adequate safeguard: follow the fallback because passkeys are inconvenient. D – Incorrectly treats the following as an adequate safeguard: share the code if the page uses encryption.
+
+Recommended Training: Passkey phishing — recognition and safe response
+
+---
+
+Question ID: PH063
+
+Category: Phishing
+
+Subcategory: Compromised mailbox
+
+Difficulty: Advanced
+
+Question: After a suspected phishing incident you discover an unfamiliar forwarding rule. What is the safest response?
+
+A. Delete the phishing email only.
+
+B. Keep the rule until another suspicious message arrives.
+
+C. Change the display name of the mailbox.
+
+D. Report the rule and have unauthorized access and forwarding removed.
+
+Correct Answer: D
+
+Explanation: The appropriate response is to report the rule and have unauthorized access and forwarding removed. The other responses do not adequately address the risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for compromised mailbox.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: delete the phishing email only. B – Incorrectly treats the following as an adequate safeguard: keep the rule until another suspicious message arrives. C – Incorrectly treats the following as an adequate safeguard: change the display name of the mailbox.
+
+Recommended Training: Compromised mailbox — recognition and safe response
+
+---
+
+Question ID: PH064
+
+Category: Phishing
+
+Subcategory: OAuth consent
+
+Difficulty: Advanced
+
+Question: An unfamiliar document app requests access to your mailbox. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Approve because the login is genuine.
+
+B. Change your password after granting access.
+
+C. Grant access until the document opens.
+
+D. Reject the grant and verify the app with IT.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses oauth consent directly: reject the grant and verify the app with IT.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for oauth consent.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: approve because the login is genuine. B – Incorrectly treats the following as an adequate safeguard: change your password after granting access. C – Incorrectly treats the following as an adequate safeguard: grant access until the document opens.
+
+Recommended Training: OAuth consent — recognition and safe response
+
+---
+
+Question ID: PH065
+
+Category: Phishing
+
+Subcategory: MFA fatigue
+
+Difficulty: Advanced
+
+Question: Repeated unexpected approval prompts arrive during work. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Deny the prompts and report the unexpected sign-in attempts.
+
+B. Silence notifications without reporting.
+
+C. Wait until the next scheduled password change.
+
+D. Approve one to stop notifications.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses mfa fatigue directly: deny the prompts and report the unexpected sign-in attempts.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for mfa fatigue.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: silence notifications without reporting. C – Incorrectly treats the following as an adequate safeguard: wait until the next scheduled password change. D – Incorrectly treats the following as an adequate safeguard: approve one to stop notifications.
+
+Recommended Training: MFA fatigue — recognition and safe response
+
+---
+
+Question ID: PH066
+
+Category: Phishing
+
+Subcategory: Session theft
+
+Difficulty: Advanced
+
+Question: You entered credentials and a code on a suspected fake portal. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Contact security and revoke active sessions as well as changing credentials.
+
+B. Wait for a new login alert.
+
+C. Clear local browser cookies only.
+
+D. Change the password only and assume sessions ended.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses session theft directly: contact security and revoke active sessions as well as changing credentials.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for session theft.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: wait for a new login alert. C – Incorrectly treats the following as an adequate safeguard: clear local browser cookies only. D – Incorrectly treats the following as an adequate safeguard: change the password only and assume sessions ended.
+
+Recommended Training: Session theft — recognition and safe response
+
+---
+
+Question ID: PH067
+
+Category: Phishing
+
+Subcategory: Calendar invitations
+
+Difficulty: Advanced
+
+Question: An unsolicited calendar event includes a link to a mandatory benefits form. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Verify the event through the official benefits portal.
+
+B. Accept the event before checking the link.
+
+C. Ask the unknown organizer to confirm.
+
+D. Trust the calendar provider's invitation status.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses calendar invitations directly: verify the event through the official benefits portal.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for calendar invitations.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: accept the event before checking the link. C – Incorrectly treats the following as an adequate safeguard: ask the unknown organizer to confirm. D – Incorrectly treats the following as an adequate safeguard: trust the calendar provider's invitation status.
+
+Recommended Training: Calendar invitations — recognition and safe response
+
+---
+
+Question ID: PH068
+
+Category: Phishing
+
+Subcategory: Cloud sharing
+
+Difficulty: Advanced
+
+Question: A genuine cloud storage service hosts an unexpected document asking for a second login. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Trust every document hosted on the service.
+
+B. Enter credentials because the outer domain is genuine.
+
+C. Download a copy and follow its login instructions.
+
+D. Verify the share with the owner independently and avoid the embedded login.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses cloud sharing directly: verify the share with the owner independently and avoid the embedded login.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for cloud sharing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust every document hosted on the service. B – Incorrectly treats the following as an adequate safeguard: enter credentials because the outer domain is genuine. C – Incorrectly treats the following as an adequate safeguard: download a copy and follow its login instructions.
+
+Recommended Training: Cloud sharing — recognition and safe response
+
+---
+
+Question ID: PH069
+
+Category: Phishing
+
+Subcategory: Payment diversion
+
+Difficulty: Advanced
+
+Question: A supplier requests a last-minute change to an approved payment destination. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Accept a signed PDF as sufficient proof.
+
+B. Pause payment and independently verify the change using established controls.
+
+C. Send a small test transfer.
+
+D. Rely on the existing email thread.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses payment diversion directly: pause payment and independently verify the change using established controls.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for payment diversion.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: accept a signed PDF as sufficient proof. C – Incorrectly treats the following as an adequate safeguard: send a small test transfer. D – Incorrectly treats the following as an adequate safeguard: rely on the existing email thread.
+
+Recommended Training: Payment diversion — recognition and safe response
+
+---
+
+Question ID: PH070
+
+Category: Phishing
+
+Subcategory: Fake support portal
+
+Difficulty: Advanced
+
+Question: A message directs you to a helpdesk page requesting a remote support session. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Allow view-only access before verifying.
+
+B. Initiate support through the known official helpdesk.
+
+C. Trust the ticket number in the message.
+
+D. Use a personal device for the session.
+
+Correct Answer: B
+
+Explanation: Endorse the response that addresses fake support portal directly: initiate support through the known official helpdesk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for fake support portal.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: allow view-only access before verifying. C – Incorrectly treats the following as an adequate safeguard: trust the ticket number in the message. D – Incorrectly treats the following as an adequate safeguard: use a personal device for the session.
+
+Recommended Training: Fake support portal — recognition and safe response
+
+---
+
+Question ID: PH071
+
+Category: Phishing
+
+Subcategory: Account recovery lure
+
+Difficulty: Advanced
+
+Question: An unexpected message asks you to cancel a password reset using its link. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Open the account security settings directly and review recovery activity.
+
+B. Click cancel because it is not a login link.
+
+C. Ignore all account activity because you did not request it.
+
+D. Reply to request cancellation.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses account recovery lure directly: open the account security settings directly and review recovery activity.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for account recovery lure.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: click cancel because it is not a login link. C – Incorrectly treats the following as an adequate safeguard: ignore all account activity because you did not request it. D – Incorrectly treats the following as an adequate safeguard: reply to request cancellation.
+
+Recommended Training: Account recovery lure — recognition and safe response
+
+---
+
+Question ID: PH072
+
+Category: Phishing
+
+Subcategory: Attachment impersonation
+
+Difficulty: Advanced
+
+Question: A purported auditor sends an unexpected file requiring a new viewer. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Trust the file after checking its icon.
+
+B. Open the file on a spare work account.
+
+C. Install the viewer because the audit is mandatory.
+
+D. Verify the request and use only approved software.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses attachment impersonation directly: verify the request and use only approved software.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for attachment impersonation.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the file after checking its icon. B – Incorrectly treats the following as an adequate safeguard: open the file on a spare work account. C – Incorrectly treats the following as an adequate safeguard: install the viewer because the audit is mandatory.
+
+Recommended Training: Attachment impersonation — recognition and safe response
+
+---
+
+Question ID: PH073
+
+Category: Phishing
+
+Subcategory: Reporting evidence
+
+Difficulty: Advanced
+
+Question: A suspicious message disappears after you report it but a colleague received it too. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Assume the first report removed every copy.
+
+B. Post the original link in a group chat.
+
+C. Ask the colleague to forward it to the whole team.
+
+D. Tell security about the additional recipient through the reporting channel.
+
+Correct Answer: D
+
+Explanation: Endorse the response that addresses reporting evidence directly: tell security about the additional recipient through the reporting channel.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for reporting evidence.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: assume the first report removed every copy. B – Incorrectly treats the following as an adequate safeguard: post the original link in a group chat. C – Incorrectly treats the following as an adequate safeguard: ask the colleague to forward it to the whole team.
+
+Recommended Training: Reporting evidence — recognition and safe response
+
+---
+
+Question ID: PH074
+
+Category: Phishing
+
+Subcategory: Mobile link preview
+
+Difficulty: Advanced
+
+Question: A mobile message hides the destination behind a branded button. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Trust the button because it uses a familiar logo.
+
+B. Open it in private mode.
+
+C. Use the official app independently instead of relying on the button.
+
+D. Trust a short preview that omits the domain.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses mobile link preview directly: use the official app independently instead of relying on the button.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for mobile link preview.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the button because it uses a familiar logo. B – Incorrectly treats the following as an adequate safeguard: open it in private mode. D – Incorrectly treats the following as an adequate safeguard: trust a short preview that omits the domain.
+
+Recommended Training: Mobile link preview — recognition and safe response
+
+---
+
+Question ID: PH075
+
+Category: Phishing
+
+Subcategory: Passkey phishing
+
+Difficulty: Advanced
+
+Question: A site claiming to be your employer asks you to replace your passkey with an emailed code. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Disable the passkey before contacting support.
+
+B. Share the code if the page uses encryption.
+
+C. Verify the authentication change through the official identity portal.
+
+D. Follow the fallback because passkeys are inconvenient.
+
+Correct Answer: C
+
+Explanation: Endorse the response that addresses passkey phishing directly: verify the authentication change through the official identity portal.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for passkey phishing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: disable the passkey before contacting support. B – Incorrectly treats the following as an adequate safeguard: share the code if the page uses encryption. D – Incorrectly treats the following as an adequate safeguard: follow the fallback because passkeys are inconvenient.
+
+Recommended Training: Passkey phishing — recognition and safe response
+
+---
+
+Question ID: PH076
+
+Category: Phishing
+
+Subcategory: Compromised mailbox
+
+Difficulty: Advanced
+
+Question: After a suspected phishing incident you discover an unfamiliar forwarding rule. A colleague proposes several responses. Which should your security guidance endorse?
+
+A. Report the rule and have unauthorized access and forwarding removed.
+
+B. Keep the rule until another suspicious message arrives.
+
+C. Delete the phishing email only.
+
+D. Change the display name of the mailbox.
+
+Correct Answer: A
+
+Explanation: Endorse the response that addresses compromised mailbox directly: report the rule and have unauthorized access and forwarding removed.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for compromised mailbox.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: keep the rule until another suspicious message arrives. C – Incorrectly treats the following as an adequate safeguard: delete the phishing email only. D – Incorrectly treats the following as an adequate safeguard: change the display name of the mailbox.
+
+Recommended Training: Compromised mailbox — recognition and safe response
+
+---
+
+Question ID: PH077
+
+Category: Phishing
+
+Subcategory: OAuth consent
+
+Difficulty: Advanced
+
+Question: An unfamiliar document app requests access to your mailbox. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Grant access until the document opens.
+
+B. Approve because the login is genuine.
+
+C. Change your password after granting access.
+
+D. Reject the grant and verify the app with IT.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing oauth consent rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for oauth consent.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: grant access until the document opens. B – Incorrectly treats the following as an adequate safeguard: approve because the login is genuine. C – Incorrectly treats the following as an adequate safeguard: change your password after granting access.
+
+Recommended Training: OAuth consent — recognition and safe response
+
+---
+
+Question ID: PH078
+
+Category: Phishing
+
+Subcategory: MFA fatigue
+
+Difficulty: Advanced
+
+Question: Repeated unexpected approval prompts arrive during work. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Deny the prompts and report the unexpected sign-in attempts.
+
+B. Wait until the next scheduled password change.
+
+C. Approve one to stop notifications.
+
+D. Silence notifications without reporting.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing mfa fatigue rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for mfa fatigue.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: wait until the next scheduled password change. C – Incorrectly treats the following as an adequate safeguard: approve one to stop notifications. D – Incorrectly treats the following as an adequate safeguard: silence notifications without reporting.
+
+Recommended Training: MFA fatigue — recognition and safe response
+
+---
+
+Question ID: PH079
+
+Category: Phishing
+
+Subcategory: Session theft
+
+Difficulty: Advanced
+
+Question: You entered credentials and a code on a suspected fake portal. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Wait for a new login alert.
+
+B. Contact security and revoke active sessions as well as changing credentials.
+
+C. Clear local browser cookies only.
+
+D. Change the password only and assume sessions ended.
+
+Correct Answer: B
+
+Explanation: This practice meets the objective by addressing session theft rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for session theft.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: wait for a new login alert. C – Incorrectly treats the following as an adequate safeguard: clear local browser cookies only. D – Incorrectly treats the following as an adequate safeguard: change the password only and assume sessions ended.
+
+Recommended Training: Session theft — recognition and safe response
+
+---
+
+Question ID: PH080
+
+Category: Phishing
+
+Subcategory: Calendar invitations
+
+Difficulty: Advanced
+
+Question: An unsolicited calendar event includes a link to a mandatory benefits form. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Trust the calendar provider's invitation status.
+
+B. Accept the event before checking the link.
+
+C. Verify the event through the official benefits portal.
+
+D. Ask the unknown organizer to confirm.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing calendar invitations rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for calendar invitations.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the calendar provider's invitation status. B – Incorrectly treats the following as an adequate safeguard: accept the event before checking the link. D – Incorrectly treats the following as an adequate safeguard: ask the unknown organizer to confirm.
+
+Recommended Training: Calendar invitations — recognition and safe response
+
+---
+
+Question ID: PH081
+
+Category: Phishing
+
+Subcategory: Cloud sharing
+
+Difficulty: Challenging
+
+Question: A genuine cloud storage service hosts an unexpected document asking for a second login. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Download a copy and follow its login instructions.
+
+B. Enter credentials because the outer domain is genuine.
+
+C. Verify the share with the owner independently and avoid the embedded login.
+
+D. Trust every document hosted on the service.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing cloud sharing rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for cloud sharing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: download a copy and follow its login instructions. B – Incorrectly treats the following as an adequate safeguard: enter credentials because the outer domain is genuine. D – Incorrectly treats the following as an adequate safeguard: trust every document hosted on the service.
+
+Recommended Training: Cloud sharing — recognition and safe response
+
+---
+
+Question ID: PH082
+
+Category: Phishing
+
+Subcategory: Payment diversion
+
+Difficulty: Challenging
+
+Question: A supplier requests a last-minute change to an approved payment destination. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Rely on the existing email thread.
+
+B. Send a small test transfer.
+
+C. Pause payment and independently verify the change using established controls.
+
+D. Accept a signed PDF as sufficient proof.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing payment diversion rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for payment diversion.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: rely on the existing email thread. B – Incorrectly treats the following as an adequate safeguard: send a small test transfer. D – Incorrectly treats the following as an adequate safeguard: accept a signed PDF as sufficient proof.
+
+Recommended Training: Payment diversion — recognition and safe response
+
+---
+
+Question ID: PH083
+
+Category: Phishing
+
+Subcategory: Fake support portal
+
+Difficulty: Challenging
+
+Question: A message directs you to a helpdesk page requesting a remote support session. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Initiate support through the known official helpdesk.
+
+B. Use a personal device for the session.
+
+C. Allow view-only access before verifying.
+
+D. Trust the ticket number in the message.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing fake support portal rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for fake support portal.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: use a personal device for the session. C – Incorrectly treats the following as an adequate safeguard: allow view-only access before verifying. D – Incorrectly treats the following as an adequate safeguard: trust the ticket number in the message.
+
+Recommended Training: Fake support portal — recognition and safe response
+
+---
+
+Question ID: PH084
+
+Category: Phishing
+
+Subcategory: Account recovery lure
+
+Difficulty: Challenging
+
+Question: An unexpected message asks you to cancel a password reset using its link. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Reply to request cancellation.
+
+B. Ignore all account activity because you did not request it.
+
+C. Open the account security settings directly and review recovery activity.
+
+D. Click cancel because it is not a login link.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing account recovery lure rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for account recovery lure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: reply to request cancellation. B – Incorrectly treats the following as an adequate safeguard: ignore all account activity because you did not request it. D – Incorrectly treats the following as an adequate safeguard: click cancel because it is not a login link.
+
+Recommended Training: Account recovery lure — recognition and safe response
+
+---
+
+Question ID: PH085
+
+Category: Phishing
+
+Subcategory: Attachment impersonation
+
+Difficulty: Challenging
+
+Question: A purported auditor sends an unexpected file requiring a new viewer. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Open the file on a spare work account.
+
+B. Install the viewer because the audit is mandatory.
+
+C. Verify the request and use only approved software.
+
+D. Trust the file after checking its icon.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing attachment impersonation rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for attachment impersonation.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: open the file on a spare work account. B – Incorrectly treats the following as an adequate safeguard: install the viewer because the audit is mandatory. D – Incorrectly treats the following as an adequate safeguard: trust the file after checking its icon.
+
+Recommended Training: Attachment impersonation — recognition and safe response
+
+---
+
+Question ID: PH086
+
+Category: Phishing
+
+Subcategory: Reporting evidence
+
+Difficulty: Challenging
+
+Question: A suspicious message disappears after you report it but a colleague received it too. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Tell security about the additional recipient through the reporting channel.
+
+B. Post the original link in a group chat.
+
+C. Assume the first report removed every copy.
+
+D. Ask the colleague to forward it to the whole team.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing reporting evidence rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for reporting evidence.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: post the original link in a group chat. C – Incorrectly treats the following as an adequate safeguard: assume the first report removed every copy. D – Incorrectly treats the following as an adequate safeguard: ask the colleague to forward it to the whole team.
+
+Recommended Training: Reporting evidence — recognition and safe response
+
+---
+
+Question ID: PH087
+
+Category: Phishing
+
+Subcategory: Mobile link preview
+
+Difficulty: Challenging
+
+Question: A mobile message hides the destination behind a branded button. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Open it in private mode.
+
+B. Trust the button because it uses a familiar logo.
+
+C. Trust a short preview that omits the domain.
+
+D. Use the official app independently instead of relying on the button.
+
+Correct Answer: D
+
+Explanation: This practice meets the objective by addressing mobile link preview rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for mobile link preview.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: open it in private mode. B – Incorrectly treats the following as an adequate safeguard: trust the button because it uses a familiar logo. C – Incorrectly treats the following as an adequate safeguard: trust a short preview that omits the domain.
+
+Recommended Training: Mobile link preview — recognition and safe response
+
+---
+
+Question ID: PH088
+
+Category: Phishing
+
+Subcategory: Passkey phishing
+
+Difficulty: Challenging
+
+Question: A site claiming to be your employer asks you to replace your passkey with an emailed code. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Share the code if the page uses encryption.
+
+B. Disable the passkey before contacting support.
+
+C. Verify the authentication change through the official identity portal.
+
+D. Follow the fallback because passkeys are inconvenient.
+
+Correct Answer: C
+
+Explanation: This practice meets the objective by addressing passkey phishing rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for passkey phishing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: share the code if the page uses encryption. B – Incorrectly treats the following as an adequate safeguard: disable the passkey before contacting support. D – Incorrectly treats the following as an adequate safeguard: follow the fallback because passkeys are inconvenient.
+
+Recommended Training: Passkey phishing — recognition and safe response
+
+---
+
+Question ID: PH089
+
+Category: Phishing
+
+Subcategory: Compromised mailbox
+
+Difficulty: Challenging
+
+Question: After a suspected phishing incident you discover an unfamiliar forwarding rule. You are reviewing the decision for an awareness exercise. Which proposed practice should be marked as meeting the security objective?
+
+A. Report the rule and have unauthorized access and forwarding removed.
+
+B. Keep the rule until another suspicious message arrives.
+
+C. Change the display name of the mailbox.
+
+D. Delete the phishing email only.
+
+Correct Answer: A
+
+Explanation: This practice meets the objective by addressing compromised mailbox rather than relying on an inadequate shortcut.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for compromised mailbox.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: keep the rule until another suspicious message arrives. C – Incorrectly treats the following as an adequate safeguard: change the display name of the mailbox. D – Incorrectly treats the following as an adequate safeguard: delete the phishing email only.
+
+Recommended Training: Compromised mailbox — recognition and safe response
+
+---
+
+Question ID: PH090
+
+Category: Phishing
+
+Subcategory: OAuth consent
+
+Difficulty: Challenging
+
+Question: An unfamiliar document app requests access to your mailbox. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Grant access until the document opens.
+
+B. Reject the grant and verify the app with IT.
+
+C. Change your password after granting access.
+
+D. Approve because the login is genuine.
+
+Correct Answer: B
+
+Explanation: The priority is to reject the grant and verify the app with IT; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for oauth consent.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: grant access until the document opens. C – Incorrectly treats the following as an adequate safeguard: change your password after granting access. D – Incorrectly treats the following as an adequate safeguard: approve because the login is genuine.
+
+Recommended Training: OAuth consent — recognition and safe response
+
+---
+
+Question ID: PH091
+
+Category: Phishing
+
+Subcategory: MFA fatigue
+
+Difficulty: Challenging
+
+Question: Repeated unexpected approval prompts arrive during work. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Approve one to stop notifications.
+
+B. Deny the prompts and report the unexpected sign-in attempts.
+
+C. Wait until the next scheduled password change.
+
+D. Silence notifications without reporting.
+
+Correct Answer: B
+
+Explanation: The priority is to deny the prompts and report the unexpected sign-in attempts; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for mfa fatigue.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: approve one to stop notifications. C – Incorrectly treats the following as an adequate safeguard: wait until the next scheduled password change. D – Incorrectly treats the following as an adequate safeguard: silence notifications without reporting.
+
+Recommended Training: MFA fatigue — recognition and safe response
+
+---
+
+Question ID: PH092
+
+Category: Phishing
+
+Subcategory: Session theft
+
+Difficulty: Challenging
+
+Question: You entered credentials and a code on a suspected fake portal. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Clear local browser cookies only.
+
+B. Wait for a new login alert.
+
+C. Change the password only and assume sessions ended.
+
+D. Contact security and revoke active sessions as well as changing credentials.
+
+Correct Answer: D
+
+Explanation: The priority is to contact security and revoke active sessions as well as changing credentials; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for session theft.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: clear local browser cookies only. B – Incorrectly treats the following as an adequate safeguard: wait for a new login alert. C – Incorrectly treats the following as an adequate safeguard: change the password only and assume sessions ended.
+
+Recommended Training: Session theft — recognition and safe response
+
+---
+
+Question ID: PH093
+
+Category: Phishing
+
+Subcategory: Calendar invitations
+
+Difficulty: Challenging
+
+Question: An unsolicited calendar event includes a link to a mandatory benefits form. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Ask the unknown organizer to confirm.
+
+B. Verify the event through the official benefits portal.
+
+C. Trust the calendar provider's invitation status.
+
+D. Accept the event before checking the link.
+
+Correct Answer: B
+
+Explanation: The priority is to verify the event through the official benefits portal; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for calendar invitations.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: ask the unknown organizer to confirm. C – Incorrectly treats the following as an adequate safeguard: trust the calendar provider's invitation status. D – Incorrectly treats the following as an adequate safeguard: accept the event before checking the link.
+
+Recommended Training: Calendar invitations — recognition and safe response
+
+---
+
+Question ID: PH094
+
+Category: Phishing
+
+Subcategory: Cloud sharing
+
+Difficulty: Challenging
+
+Question: A genuine cloud storage service hosts an unexpected document asking for a second login. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Enter credentials because the outer domain is genuine.
+
+B. Download a copy and follow its login instructions.
+
+C. Trust every document hosted on the service.
+
+D. Verify the share with the owner independently and avoid the embedded login.
+
+Correct Answer: D
+
+Explanation: The priority is to verify the share with the owner independently and avoid the embedded login; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for cloud sharing.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: enter credentials because the outer domain is genuine. B – Incorrectly treats the following as an adequate safeguard: download a copy and follow its login instructions. C – Incorrectly treats the following as an adequate safeguard: trust every document hosted on the service.
+
+Recommended Training: Cloud sharing — recognition and safe response
+
+---
+
+Question ID: PH095
+
+Category: Phishing
+
+Subcategory: Payment diversion
+
+Difficulty: Challenging
+
+Question: A supplier requests a last-minute change to an approved payment destination. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Send a small test transfer.
+
+B. Pause payment and independently verify the change using established controls.
+
+C. Rely on the existing email thread.
+
+D. Accept a signed PDF as sufficient proof.
+
+Correct Answer: B
+
+Explanation: The priority is to pause payment and independently verify the change using established controls; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for payment diversion.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: send a small test transfer. C – Incorrectly treats the following as an adequate safeguard: rely on the existing email thread. D – Incorrectly treats the following as an adequate safeguard: accept a signed PDF as sufficient proof.
+
+Recommended Training: Payment diversion — recognition and safe response
+
+---
+
+Question ID: PH096
+
+Category: Phishing
+
+Subcategory: Fake support portal
+
+Difficulty: Challenging
+
+Question: A message directs you to a helpdesk page requesting a remote support session. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Trust the ticket number in the message.
+
+B. Allow view-only access before verifying.
+
+C. Use a personal device for the session.
+
+D. Initiate support through the known official helpdesk.
+
+Correct Answer: D
+
+Explanation: The priority is to initiate support through the known official helpdesk; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for fake support portal.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: trust the ticket number in the message. B – Incorrectly treats the following as an adequate safeguard: allow view-only access before verifying. C – Incorrectly treats the following as an adequate safeguard: use a personal device for the session.
+
+Recommended Training: Fake support portal — recognition and safe response
+
+---
+
+Question ID: PH097
+
+Category: Phishing
+
+Subcategory: Account recovery lure
+
+Difficulty: Challenging
+
+Question: An unexpected message asks you to cancel a password reset using its link. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Click cancel because it is not a login link.
+
+B. Reply to request cancellation.
+
+C. Open the account security settings directly and review recovery activity.
+
+D. Ignore all account activity because you did not request it.
+
+Correct Answer: C
+
+Explanation: The priority is to open the account security settings directly and review recovery activity; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for account recovery lure.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: click cancel because it is not a login link. B – Incorrectly treats the following as an adequate safeguard: reply to request cancellation. D – Incorrectly treats the following as an adequate safeguard: ignore all account activity because you did not request it.
+
+Recommended Training: Account recovery lure — recognition and safe response
+
+---
+
+Question ID: PH098
+
+Category: Phishing
+
+Subcategory: Attachment impersonation
+
+Difficulty: Challenging
+
+Question: A purported auditor sends an unexpected file requiring a new viewer. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Open the file on a spare work account.
+
+B. Trust the file after checking its icon.
+
+C. Verify the request and use only approved software.
+
+D. Install the viewer because the audit is mandatory.
+
+Correct Answer: C
+
+Explanation: The priority is to verify the request and use only approved software; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for attachment impersonation.
+
+Distractor Analysis: A – Incorrectly treats the following as an adequate safeguard: open the file on a spare work account. B – Incorrectly treats the following as an adequate safeguard: trust the file after checking its icon. D – Incorrectly treats the following as an adequate safeguard: install the viewer because the audit is mandatory.
+
+Recommended Training: Attachment impersonation — recognition and safe response
+
+---
+
+Question ID: PH099
+
+Category: Phishing
+
+Subcategory: Reporting evidence
+
+Difficulty: Challenging
+
+Question: A suspicious message disappears after you report it but a colleague received it too. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Tell security about the additional recipient through the reporting channel.
+
+B. Ask the colleague to forward it to the whole team.
+
+C. Post the original link in a group chat.
+
+D. Assume the first report removed every copy.
+
+Correct Answer: A
+
+Explanation: The priority is to tell security about the additional recipient through the reporting channel; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for reporting evidence.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: ask the colleague to forward it to the whole team. C – Incorrectly treats the following as an adequate safeguard: post the original link in a group chat. D – Incorrectly treats the following as an adequate safeguard: assume the first report removed every copy.
+
+Recommended Training: Reporting evidence — recognition and safe response
+
+---
+
+Question ID: PH100
+
+Category: Phishing
+
+Subcategory: Mobile link preview
+
+Difficulty: Challenging
+
+Question: A mobile message hides the destination behind a branded button. Under time pressure, which decision should remain the priority even if it takes extra effort?
+
+A. Use the official app independently instead of relying on the button.
+
+B. Trust a short preview that omits the domain.
+
+C. Open it in private mode.
+
+D. Trust the button because it uses a familiar logo.
+
+Correct Answer: A
+
+Explanation: The priority is to use the official app independently instead of relying on the button; convenience does not remove the underlying security risk.
+
+Knowledge Gap: Difficulty selecting an appropriate safeguard for mobile link preview.
+
+Distractor Analysis: B – Incorrectly treats the following as an adequate safeguard: trust a short preview that omits the domain. C – Incorrectly treats the following as an adequate safeguard: open it in private mode. D – Incorrectly treats the following as an adequate safeguard: trust the button because it uses a familiar logo.
+
+Recommended Training: Mobile link preview — recognition and safe response
+
+---
+
