@@ -11,7 +11,7 @@ import "./Dashboard.css";
 import Training from "./Training";
 import ProgressAnalytics from "./ProgressAnalytics";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://humanshield-backend.vercel.app";
 
 const categories = [
   { name: "Phishing", icon: MailWarning },

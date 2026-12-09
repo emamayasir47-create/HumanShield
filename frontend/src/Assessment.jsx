@@ -3,7 +3,7 @@ import { useState, useRef } from "react";
 import { ShieldCheck, ArrowLeft, ArrowRight, ClipboardList, Layers, Target, ListChecks, LogOut, Send } from "lucide-react";
 import "./Assessment.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://humanshield-backend.vercel.app";
 
 function Assessment({ token, onBack, onComplete }) {
   const [sessionId, setSessionId] = useState(null);

@@ -2,7 +2,7 @@ import { GraduationCap, MailWarning, LockKeyhole, GlobeLock, Users, Clock3, Book
 import {useEffect,useState} from 'react';
 import TrainingModule from './TrainingModule';
 import './Training.css';
-const API='http://127.0.0.1:8000';
+const API='https://humanshield-backend.vercel.app';
 export async function request(token,path,body,signal){
  const r=await fetch(API+path,{method:body?'POST':'GET',headers:{Authorization:`Bearer ${token}`,...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined,signal});
  const d=await r.json().catch(()=>null); if(!r.ok) throw Error(r.status===401?'Session expired. Please log in again.':typeof d?.detail==='string'?d.detail:'Training request failed.'); return d;

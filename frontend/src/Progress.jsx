@@ -15,7 +15,7 @@ import { ChartNoAxesCombined, TrendingUp, ClipboardList, Target, GraduationCap, 
 import "./Progress.css";
 import "./ProgressResponsive.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://humanshield-backend.vercel.app";
 
 export default function Progress({
   token,

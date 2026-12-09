@@ -1,7 +1,7 @@
 import {useEffect,useState} from 'react';
 import { ArrowLeft, ArrowRight, ShieldCheck, Target, BookOpen, Lightbulb, ShieldAlert, Clock, Layers, CheckCircle2, Circle, Eye, GraduationCap } from 'lucide-react';
 import './TrainingModule.css';
-const API='http://127.0.0.1:8000';
+const API='https://humanshield-backend.vercel.app';
 async function request(token,path,body,signal){const r=await fetch(API+path,{method:body?'POST':'GET',headers:{Authorization:`Bearer ${token}`,...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined,signal});const d=await r.json().catch(()=>null);if(!r.ok)throw Error(r.status===401?'Session expired. Please log in again.':typeof d?.detail==='string'?d.detail:'Training request failed.');return d;}
 export default function TrainingModule({token,category,recommendation,onBack,onComplete}){
  const [m,M]=useState(null),[loading,L]=useState(true),[error,E]=useState(''),[saving,S]=useState(false),[active,A]=useState(0),[read,R]=useState([]),[reveal,V]=useState(false),[confirm,C]=useState(false),[retry,T]=useState(0);

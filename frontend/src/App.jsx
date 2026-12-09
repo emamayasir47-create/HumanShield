@@ -7,7 +7,7 @@ import Assessment from './Assessment';
 import AssessmentResult from './AssessmentResult';
 import './App.css';
 
-const API_URL = 'http://127.0.0.1:8000';
+const API_URL = 'https://humanshield-backend.vercel.app';
 const features = [
   [ClipboardCheck, 'Awareness Assessment', 'Test your cybersecurity knowledge with scenario-based questions.'],
   [ShieldAlert, 'Risk Analysis', 'Identify your security weaknesses and understand your personal risk profile.'],

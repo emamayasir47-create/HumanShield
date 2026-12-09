@@ -14,7 +14,7 @@ export default function ProgressAnalytics({ token, onStartAssessment, onTraining
     const controller = new AbortController();
     setData(null); setError('');
     if (!token) { setError('Please log in again.'); return; }
-    fetch('http://127.0.0.1:8000/progress/analysis', { headers: { Authorization: `Bearer ${token}` }, signal: controller.signal })
+    fetch('https://humanshield-backend.vercel.app/progress/analysis', { headers: { Authorization: `Bearer ${token}` }, signal: controller.signal })
       .then(r => { if (!r.ok) throw new Error('Unable to load analytics.'); return r.json(); })
       .then(raw => {
         const d = { ...raw,
