@@ -65,7 +65,6 @@ app = FastAPI(
 # =====================================
 # CORS CONFIGURATION
 # =====================================
-
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
@@ -83,8 +82,6 @@ app.add_middleware(
     allow_methods=["GET", "POST"],
     allow_headers=["Authorization", "Content-Type"],
 )
-
-security = HTTPBearer()
 
 
 # =====================================
