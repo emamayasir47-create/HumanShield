@@ -82,7 +82,7 @@ app.add_middleware(
     allow_methods=["GET", "POST"],
     allow_headers=["Authorization", "Content-Type"],
 )
-
+security = HTTPBearer()
 
 # =====================================
 # ASSESSMENT CONFIGURATION
